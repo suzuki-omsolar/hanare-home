@@ -1,0 +1,536 @@
+#usda 1.0
+#files tex/deck.jpg tex/deck_n.jpg tex/floor.jpg tex/floor_n.jpg tex/kitchen_wood.jpg tex/kitchen_wood_n.jpg tex/oak.jpg tex/oak_n.jpg tex/pal.png tex/pal_mr.png tex/plaster.jpg tex/plaster_n.jpg tex/roof.jpg tex/roof_n.jpg tex/wall_ext.jpg tex/wall_ext_n.jpg tex/wood.jpg tex/wood_n.jpg
+(
+ defaultPrim = "Root"
+ metersPerUnit = 1
+ upAxis = "Y"
+)
+def Xform "Root" (
+ prepend apiSchemas = ["Preliminary_AnchoringAPI"]
+)
+{
+ uniform token preliminary:anchoring:type = "plane"
+ uniform token preliminary:planeAnchoring:alignment = "horizontal"
+ def Xform "House"
+ {
+  float3 xformOp:scale = (@S@, @S@, @S@)
+  uniform token[] xformOpOrder = ["xformOp:scale"]
+  def Mesh "plaster" (
+   prepend references = @all.usdc@</Geo/plaster>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/plaster>
+  }
+  def Mesh "siding" (
+   prepend references = @all.usdc@</Geo/siding>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/siding>
+  }
+  def Mesh "pal" (
+   prepend references = @all.usdc@</Geo/pal>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/pal>
+  }
+  def Mesh "wood" (
+   prepend references = @all.usdc@</Geo/wood>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/wood>
+  }
+  def Mesh "floor" (
+   prepend references = @all.usdc@</Geo/floor>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/floor>
+  }
+  def Mesh "oak" (
+   prepend references = @all.usdc@</Geo/oak>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/oak>
+  }
+  def Mesh "roof" (
+   prepend references = @all.usdc@</Geo/roof>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/roof>
+  }
+  def Mesh "kitchen" (
+   prepend references = @all.usdc@</Geo/kitchen>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/kitchen>
+  }
+  def Mesh "deck" (
+   prepend references = @all.usdc@</Geo/deck>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/deck>
+  }
+  def Mesh "glass" (
+   prepend references = @all.usdc@</Geo/glass>
+   prepend apiSchemas = ["MaterialBindingAPI"]
+  )
+  {
+   rel material:binding = </Root/Mat/glass>
+  }
+ }
+ def Scope "Mat"
+ {
+  def Material "plaster"
+  {
+   token outputs:surface.connect = </Root/Mat/plaster/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/plaster/color.outputs:rgb>
+    float inputs:roughness = 1
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/plaster/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/plaster.jpg@
+    float2 inputs:st.connect = </Root/Mat/plaster/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/plaster_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/plaster/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "siding"
+  {
+   token outputs:surface.connect = </Root/Mat/siding/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/siding/color.outputs:rgb>
+    float inputs:roughness = 0.92
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/siding/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/wall_ext.jpg@
+    float2 inputs:st.connect = </Root/Mat/siding/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/wall_ext_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/siding/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "pal"
+  {
+   token outputs:surface.connect = </Root/Mat/pal/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/pal/color.outputs:rgb>
+    float inputs:roughness.connect = </Root/Mat/pal/mr.outputs:g>
+    float inputs:metallic.connect = </Root/Mat/pal/mr.outputs:b>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/pal.png@
+    float2 inputs:st.connect = </Root/Mat/pal/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "clamp"
+    token inputs:wrapT = "clamp"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "mr"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/pal_mr.png@
+    float2 inputs:st.connect = </Root/Mat/pal/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "clamp"
+    token inputs:wrapT = "clamp"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "wood"
+  {
+   token outputs:surface.connect = </Root/Mat/wood/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/wood/color.outputs:rgb>
+    float inputs:roughness = 1
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/wood/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/wood.jpg@
+    float2 inputs:st.connect = </Root/Mat/wood/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/wood_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/wood/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "floor"
+  {
+   token outputs:surface.connect = </Root/Mat/floor/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/floor/color.outputs:rgb>
+    float inputs:roughness = 1
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/floor/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/floor.jpg@
+    float2 inputs:st.connect = </Root/Mat/floor/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/floor_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/floor/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "oak"
+  {
+   token outputs:surface.connect = </Root/Mat/oak/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/oak/color.outputs:rgb>
+    float inputs:roughness = 1
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/oak/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/oak.jpg@
+    float2 inputs:st.connect = </Root/Mat/oak/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/oak_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/oak/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "roof"
+  {
+   token outputs:surface.connect = </Root/Mat/roof/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/roof/color.outputs:rgb>
+    float inputs:roughness = 1
+    float inputs:metallic = 0.55
+    normal3f inputs:normal.connect = </Root/Mat/roof/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/roof.jpg@
+    float2 inputs:st.connect = </Root/Mat/roof/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/roof_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/roof/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "kitchen"
+  {
+   token outputs:surface.connect = </Root/Mat/kitchen/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/kitchen/color.outputs:rgb>
+    float inputs:roughness = 0.55
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/kitchen/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/kitchen_wood.jpg@
+    float2 inputs:st.connect = </Root/Mat/kitchen/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/kitchen_wood_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/kitchen/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "deck"
+  {
+   token outputs:surface.connect = </Root/Mat/deck/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor.connect = </Root/Mat/deck/color.outputs:rgb>
+    float inputs:roughness = 1
+    float inputs:metallic = 0
+    normal3f inputs:normal.connect = </Root/Mat/deck/bump.outputs:rgb>
+    token outputs:surface
+   }
+   def Shader "color"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/deck.jpg@
+    float2 inputs:st.connect = </Root/Mat/deck/uv.outputs:result>
+    token inputs:sourceColorSpace = "sRGB"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "bump"
+   {
+    uniform token info:id = "UsdUVTexture"
+    asset inputs:file = @tex/deck_n.jpg@
+    float2 inputs:st.connect = </Root/Mat/deck/uv.outputs:result>
+    token inputs:sourceColorSpace = "raw"
+    token inputs:wrapS = "repeat"
+    token inputs:wrapT = "repeat"
+    float4 inputs:scale = (2, 2, 2, 1)
+    float4 inputs:bias = (-1, -1, -1, 0)
+    float outputs:r
+    float outputs:g
+    float outputs:b
+    float3 outputs:rgb
+   }
+   def Shader "uv"
+   {
+    uniform token info:id = "UsdPrimvarReader_float2"
+    string inputs:varname = "st0"
+    float2 outputs:result
+   }
+  }
+  def Material "glass"
+  {
+   token outputs:surface.connect = </Root/Mat/glass/s.outputs:surface>
+   def Shader "s"
+   {
+    uniform token info:id = "UsdPreviewSurface"
+    int inputs:useSpecularWorkflow = 0
+    color3f inputs:diffuseColor = (0.62, 0.7, 0.74)
+    float inputs:opacity = 0.3
+    float inputs:roughness = 0.08
+    float inputs:metallic = 0
+    token outputs:surface
+   }
+
+  }
+ }
+}

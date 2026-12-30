@@ -1,0 +1,1719 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>HANARE｜富士見町の家</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@300;400;500&display=swap">
+<style>:root{--bg:#10151b;--ink:#efe6d6;--sub:#c4b9a4;--on:#f3c27a;--line:#4a4f55;--panel:#10151bd9}
+[data-theme=C]{--bg:#f8f9f8;--ink:#17284a;--sub:#3b4a68;--on:#c8321e;--line:#17284a;--panel:#f8f9f8e6}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.7 "Noto Sans JP",sans-serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}:focus-visible{outline:2px solid var(--on);outline-offset:3px}
+#view,#view canvas,#sheet,#grad,#frame,#fade{position:fixed;inset:0}#view canvas{touch-action:none;display:block}#grad,#frame,#fade,#tags{pointer-events:none}
+[data-theme=B] #grad{background:linear-gradient(#0000 58%,#07090ce0 88%)}[data-theme=B][data-mode=sheet] #grad,[data-theme=B][data-mode=om] #grad{display:none}
+[data-theme=B][data-mode=drone] #grad{background:linear-gradient(#07090cb0,#0000 17%,#0000 72%,#07090cd0 94%)}[data-theme=B][data-mode=sun] #grad{background:linear-gradient(90deg,#07090cb0,#0000 46%),linear-gradient(#07090c99,#0000 18%,#0000 58%,#07090ce0 88%)}
+[data-theme=C] #frame{inset:20px;border:2px solid var(--line)}
+header{position:fixed;left:48px;top:38px;display:flex;gap:28px;align-items:baseline;z-index:4}.brand{font:400 23px/1 "Noto Serif JP",serif;letter-spacing:.22em}.brand small{display:none}
+[data-theme=C] header{left:50px;top:46px}[data-theme=C] .brand{font:700 27px/1 "Noto Sans JP";letter-spacing:0}[data-theme=C] .brand small{display:inline;font:400 16px "Noto Sans JP";margin-left:16px}
+#theme{font-size:14px;color:var(--sub);border-bottom:1px solid currentColor;padding:4px 0;white-space:nowrap}
+.opt{position:fixed;right:48px;top:34px;display:flex;gap:26px;z-index:4;font-size:17px}.opt button,.seg button{color:var(--sub);min-height:36px;white-space:nowrap;border-bottom:2px solid transparent}.opt [aria-pressed=true],.seg [aria-pressed=true]{color:var(--on);font-weight:500;border-color:var(--on)}
+[data-theme=C] .opt{right:50px;top:40px}
+#say{position:fixed;left:48px;bottom:188px;z-index:3;max-width:520px;pointer-events:none}#say>*{pointer-events:auto}#say h1{font:300 50px/1.25 "Noto Serif JP",serif}#say p{color:var(--sub);margin-top:6px;word-break:auto-phrase;text-wrap:balance}
+[data-theme=B][data-mode=sheet] #say,[data-theme=B][data-mode=om] #say{bottom:auto;top:96px;max-width:330px}[data-mode=sheet] #say h1,[data-mode=om] #say h1,[data-mode=drone] #say h1{font-size:36px}
+[data-theme=C] #say{bottom:38px;left:50px;max-width:calc(100vw - 900px)}[data-theme=C] #say h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#ctl{margin-top:10px}.seg{display:flex;gap:20px}.row{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:6px}.row button{border-bottom:1px solid;min-height:36px;color:var(--on)}.row span{font-size:14px;color:var(--sub)}
+.sl{display:flex;align-items:center;gap:14px;min-height:40px;font-size:15px}.sl span{white-space:nowrap}.sl input{width:240px;height:32px;appearance:none;-webkit-appearance:none;background:linear-gradient(var(--sub),var(--sub)) center/100% 2px no-repeat;cursor:pointer}.sl input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--on)}.sl input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:var(--on)}.sl output{min-width:3.4em;font-variant-numeric:tabular-nums}
+.sw{display:flex;gap:16px}.sw button{text-align:left;width:112px;font-size:14px;line-height:1.45;align-self:flex-start}.sw i{display:block;height:58px;margin-bottom:8px;border:1px solid var(--line)}.sw b{font-weight:400}.sw small{display:block;color:var(--sub);font-size:12px}.sw [aria-pressed=true] i{outline:3px solid var(--on);outline-offset:2px}.sw [aria-pressed=true] b{color:var(--on);font-weight:500}
+.big{display:flex;gap:14px}.big button{background:var(--on);color:#20170a;font-weight:500;min-height:50px;padding:0 26px}[data-theme=C] .big button{color:#fff}.armsg{font-size:14px}
+nav{position:fixed;left:48px;right:48px;bottom:28px;z-index:4}[data-theme=B] nav{display:grid;grid-template-columns:repeat(8,1fr);gap:14px}[data-theme=B] nav button{text-align:left;color:var(--sub);font-size:16px}[data-theme=B] nav span{display:block;height:88px;margin-bottom:8px;background:#1b2027 center/cover;opacity:.6;transition:opacity .2s}[data-theme=B] nav button:hover span{opacity:.9}[data-theme=B] nav [aria-current=true]{color:var(--on)}[data-theme=B] nav [aria-current=true] span{opacity:1;box-shadow:0 -3px 0 var(--on)}
+[data-theme=B] nav .kari span{background:none;border:1px solid var(--line)}
+[data-theme=B][data-mode=drone] nav{display:flex;gap:32px}[data-theme=B][data-mode=drone] nav span{display:none}[data-theme=B][data-mode=drone] #say{bottom:84px}
+[data-theme=C] nav{left:auto;right:20px;bottom:20px;width:min(760px,54vw);display:grid;grid-template-columns:repeat(4,1fr);background:var(--bg);border-top:2px solid var(--line);border-left:2px solid var(--line)}[data-theme=C] nav span{display:none}[data-theme=C] nav button{min-height:54px;padding:0 16px;text-align:left;font-size:17px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}[data-theme=C] nav [aria-current=true]{background:var(--ink);color:#fff;font-weight:700}
+[data-theme=C]:is([data-mode=drone],[data-mode=sun],[data-mode=ext],[data-mode=spec]) :is(header,.opt,#say){background:var(--panel);padding:8px 14px;margin:-8px -14px}
+#sheet,#split{display:none}[data-mode=sheet] #sheet{display:block;pointer-events:none;overflow:hidden}[data-mode=sheet] #split{display:block}#sheet img{position:absolute;left:0;top:0;transform-origin:50% 50%;max-width:none}[data-theme=B] #sheet img{filter:invert(1) hue-rotate(180deg) brightness(1.5)}
+#split{position:fixed;top:84px;bottom:176px;width:48px;margin-left:-24px;z-index:3;cursor:ew-resize;touch-action:none}#split:before{content:"";position:absolute;left:23px;top:0;bottom:0;width:2px;background:var(--on)}#split i{position:absolute;top:50%;left:-2px;width:52px;height:52px;margin-top:-26px;border-radius:50%;background:var(--on);color:#222;display:grid;place-items:center;font-style:normal;font-size:20px}[data-theme=C] #split i{color:#fff}
+#tags span{position:fixed;left:0;top:0;white-space:nowrap;font-size:16px}#tags span:before{content:attr(data-s);display:none}
+#tags span{margin:-13px 0 0 0;translate:-50% 0}#tags [data-s="上"]{translate:-60% -46px}#tags [data-s="下"]{translate:-50% 34px}#tags [data-s="右"]{translate:26px 0}#tags [data-s="左"]{translate:-50% 0}
+.stick{display:none;position:fixed;width:112px;height:112px;border-radius:50%;border:1.5px solid #ffffffbf;background:#14120f40;z-index:4;touch-action:none}.stick i{position:absolute;inset:34px;border-radius:50%;background:#ffffffe6}#stL{left:22px}#stR{right:22px}
+#fade{background:#000;opacity:0;transition:opacity .25s;z-index:2}#fade.on{opacity:1}
+#more{position:fixed;right:0;left:0;bottom:calc(58px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:6;display:grid}#more button{min-height:54px;text-align:left;padding:0 22px;border-bottom:1px solid var(--line)}
+dialog{margin:auto;border:0;padding:30px 32px 22px;width:min(560px,calc(100vw - 28px));max-height:calc(100dvh - 40px);overflow:auto;background:var(--bg);color:var(--ink);border-top:3px solid var(--on)}dialog::backdrop{background:#0009}dialog h2{font:500 23px/1.4 "Noto Serif JP",serif;margin-bottom:12px}[data-theme=C] dialog h2{font-family:"Noto Sans JP";font-weight:700}dialog table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}dialog td,dialog th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right;font-weight:400;font-variant-numeric:tabular-nums}dialog td:first-child,dialog th:first-child{text-align:left}dialog li{margin:8px 0}dialog ul{padding-left:1.2em}.qr{display:block;width:230px;margin:18px auto;background:#fff}#dlgX{min-height:46px;margin-top:12px;color:var(--on);border-bottom:1px solid}
+#load{position:fixed;inset:0;background:var(--bg);display:grid;place-content:center;text-align:center;gap:14px;z-index:20;transition:opacity .5s}#load b{font:400 30px "Noto Serif JP",serif;letter-spacing:.26em;margin-right:-.26em}#load span{color:var(--sub);font-size:14px}#load.off{opacity:0;pointer-events:none}
+.stick:after{position:absolute;left:0;right:0;top:-26px;text-align:center;font-size:13px;color:#fff;text-shadow:0 0 6px #000}#stL:after{content:"進む"}#stR:after{content:"向きと高さ"}
+@media (pointer:coarse){[data-mode=drone] .stick{display:block;bottom:150px}}
+@media (max-width:1180px) and (min-width:860px) and (min-height:500px){.opt{gap:18px;font-size:16px}[data-theme=C] nav button{padding:0 10px;font-size:15px}.sw{flex-wrap:wrap}}
+@media (max-width:859px),(max-height:499px){
+ header,[data-theme=C] header{left:18px;right:18px;top:calc(14px + env(safe-area-inset-top));justify-content:space-between;margin:0!important;padding:0!important;background:none!important}.brand{font-size:19px}[data-theme=C] .brand{font-size:21px}[data-theme=C] .brand small{font-size:13px;margin-left:10px}#theme{font-size:13px}
+ [data-theme=C] #frame{inset:0 0 auto;height:calc(102px + env(safe-area-inset-top));border:0;border-bottom:1px solid var(--line);background:var(--panel)}[data-theme=C] .opt{background:none!important}
+ [data-theme=C] #say{background:var(--panel)}
+ .opt,[data-theme=C] .opt{left:0;right:0;top:calc(52px + env(safe-area-inset-top));padding:0 18px!important;margin:0!important;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:15px}.opt button{min-height:44px}
+ #say,[data-theme=C] #say,[data-theme=B][data-mode=sheet] #say,[data-theme=B][data-mode=om] #say{left:0;right:0;top:auto;bottom:calc(58px + env(safe-area-inset-bottom))!important;max-width:none;margin:0!important;padding:10px 18px 14px!important}#say h1{font-size:25px!important}#say p{font-size:14px;margin-top:2px}
+ [data-theme=B][data-mode=sheet] #grad,[data-theme=B][data-mode=om] #grad{display:block}[data-mode=drone] #say h1,[data-mode=drone] #say p{display:none}.seg button{min-height:44px}
+ .sw{gap:10px;overflow-x:auto;margin:0 -18px;padding:4px 18px}.sw button{width:86px;flex:none;font-size:12.5px}.sw i{height:44px}.sl input{flex:1;min-width:0;width:auto}.big button{flex:1;padding:0 8px}
+ nav,[data-theme=C] nav,[data-theme=B] nav,[data-theme=B][data-mode=drone] nav{left:0;right:0;bottom:0;width:auto;display:flex;justify-content:space-between;gap:0;padding:0 6px env(safe-area-inset-bottom);background:var(--bg);border:0;border-top:1px solid var(--line)}[data-theme] nav button{flex:1;min-height:57px;padding:0 2px;text-align:center;font-size:14px;border:0;white-space:nowrap}[data-theme=C] nav [aria-current=true]{background:none;color:var(--on)}
+ #split{top:104px;bottom:200px}#tags span{font-size:13px}#tags [data-s="右"]{translate:24px -64px}#tags span{background:color-mix(in srgb,var(--bg) 82%,transparent);padding:2px 6px}[data-mode=drone] .stick{bottom:calc(126px + env(safe-area-inset-bottom))}
+}
+@media (max-height:499px) and (min-width:560px){#say h1,#say p{display:none}#split{top:50px;bottom:112px}[data-mode=drone] .stick{bottom:calc(74px + env(safe-area-inset-bottom))}[data-theme=C] #frame{height:calc(44px + env(safe-area-inset-top));background:none;border:0}
+ .opt,[data-theme=C] .opt{top:calc(4px + env(safe-area-inset-top));left:200px;right:150px;gap:18px}[data-mode=drone] #ctl{padding:0 170px;text-align:center}[data-mode=drone] .seg{justify-content:center}[data-theme=C] .brand small{display:none}[data-theme=C] #say{background:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","three-mesh-bvh":"https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.8.3/build/index.module.js"}}</script>
+</head><body data-theme="B" data-mode="ext">
+<div id="view"></div>
+<div id="sheet"><img alt=""></div>
+<div id="split" role="slider" tabindex="0" aria-label="図面と3Dの境目"><i>↔</i></div>
+<div id="tags"></div>
+<div id="grad"></div><div id="frame"></div>
+<header><div class="brand">HANARE<small>富士見町の家</small></div><button id="theme" type="button"></button></header>
+<div id="opt" class="opt" role="group" aria-label="表示の切り替え"></div>
+<div id="say"><h1></h1><p></p><div id="ctl"></div></div>
+<div class="stick" id="stL"><i></i></div><div class="stick" id="stR"><i></i></div>
+<nav id="nav" aria-label="メニュー"></nav>
+<div id="more" hidden></div>
+<dialog id="dlg"><div id="dlgIn"></div><button id="dlgX" type="button">閉じる</button></dialog>
+<div id="fade"></div>
+<div id="load"><b>HANARE</b><span>家を組み立てています</span></div>
+<a id="arLink" rel="ar" hidden><img alt=""></a>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { Sky } from 'three/addons/objects/Sky.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
+const EXT = {}, SET = {"_説明":"家ごとに変わる値は、すべてこの1つに書く。長さは mm（平面図の座標 X=東, Y=南、H=GLからの高さ）。区分：図面にある値以外は「仮」に書く","名前":"HANARE","副題":"富士見町の家","題":"HANARE｜富士見町の家","公開URL":"https://suzuki-omsolar.github.io/hanare-home/","見る":{"そのまま":{"方位":42,"見下ろし":10,"的":[9800,3000,4300],"幅":22,"高":9},"屋根を外す":{"方位":28,"見下ろし":48,"的":[10600,2600,4400],"幅":20,"高":12},"1階だけ":{"方位":18,"見下ろし":58,"的":[10600,1200,4300],"幅":20,"高":12,"切る高さ":2.45},"断面":{"方位":80,"見下ろし":8,"的":[15000,3700,4500],"幅":14,"高":9.5,"動く":[6.2,17.9],"はじめ":16.0},"水平断面":{"方位":14,"見下ろし":62,"的":[10200,1500,4300],"幅":20,"高":12,"動く":[0.8,7.6],"はじめ":5.2}},"昼の見え方":[266,13.5],"部屋":[{"名":"外","所":[26500,3400,20500],"見る":[10500,2800,4550]},{"名":"玄関","所":[1700,1650,3700],"見る":[6370,1600,3500]},{"名":"リビング","所":[17500,2050,8500],"見る":[13300,2500,4300]},{"名":"キッチン","所":[12300,2650,3950],"見る":[16500,1750,1700]},{"名":"ロフト","所":[17500,5350,900],"見る":[13200,3900,6500]},{"名":"寝室","所":[9450,2050,5950],"見る":[7000,1250,8600]}],"日当たり":{"季節":[["夏至",172],["春分・秋分",266],["冬至",356]],"はじめ":[356,10],"外から":{"方位":30,"見下ろし":24,"的":[9800,2300,4600],"幅":25,"高":11},"1階の中":{"方位":8,"見下ろし":62,"的":[12200,1200,4600],"幅":17,"高":11,"切る高さ":2.45}},"図面":{"南":{"絵":"south","向き":"S"},"東":{"絵":"east","向き":"E"},"北":{"絵":"north","向き":"N"},"西":{"絵":"west","向き":"W"},"1階平面":{"絵":"plan1","切る高さ":2.05},"2階平面":{"絵":"plan2","切る高さ":5.0}},"照合":{"FL1":[[8200,7000],2500,556],"DK":[[16200,3700],3000,1006],"FL2":[[15800,2400],5500,3836],"最高":7975,"勾配":[[16500,6500],[16500,5500],0.3],"外面から芯":90,"東西1階":[1200,1900,12740],"南北1階":[9500,1900,9100],"東西2階":[1200,4700,8190],"南北2階":[10900,4700,7735]},"仕様":{"外壁":{"材":["siding"],"選":[{"名":"グレーの塗り調","注":"図面の仕様","色":"#8b8c8d"},{"名":"白の塗り壁","色":"#e9e5dc","絵":"wall_ext","寸":2.0,"粗":0.92},{"名":"黒のガルバリウム","色":"#2b2d30","絵":"wall_galva","寸":2.0,"粗":0.42,"金":0.55},{"名":"焼杉","色":"#1d1a18","絵":"wall_yakisugi","寸":2.0,"粗":0.95}]},"床":{"材":["floor"],"選":[{"名":"ブラックチェリー","注":"図面の仕様","色":"#8a6346"},{"名":"オーク","色":"#c2a273","絵":"floor_oak","寸":2.08},{"名":"ウォルナット","色":"#5d4230","絵":"floor_walnut","寸":2.08},{"名":"パイン","色":"#d9b984","絵":"floor_pine","寸":2.08}]},"キッチン":{"材":["kitchen"],"選":[{"名":"濃いグレー","注":"仮の色","色":"#2a2b2e"},{"名":"白","色":"#f2f0eb","塗":"#f2f0eb","粗":0.35},{"名":"木目","色":"#a87f55","絵":"kitchen_wood","寸":1.0,"塗":"#ffffff","粗":0.55}]},"見る":{"外壁":{"方位":42,"見下ろし":14,"的":[9800,2700,4300],"幅":23,"高":9.5},"床":{"方位":24,"見下ろし":50,"的":[14000,1200,4600],"幅":13,"高":8.5,"切る高さ":3.2},"キッチン":{"方位":20,"見下ろし":34,"的":[15800,1700,1900],"幅":6.5,"高":4.2,"切る高さ":3.2}}},"OM":{"切るX":17.95,"見る":{"方位":90,"見下ろし":3,"的":[15000,3900,4300],"幅":14.5,"高":9.6},"場面":{"冬の昼":{"文":"屋根で暖まった空気が、床下を通って家じゅうへ。","札":[["屋根で空気を暖める",[15000,7100,5200],"上"],["ダクトで床下へ",[15000,3500,-900],"右"],["床から、じんわり暖かい",[15000,0,6000],"下"]]},"冬の夜":{"文":"昼のあいだに床下へためた熱が、夜までゆっくり部屋を暖める。","札":[["床下の熱が、ゆっくり部屋へ",[15000,0,6000],"下"]]},"夏の昼":{"文":"エアコンの涼しい風が家をめぐり、上にたまった熱気は屋根から外へ。","札":[["上にたまった熱気を外へ",[15000,7500,1400],"上"],["涼しい風が、家じゅうへ",[15000,0,6000],"下"]]},"夏の夜":{"文":"夜に冷えた外の空気を屋根から取り込み、床下を通して部屋へ。","札":[["夜空で冷えた屋根から外気を入れる",[15000,7100,5200],"上"],["床下を冷ましておく",[15000,0,6000],"下"]]}}},"AR":{"題":"HANARE","文":"机の上に模型を、敷地に実物大を。"},"仮":["ソファ・食卓・ローテーブル・テレビ台は、図面の大きさに合わせて作った仮の形です（製品ではありません）。","椅子・冷蔵庫・洗濯機・テレビなどは、公表寸法をもとにした見本です。図面の指定ではありません。","木の塀・植栽は提案です。","吹抜の梁の高さ、2階床や天井の厚みなど、図面に書かれていない寸法は仮の値です。","日当たりは富士見町の代表地点で計算しています。まわりの山や建物の影は入っていません。","空気の流れは、仕組みを伝えるためのイメージです。"]};
+// ---- data.js ----
+
+const LV = {
+  GL: 0,         // 出典：立面図 GL
+  FDN: 400,      // 出典：立面図 基礎高400
+  FL1: 556,      // 出典：立面図 GL〜1F FL 556
+  DK: 1006,      // 出典：1階平面図 DK FL+450
+  DOMA: 406,     // 出典：1階平面図 玄関・SCL FL-150 ／ 土間テラスは 仮K16
+  FL2: 3836,     // 出典：立面図 1F階高 3280
+  VB: 3436,      // 仮K1：吹抜の梁の上端。高さは図面に記載なし（東立面図の寸法線 2,880 を手がかりにした）。せい240も仮
+  CEIL1: 2956,   // 仮K2：西棟天井 CH2400
+  U2F: 3506,     // 仮K3：2F床下端（床構成330）
+};
+const P = 0.3;
+const hA = (y) => 3220 + P * (y + 945);     // 西棟 北面（軒先 Y=-945）
+const hC = (y) => 3220 + P * (10050 - y);   // 南面（軒先 Y=10050）西棟〜下屋まで同一平面
+const hB = (y) => 3220 + P * (y - 1785);    // ガレージ棟 北面（軒先 Y=1785）
+const hR2 = (y) => 7975 - P * (y + 15);     // 2F 片流れ（北端 7975）
+const ROOFS = [
+  { id: 'A1', grp: 'r1', x0: 4972, x1: 10493, y0: -945, y1: 455, h: hA, t: 292, eave: 'y0' },
+  { id: 'A2', grp: 'r1', x0: 4972, x1: 10010, y0: 455, y1: 4555, h: hA, t: 292, ridge: 'y1' },
+  { id: 'C1', grp: 'r1', x0: 4972, x1: 10010, y0: 4555, y1: 8190, h: hC, t: 292, ridge: 'y0' },
+  { id: 'C3', grp: 'r1', x0: -489, x1: 4972, y0: 5915, y1: 8190, h: hC, t: 292, ridge: 'y0' },
+  { id: 'C2', grp: 'r1', x0: -489, x1: 18684, y0: 8190, y1: 10050, h: hC, t: 292, eave: 'y1' },
+  { id: 'B',  grp: 'r1', x0: -489, x1: 4972, y0: 1785, y1: 5915, h: hB, t: 292, eave: 'y0', ridge: 'y1' },
+  { id: 'R2', grp: 'r2', x0: 9523, x1: 18684, y0: -15, y1: 9140, h: hR2, t: 292, eave: 'y1' },
+];
+const RIDGES = [
+  { x0: 4972, x1: 10010, y: 4555, h: 4870 },
+  { x0: -489, x1: 4972, y: 5915, h: 4460 },
+];
+const WALLS = [
+  { id: 'E1', a: [5460, 0], b: [10010, 0], out: 'N', ext: true, bot: LV.FDN, top: 'r1',
+    ops: [[6620, 7025, 2298, 2586, 'win', null, { k: 'tate', hinge: 'W' }], [7343, 8122, 517, 2587, 'gdoor', null, { k: 'katte', hinge: 'E' }]] },
+  { id: 'E2', a: [10010, 0], b: [10010, 455], out: 'E', ext: true, bot: LV.FDN, top: 'r1', ops: [] },
+  { id: 'E6', a: [5460, 0], b: [5460, 2730], out: 'W', ext: true, bot: LV.FDN, top: 'r1',
+    ops: [[2045, 2500, 1936, 2389, 'win', null, { k: 'yoko' }]] },
+  { id: 'E7', a: [5460, 2730], b: [6370, 2730], out: 'S', ext: true, bot: LV.FDN, top: 'r1', ops: [] },
+  { id: 'E8', a: [6370, 2730], b: [6370, 9100], out: 'W', ext: true, bot: LV.FDN, top: 'r1',
+    ops: [[2940, 3880, 380, 2730, 'door', null, { hinge: 'S' }], [4320, 4620, 1195, 2765, 'win', null, { k: 'tate', hinge: 'N' }], [6435, 8120, 2198, 2765, 'win', null, { k: 'yoko' }]] },
+  { id: 'E5', a: [5460, 9100], b: [18200, 9100], out: 'S', ext: true, bot: LV.FDN, top: 'r1',
+    ops: [[7570, 8805, 1417, 2649, 'win', null, { k: 'yoko' }], [10260, 10665, 1417, 2585, 'win', null, { k: 'tate', hinge: 'E' }],
+          [12800, 14490, 372, 2805, 'gdoor', null, { k: 'hiki' }], [14620, 15400, 386, 2805, 'gdoor'], [15530, 17220, 372, 2805, 'gdoor', null, { k: 'hiki' }]] },
+  { id: 'E3', a: [10010, 455], b: [18200, 455], out: 'N', ext: true, bot: LV.FDN, top: 'r2',
+    ops: [[12800, 13580, 2015, 2586, 'win', null, { k: 'yoko' }], [13710, 14490, 2015, 2586, 'win', null, { k: 'yoko' }],
+          [14620, 15400, 2015, 2586, 'win', null, { k: 'yoko' }], [15530, 16310, 2015, 2586, 'win', null, { k: 'yoko' }],
+          [14620, 16310, 4897, 5866, 'win', null, { k: 'hiki' }], [12050, 12515, 5016, 5464, 'win', null, { k: 'yoko' }]] },
+  { id: 'E4a', a: [18200, 455], b: [18200, 8190], out: 'E', ext: true, bot: LV.FDN, top: 'r2',
+    ops: [[1655, 3345, 966, 3438, 'gdoor', null, { k: 'hiki' }], [5521, 8124, 518, 2986, 'gdoor', null, { k: 'hiki' }],
+          [1658, 3353, 4894, 5868, 'win', null, { k: 'hiki' }],
+          [5543, 6743, 3493, 5745, 'win', 5385], [6908, 8108, 3476, 5343, 'win', 4983]] },
+  { id: 'E4b', a: [18200, 8370], b: [18200, 9100], out: 'E', ext: true, bot: LV.FDN, top: 'r1', ops: [] },
+  { id: 'F3', a: [10010, 8190], b: [18200, 8190], out: 'S', ext: true, bot: 3570, top: 'r2',
+    ops: [[12800, 14490, 4096, 4865, 'win'], [14620, 15400, 4096, 4865, 'win'], [15530, 17220, 4096, 4865, 'win']] },
+  { id: 'F4', a: [10010, 455], b: [10010, 8190], out: 'W', ext: true, bot: 3480, top: 'r2',
+    ops: [[2800, 4485, 5398, 5965, 'win', null, { k: 'yoko' }]] },
+  { id: 'I1', a: [5460, 1820], b: [10010, 1820], ext: false, bot: LV.FL1, top: LV.CEIL1,
+    ops: [[8275, 9920, 556, 2556, 'slide', null, { mid: 9092, park: 'W', side: 'S' }]] },
+  { id: 'I2', a: [7280, 0], b: [7280, 1820], ext: false, bot: LV.FL1, top: LV.CEIL1,
+    ops: [[183, 1711, 556, 2556, 'ub']] },
+  { id: 'I3', a: [7280, 1820], b: [7280, 2730], ext: false, bot: LV.FL1, top: LV.CEIL1,
+    ops: [[1885, 2660, 556, 2556, 'hinge', null, { hinge: 'N', swing: 'E' }]] },
+  { id: 'I4', a: [6370, 2730], b: [9100, 2730], ext: false, bot: LV.DOMA, top: LV.CEIL1, ops: [] },
+  { id: 'I5', a: [9100, 2730], b: [9100, 5460], ext: false, bot: LV.DOMA, top: LV.CEIL1,
+    ops: [[2815, 4460, 556, 2556, 'slide', null, { mid: 3648, park: 'S', side: 'E' }], [4615, 5390, 556, 2556, 'hinge', null, { hinge: 'S', swing: 'W' }]] },
+  { id: 'I6', a: [6370, 4247], b: [9100, 4247], ext: false, bot: LV.DOMA, top: LV.CEIL1,
+    ops: [[6455, 8100, 406, 2556, 'slide', null, { mid: 7289, park: 'E', side: 'S' }]] },
+  { id: 'I7', a: [6370, 5460], b: [11828, 5460], ext: false, bot: LV.FL1, top: LV.CEIL1,
+    ops: [[9160, 9945, 556, 2556, 'hinge', null, { hinge: 'E', swing: 'S' }]] },
+  { id: 'I8', a: [10010, 5460], b: [10010, 9100], ext: false, bot: LV.FL1, top: LV.CEIL1,
+    ops: [[6455, 8095, 556, 2556, 'slide', null, { mid: 7272, park: 'N', side: 'W' }]] },
+  { id: 'I9', a: [10010, 455], b: [10010, 1820], ext: false, bot: LV.FL1, top: LV.U2F, ops: [] },
+  { id: 'I13', a: [10979, 2733], b: [11828, 2733], ext: false, bot: LV.FL1, top: 3190, ops: [] },
+  { id: 'I12', a: [11828, 455], b: [11828, 3125], ext: false, bot: LV.FL1, top: LV.U2F,
+    ops: [[1450, 3095, 1006, 3006, 'slide', null, { mid: 2282, park: 'S', side: 'E', flush: true }]] },
+  { id: 'I14', a: [11828, 5460], b: [11828, 8190], ext: false, bot: LV.FL1, top: LV.U2F, ops: [] },
+  { id: 'I14b', a: [11828, 8190], b: [11828, 9100], ext: false, bot: LV.FL1, top: 'r1', ops: [] },
+  { id: 'D1', a: [11828, 3125], b: [11828, 4550], ext: false, bot: LV.CEIL1, top: LV.U2F, ops: [] },
+  { id: 'D2', a: [11828, 4550], b: [11828, 5460], ext: false, bot: LV.CEIL1, top: LV.U2F, ops: [] },
+  { id: 'D3', a: [10010, 1820], b: [10010, 2792], ext: false, bot: LV.CEIL1, top: LV.U2F, ops: [] },
+  { id: 'J1', a: [11828, 455], b: [11828, 3185], ext: false, bot: LV.U2F, top: 'r2', g: 'f2', ops: [] },
+  { id: 'J2', a: [11828, 3185], b: [13650, 3185], ext: false, bot: LV.FL2, top: 'r2', g: 'f2',
+    ops: [[11920, 13560, 3836, 5836, 'slide', null, { mid: 12748, park: 'E', side: 'S' }]] },
+  { id: 'J3', a: [13650, 455], b: [13650, 3185], ext: false, bot: LV.FL2, top: 'r2', g: 'f2', ops: [] },
+  { id: 'J4', a: [10010, 4550], b: [11828, 4550], ext: false, bot: LV.FL2, top: 'r2', g: 'f2',
+    ops: [[10090, 11740, 3836, 5836, 'slide', null, { mid: 10930, park: 'E', side: 'N' }]] },
+  { id: 'J5', a: [11828, 4550], b: [11828, 8190], ext: false, bot: LV.U2F, top: 'r2', g: 'f2', ops: [] },
+];
+const FLOORS = [
+  [5460, 7280, 0, 1820, LV.FL1, 'ub'],
+  [7280, 10010, 0, 1820, LV.FL1, 'floor'],
+  [5460, 10010, 1820, 2730, LV.FL1, 'floor'],
+  [7740, 9100, 2730, 4247, LV.FL1, 'floor'],
+  [8190, 9100, 4247, 5460, LV.FL1, 'floor'],
+  [9100, 11828, 2730, 5460, LV.FL1, 'floor'],
+  [10010, 11828, 455, 2730, LV.FL1, 'floor'],
+  [6370, 10010, 5460, 9100, LV.FL1, 'floor'],
+  [10010, 11828, 5460, 9100, LV.FL1, 'floor'],
+  [11828, 18200, 4550, 7300, LV.FL1, 'floor'],
+  [6370, 7740, 2730, 4247, LV.DOMA, 'stone'],
+  [6370, 8190, 4247, 5460, LV.DOMA, 'mortar'],
+  [11828, 18200, 7300, 9100, LV.DOMA, 'tile'],
+  [11780, 18200, 455, 4550, LV.DK, 'floor'],
+];
+const FLOORS2 = [
+  [10010, 11830, 3185, 4550],
+  [10010, 10863, 2790, 3185],
+  [10010, 11830, 4550, 8190],
+  [11830, 18200, 455, 4550],
+];
+const CEILINGS1 = [
+  [5460, 10010, 0, 2730],
+  [6370, 10010, 2730, 9100],
+  [10010, 11828, 2790, 9100],
+];
+const STAIR = {
+  f1: { x0: 10070, x1: 10863, yStart: 2733, yEnd: 1365 },   // 北へ上る（6段）
+  mid: 10920, yTop: 515, tread: 227.6,
+  f2: { x0: 10977, x1: 11770, yStart: 1365, yEnd: 3185 },   // 南へ上る（8段）
+  n: 17, rise: (LV.FL2 - LV.FL1) / 17,
+};
+const ROOMS = [
+  [6370, 900, LV.FL1, 'UB'], [8650, 900, LV.FL1, '洗面脱衣室'], [6370, 2280, LV.FL1, 'トイレ'],
+  [7000, 3500, LV.DOMA, '玄関'], [7300, 4850, LV.DOMA, 'S.C.L'], [9900, 4000, LV.FL1, 'ホール'],
+  [8200, 7000, LV.FL1, '寝室（8帖）'], [10920, 7300, LV.FL1, 'W.I.C'], [15000, 2500, LV.DK, 'DK（15.8帖）'],
+  [13700, 6300, LV.FL1, 'リビング（10.5帖）'], [15000, 8200, LV.DOMA, '土間テラス（7帖）'],
+  [3000, 6800, 50, 'ガレージ'], [2600, 3500, 60, 'エントランスアプローチ'], [5900, 3500, 360, 'ポーチ'],
+  [19800, 2500, 800, 'ウッドデッキ'], [19800, 7700, 355, 'ウッドデッキ'], [7300, -1600, 360, 'ウッドデッキ'],
+  [6420, -2330, 2400, 'サウナ'], [4550, 1350, 200, '花壇'],
+  [12700, 1800, LV.FL2, 'OM機械室'], [15800, 2400, LV.FL2, 'ロフト（12.8帖）'], [10900, 3850, LV.FL2, '2F ホール'],
+  [10900, 6370, LV.FL2, '納戸'], [15000, 6370, LV.FL2 + 300, '吹抜'],
+];
+const SITE = [[28763, 14339], [28187, -2786], [-8643, -13968], [-12130, 9641], [-12791, 15287], [19409, 15287]];
+const ROAD_EDGE = [2, 3, 4]; // 道路境界線の頂点インデックス（西側）
+const TRUE_NORTH_DEG = 25.3; // 図面上方向から西へ
+const SITE_LAT = 35.9147, SITE_LON = 138.2406;   // 富士見町の代表点（敷地そのものの位置ではない。場所.json と同じ）
+const GAIKOU = {"説明":"外構。単位mm、座標は src/data.js の SITE と同じ。木の位置と大きさ＝敷地図（2026-02-19）から。塀・門の開き・木の種類は仮","木":[[5609,-8035,1784],[8607,-7798,1613],[11502,-6043,2030],[25735,-2163,2030],[26877,1316,2032],[27118,4670,1607],[27421,6976,1482],[23429,-200,1063],[14342,-5363,1480],[2972,-9262,1484],[362,-9955,1480],[20177,-4031,1480],[17178,-4241,1918],[22659,-2984,1992],[1906,14135,1090],[-251,14271,1090],[-3267,13825,1784],[1736,-2580,1786],[3736,-6786,1611],[-2526,-10322,1789],[-5496,-11500,1480],[-6905,-9189,1994],[-6610,13753,1784],[-1093,-2006,1063],[-8180,-5633,1480],[-8900,-2542,1226],[-7935,-12666,1480],[26757,9834,1757]],"木_説明":"[x, y, 枝の半径]。17番と23番だけ、今の図面の目隠しルーバーに当たるので西へ90cmずらした","菜園":null,"菜園_説明":"指示で芝生に（12/29）。敷地図にあった元の位置は 菜園_敷地図","菜園_敷地図":[12700,10750,24300,14350],"塀":{"高さ":1651,"横板":48,"ピッチ":69,"内側へ":150,"柱の間隔":1800,"門":[2500,9300],"説明":"木の横格子。図面の目隠し木製ルーバーと同じ寸法。境界の内側。門＝道路側で車の出入りのためにあける範囲（y）"}};                    // 外構.json（木・菜園・塀）。build.py が入れる
+const ASSUMPTIONS = [
+  '1F天井高：西棟 CH2400、DKは2F床下（CH2500）',
+  '2F床構成 330mm、屋根厚292（立面図）、外壁厚150',
+  '土間テラス床 FL-150（南面サッシ下端から推定）',
+  '吹抜の梁の高さ（上端 FL+2880・せい240）は図面に記載がなく仮',
+  '階段：平面図の線のとおり直線6段＋踊り場2枚＋直線8段（17段・蹴上193）。踊り場の中央の線は1段と読んだ。手すり壁の高さは仮',
+  'ポーチ GL+360、アプローチ・ガレージ土間 GL+50',
+  '内部建具高 FL+2000。窓・ドア・家具の扉は、歩く・飛ぶときに近づくと開く',
+  '家具・車は図面の破線位置に合わせた簡易形状',
+  '木28本の位置は敷地図（2026-02-19）から。木の種類と高さは仮。同じ図の菜園は芝生に変更',
+  '境界の塀（木の横格子）・芝生・車の出入口・ガレージ前の土間は図面に記載がなく仮',
+  '日影の場所は富士見町の代表点（敷地そのものではない）',
+  '敷地は平坦として表現（高低差の記載なし）',
+  '仕上げ色は仕様名からの近似色',
+];
+const PRODUCTS = {
+  stove: { W: 700, D: 570, H: 690, flue: 150, cx: 13775, cy: 5160 },
+  kitchen: { W: 2580, D: 980, H: 850, x0: 14705, y0: 2018 },
+  door: { barLen: 1000, barBot: 600, grooves: 26 },
+  sauna: { L: 1975, Dia: 1876, H: 2049 },
+  tub: { W: 1600, D: 800, H: 550 }, toilet: { W: 386, D: 692, H: 515 },
+};
+
+// ---- build.js ----
+const M = 0.001;
+const GROUPS = {};          // レイヤー名 → THREE.Group
+const WALKABLE = [];        // ウォークスルーの床判定
+const COLLIDE = [];         // ウォークスルーの壁判定
+let ROOT;
+const PARTS = [];           // { id, set, group, g, axis, pivot, ang | vec }
+const PSETS = {};           // 組の名前 → { front:正面の向き, near:開き始める距離m, parts }。窓・ドアは近い1枚だけ、家具（front あり）は届く範囲を全部開く
+let PART = null;            // 組み立て中の部品
+function addPart(group, set, def, fn, conf = {}) {
+  const g = new THREE.Group(); grp(group).add(g);
+  const s = (PSETS[set] ||= Object.assign({ name: set, near: 1.5, parts: [] }, conf));
+  const p = Object.assign({ id: `${set}_${s.parts.length + 1}`, set: s, group, g }, def); g.name = p.id;
+  PART = g; try { fn(); } finally { PART = null; }
+  s.parts.push(p); PARTS.push(p); return p;
+}
+const swing = (pivot, u, n, ang) => ({ pivot, axis: new THREE.Vector3().crossVectors(u, n).normalize(), ang: ang * Math.PI / 180 });
+
+function grp(name) {
+  if (PART) return PART;
+  if (!GROUPS[name]) { GROUPS[name] = new THREE.Group(); GROUPS[name].name = name; ROOT.add(GROUPS[name]); }
+  return GROUPS[name];
+}
+function rnd(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+function canvasTex(px, draw, sizeU, sizeV, srgb = true) {
+  const c = document.createElement('canvas'); c.width = c.height = px;
+  const g = c.getContext('2d'); draw(g, px);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = 8;
+  t.repeat.set(1 / sizeU, 1 / (sizeV || sizeU));
+  return t;
+}
+function noise(g, px, base, amp, n, seed) {
+  const r = rnd(seed); g.fillStyle = base; g.fillRect(0, 0, px, px);
+  for (let i = 0; i < n; i++) {
+    const v = (r() - 0.5) * amp; const a = Math.abs(v) / 255;
+    g.fillStyle = v > 0 ? `rgba(255,255,255,${a})` : `rgba(0,0,0,${a})`;
+    const s = 1 + r() * 2.5; g.fillRect(r() * px, r() * px, s, s);
+  }
+}
+function planks(g, px, cols, rows, base, vary, grain, seed, groove = 'rgba(0,0,0,0.35)') {
+  const r = rnd(seed); const h = px / rows;
+  for (let j = 0; j < rows; j++) {
+    const off = r() * px; const w = px / cols;
+    for (let i = -1; i < cols + 1; i++) {
+      const x = i * w + off % w; const dv = (r() - 0.5) * vary, dw = (r() - 0.5) * vary * 0.15; const c = base.map((v, ci) => Math.max(0, Math.min(255, v + dv + (ci === 0 ? dw : ci === 2 ? -dw : 0))));
+      g.fillStyle = `rgb(${c[0]|0},${c[1]|0},${c[2]|0})`; g.fillRect(x, j * h, w, h);
+      for (let k = 0; k < grain; k++) {
+        const y = j * h + r() * h; g.strokeStyle = `rgba(0,0,0,${0.04 + r() * 0.08})`; g.lineWidth = 0.6 + r();
+        g.beginPath(); g.moveTo(x, y); g.bezierCurveTo(x + w * 0.3, y + (r() - 0.5) * 4, x + w * 0.7, y + (r() - 0.5) * 4, x + w, y + (r() - 0.5) * 3); g.stroke();
+      }
+      g.fillStyle = groove; g.fillRect(x, j * h, 1.5, h);
+    }
+    g.fillStyle = groove; g.fillRect(0, j * h, px, 1.5);
+  }
+}
+const TL = new THREE.TextureLoader();
+const TEXDIR = 'assets/tex/';
+const ALL_TEX = [];
+function ltex(file, size, srgb, rot) {
+  const t = TL.load(TEXDIR + file + '.webp', () => { if (window.__onTex) window.__onTex(); });
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8;
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  const [u, v] = Array.isArray(size) ? size : [size, size];
+  t.repeat.set(1 / u, 1 / v); t.rotation = rot || 0;
+  ALL_TEX.push(t); return t;
+}
+function pbr(diff, nor, rough, size, o = {}) {
+  const m = std(Object.assign({
+    map: ltex(diff, size, true, o.rot), normalMap: nor ? ltex(nor, size, false, o.rot) : null,
+    roughnessMap: rough ? ltex(rough, size, false, o.rot) : null, roughness: 1,
+    normalScale: new THREE.Vector2(o.ns || 1, o.ns || 1),
+  }, o.m || {}));
+  return m;
+}
+const TEX = {};
+function makeTextures() {
+  TEX.fabric = canvasTex(256, (g, p) => {
+    noise(g, p, '#d9d3c6', 26, 14000, 3);
+    g.strokeStyle = 'rgba(0,0,0,0.05)'; for (let i = 0; i < p; i += 3) { g.beginPath(); g.moveTo(0, i); g.lineTo(p, i); g.stroke(); }
+  }, 0.25);
+  TEX.rug = canvasTex(512, (g, p) => {
+    noise(g, p, '#8f8b84', 40, 40000, 8);
+    g.strokeStyle = 'rgba(255,255,255,0.12)'; g.lineWidth = 10; g.strokeRect(24, 24, p - 48, p - 48);
+  }, 2.0);
+}
+const MAT = {};
+function std(o) { return new THREE.MeshStandardMaterial(Object.assign({ roughness: 0.85, metalness: 0 }, o)); }
+function makeMaterials() {
+  makeTextures();
+  MAT.siding = pbr('siding_diff', 'plaster_grey_04_nor_gl', 'plaster_grey_04_rough', 2.0, { ns: 1.2 });
+  MAT.plaster = pbr('plaster_diff', 'white_plaster_02_nor_gl', 'white_plaster_02_rough', 2.0, { ns: 0.35, m: { color: 0xfff6ea, envMapIntensity: 0.7 } });
+  MAT.roof = pbr('roof_diff', 'corrugated_iron_02_nor_gl', 'corrugated_iron_02_rough', 4.5, { rot: Math.PI / 2, ns: 0.6, m: { metalness: 0.55 } });
+  MAT.fascia = std({ color: 0x2b2c2e, metalness: 0.45, roughness: 0.5 });
+  MAT.soffit = pbr('soffit_diff', 'soffit_nor', 'oak_veneer_01_rough', 0.8, { ns: 0.6 });
+  MAT.ceil = pbr('ceil_diff', 'ceil_nor', 'white_oak_veneer_rough', 1.05, { ns: 0.5 });
+  MAT.floor = pbr('floor_diff', 'laminate_floor_02_nor_gl', 'laminate_floor_02_rough', 1.17, { ns: 0.6, m: { color: 0xa89c90, envMapIntensity: 0.45 } });
+  MAT.tile = pbr('tile_diff', 'large_square_pattern_01_nor_gl', 'large_square_pattern_01_rough', 1.8);
+  MAT.stone = pbr('rock_tile_floor_diff', 'rock_tile_floor_nor_gl', 'rock_tile_floor_rough', 1.6);
+  MAT.concrete = pbr('concrete_diff', 'concrete_floor_02_nor_gl', 'concrete_floor_02_rough', 2.5);
+  MAT.mortar = pbr('concrete_diff', 'concrete_floor_02_nor_gl', 'concrete_floor_02_rough', 1.5, { m: { color: 0xd9d6d0 } });
+  MAT.fdn = pbr('concrete_diff', 'concrete_floor_02_nor_gl', 'concrete_floor_02_rough', 1.2, { m: { color: 0xdedbd5 } });
+  MAT.deck = pbr('deck_diff', 'wood_floor_deck_nor_gl', 'wood_floor_deck_rough', 1.0);
+  MAT.deckR = pbr('deck_diff', 'wood_floor_deck_nor_gl', 'wood_floor_deck_rough', 1.0, { rot: Math.PI / 2 });
+  MAT.deckSide = pbr('deck_diff', 'wood_floor_deck_nor_gl', 'wood_floor_deck_rough', 1.0, { m: { color: 0x9a9480 } });
+  MAT.grass = pbr('grass_diff', 'leafy_grass_nor_gl', 'leafy_grass_rough', 3.0);
+  MAT.field = pbr('grass_diff', 'leafy_grass_nor_gl', 'leafy_grass_rough', 4.0, { m: { color: 0xc8c0a4 } });
+  MAT.asphalt = pbr('asphalt_02_diff', 'asphalt_02_nor_gl', 'asphalt_02_rough', 4.0);
+  MAT.oak = pbr('oak_veneer_01_diff', 'oak_veneer_01_nor_gl', 'oak_veneer_01_rough', 1.2, { ns: 0.4 });
+  MAT.cedar = pbr('soffit_diff', 'soffit_nor', 'oak_veneer_01_rough', 0.8, { m: { color: 0xd8a070 } });
+  MAT.trim = pbr('oak_veneer_01_diff', 'oak_veneer_01_nor_gl', 'oak_veneer_01_rough', 1.2, { ns: 0.3, m: { color: 0x9a6848 } }); // ブラックチェリー近似
+  MAT.leaf = pbr('oak_veneer_01_diff', 'oak_veneer_01_nor_gl', 'oak_veneer_01_rough', 1.2, { ns: 0.3, m: { color: 0xb88a68 } });
+  MAT.sash = std({ color: 0x46474a, metalness: 0.55, roughness: 0.4 });
+  MAT.sashIn = std({ color: 0x1e1f21, metalness: 0.4, roughness: 0.45 });
+  MAT.glass = new THREE.MeshPhysicalMaterial({ color: 0xc8dadf, metalness: 0, roughness: 0.03, transparent: true, opacity: 0.2, depthWrite: false, side: THREE.DoubleSide, envMapIntensity: 1.8 });
+  MAT.frosted = new THREE.MeshPhysicalMaterial({ color: 0xeef2f3, roughness: 0.55, transparent: true, opacity: 0.8, side: THREE.DoubleSide });
+  MAT.door = std({ color: 0x3e3f42, metalness: 0.3, roughness: 0.45 });
+  MAT.steel = std({ color: 0x1c1d1f, metalness: 0.65, roughness: 0.4 });
+  MAT.silver = std({ color: 0xcdd0d4, metalness: 0.95, roughness: 0.22 });
+  MAT.stainless = std({ color: 0xb9bcc0, metalness: 0.9, roughness: 0.35 });
+  MAT.ub = std({ color: 0xc4c8ca, roughness: 0.5 });
+  MAT.white = std({ color: 0xf5f5f3, roughness: 0.3 });
+  MAT.porcelain = new THREE.MeshPhysicalMaterial({ color: 0xfbfbf9, roughness: 0.12, clearcoat: 1, clearcoatRoughness: 0.08 });
+  MAT.kitchen = std({ color: 0x2a2b2e, roughness: 0.55, metalness: 0.1 });
+  MAT.louver = pbr('oak_veneer_01_diff', 'oak_veneer_01_nor_gl', 'oak_veneer_01_rough', 1.2, { ns: 0.3, m: { color: 0x7a5238 } });   // ルーバーの木目（ブラウン）
+  MAT.ktop = std({ color: 0xb4b6b8, metalness: 0.9, roughness: 0.38 }); MAT.ksink = std({ color: 0x17181a, roughness: 0.45 }); MAT.hood = std({ color: 0x141416, roughness: 0.45, metalness: 0.3 });
+  MAT.fridge = std({ color: 0xd8d6d1, roughness: 0.42, metalness: 0.15 }); MAT.ubfloor = std({ color: 0x9a9c9b, roughness: 0.7 });
+  MAT.counter = std({ color: 0x323336, roughness: 0.35, metalness: 0.05 });
+  MAT.ih = std({ color: 0x0c0c0e, roughness: 0.08, metalness: 0.2 });
+  MAT.fabric = std({ map: TEX.fabric, roughness: 1 });
+  MAT.rug = std({ map: TEX.rug, roughness: 1 });
+  MAT.chair = std({ color: 0x6b7883, roughness: 0.8 });
+  MAT.dark = std({ color: 0x222325, roughness: 0.55 });
+  MAT.hearth = pbr('tile_diff', 'large_square_pattern_01_nor_gl', 'large_square_pattern_01_rough', 0.9, { m: { color: 0x6a6866 } });
+  MAT.bed = std({ color: 0xefebe4, roughness: 1 });
+  MAT.linen = std({ color: 0xb9b2a6, roughness: 1 });
+  MAT.leafGreen = std({ color: 0x55743a, roughness: 0.9 });
+  MAT.treeLeaf = std({ color: 0x5d8038, roughness: 0.8, side: THREE.DoubleSide }); MAT.treeLeaf2 = std({ color: 0x749440, roughness: 0.8, side: THREE.DoubleSide });
+  MAT.leafGreen2 = std({ color: 0x728a40, roughness: 0.9 });
+  MAT.trunk = std({ color: 0x5b4636, roughness: 1 });
+  MAT.soil = std({ color: 0x4e3f31, roughness: 1 });
+  MAT.pv = new THREE.MeshPhysicalMaterial({ color: 0x18222e, metalness: 0.3, roughness: 0.12, clearcoat: 1, clearcoatRoughness: 0.05 });
+  MAT.car = new THREE.MeshPhysicalMaterial({ color: 0xdfe2e5, metalness: 0.6, roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.06 });
+  MAT.tire = std({ color: 0x18181a, roughness: 0.9 });
+  MAT.carGlass = std({ color: 0x1a2026, metalness: 0.3, roughness: 0.08 });
+  MAT.boundary = std({ color: 0xe8e6e0, roughness: 0.9 });
+  MAT.light = std({ color: 0xffffff, emissive: 0xfff1dc, emissiveIntensity: 0.0, roughness: 0.4 });
+  MAT.mirror = std({ color: 0xffffff, metalness: 1, roughness: 0.02 });
+  MAT.water = new THREE.MeshPhysicalMaterial({ color: 0xa9c6cf, roughness: 0.02, transparent: true, opacity: 0.55 });
+  for (const k of Object.keys(MAT)) MAT[k].name = k;
+}
+function worldUV(geo) {
+  const pos = geo.attributes.position; const nor = geo.attributes.normal; const uv = new Float32Array(pos.count * 2);
+  for (let i = 0; i < pos.count; i++) {
+    const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i);
+    const nx = Math.abs(nor.getX(i)), ny = Math.abs(nor.getY(i)), nz = Math.abs(nor.getZ(i));
+    let u, v;
+    if (ny >= nx && ny >= nz) { u = x; v = z; } else if (nx >= nz) { u = z; v = y; } else { u = x; v = y; }
+    uv[i * 2] = u; uv[i * 2 + 1] = v;
+  }
+  geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  return geo;
+}
+function mesh(geo, mat, group, opt = {}) {
+  if (!geo.attributes.normal) geo.computeVertexNormals();
+  if (opt.uv !== false) worldUV(geo);
+  const m = new THREE.Mesh(geo, mat);
+  m.castShadow = opt.cast !== false; m.receiveShadow = true;
+  grp(group).add(m);
+  if (opt.walk && !PART) WALKABLE.push(m);
+  if (opt.collide && !PART) COLLIDE.push(m);
+  if (opt.name) m.name = opt.name;
+  return m;
+}
+function box(x0, x1, y0, y1, h0, h1, mat, group, opt) {
+  const g = new THREE.BoxGeometry((x1 - x0) * M, (h1 - h0) * M, (y1 - y0) * M);
+  g.translate((x0 + x1) / 2 * M, (h0 + h1) / 2 * M, (y0 + y1) / 2 * M);
+  return mesh(g, mat, group, opt);
+}
+function prism(pts, h0, h1, mat, group, opt) {
+  const s = new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x * M, y * M)));
+  const g = new THREE.ExtrudeGeometry(s, { depth: (h1 - h0) * M, bevelEnabled: false });
+  g.rotateX(Math.PI / 2); g.translate(0, h1 * M, 0);
+  return mesh(g, mat, group, opt);
+}
+function cyl(x, y, h0, h1, r, mat, group, seg = 24, opt) {
+  const g = new THREE.CylinderGeometry(r * M, r * M, (h1 - h0) * M, seg);
+  g.translate(x * M, (h0 + h1) / 2 * M, y * M);
+  return mesh(g, mat, group, Object.assign({ uv: false }, opt));
+}
+function triGeo(groupsTris) {
+  const pos = []; const groups = []; let start = 0;
+  groupsTris.forEach((tris, gi) => {
+    tris.forEach((t) => t.forEach((p) => pos.push(p[0] * M, p[1] * M, p[2] * M)));
+    const cnt = tris.length * 3; groups.push([start, cnt, gi]); start += cnt;
+  });
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  groups.forEach(([s, c, i]) => g.addGroup(s, c, i));
+  g.computeVertexNormals();
+  return g;
+}
+function quad(a, b, c, d, hint) {
+  const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2];
+  const vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2];
+  const n = [uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx];
+  const dot = n[0] * hint[0] + n[1] * hint[1] + n[2] * hint[2];
+  return dot >= 0 ? [[a, b, c], [a, c, d]] : [[a, c, b], [a, d, c]];
+}
+function slab(x0, x1, y0, y1, h, t, mats, group, opt) {
+  const T = (x, y) => [x, h(y), y], B = (x, y) => [x, h(y) - t, y];
+  const top = quad(T(x0, y0), T(x1, y0), T(x1, y1), T(x0, y1), [0, 1, 0]);
+  const bot = quad(B(x0, y0), B(x1, y0), B(x1, y1), B(x0, y1), [0, -1, 0]);
+  const sides = [
+    ...quad(T(x0, y0), T(x1, y0), B(x1, y0), B(x0, y0), [0, 0, -1]),
+    ...quad(T(x0, y1), T(x1, y1), B(x1, y1), B(x0, y1), [0, 0, 1]),
+    ...quad(T(x0, y0), T(x0, y1), B(x0, y1), B(x0, y0), [-1, 0, 0]),
+    ...quad(T(x1, y0), T(x1, y1), B(x1, y1), B(x1, y0), [1, 0, 0]),
+  ];
+  const g = triGeo([top, bot, sides]);
+  return mesh(g, mats, group, opt);
+}
+function roofTopAt(grpName, x, y) {
+  let best = null;
+  for (const r of ROOFS) {
+    if (r.grp !== grpName) continue;
+    if (x >= r.x0 - 1 && x <= r.x1 + 1 && y >= r.y0 - 1 && y <= r.y1 + 1) {
+      const v = r.h(y) - r.t; if (best === null || v > best) best = v;
+    }
+  }
+  return best;
+}
+function roofSlab(x0, x1, y0, y1, r, mats) {
+  const E = { A1: 'x0 x1 y0', A2: 'x0', C1: 'x0', C3: 'x0', C2: 'x0 x1 y1', B: 'x0 y0', R2: 'x0 x1 y0 y1' }[r.id].split(' ');
+  const ex = (k, v) => E.includes(k) && Math.abs(v - r[k]) < 1; const [top, bot, fa] = mats;
+  for (const [d0, d1, in_, m] of [[0, 40, 0, [top, fa, fa]], [40, 166, 30, [fa, fa, fa]], [166, r.t, 47, [fa, bot, fa]]]) {
+    const cut = (k, v, s, d) => { if (!ex(k, v)) return v; if (r.eave === k) return v + s * (d * P + (in_ ? 19 * (in_ === 30 ? 1 : 2) : 0)); return v + s * (in_ ? in_ - 15 : 0); };
+    const xa = ex('x0', x0) ? x0 + in_ : x0, xb = ex('x1', x1) ? x1 - in_ : x1;
+    const yT = [cut('y0', y0, 1, d0), cut('y1', y1, -1, d0)], yB = [cut('y0', y0, 1, d1), cut('y1', y1, -1, d1)];
+    const T = (x, i) => [x, r.h(yT[i]) - d0, yT[i]], B = (x, i) => [x, r.h(yB[i]) - d1, yB[i]];
+    mesh(triGeo([quad(T(xa, 0), T(xb, 0), T(xb, 1), T(xa, 1), [0, 1, 0]), quad(B(xa, 0), B(xb, 0), B(xb, 1), B(xa, 1), [0, -1, 0]), [
+      ...quad(T(xa, 0), T(xb, 0), B(xb, 0), B(xa, 0), [0, 0, -1]), ...quad(T(xa, 1), T(xb, 1), B(xb, 1), B(xa, 1), [0, 0, 1]),
+      ...quad(T(xa, 0), T(xa, 1), B(xa, 1), B(xa, 0), [-1, 0, 0]), ...quad(T(xb, 0), T(xb, 1), B(xb, 1), B(xb, 0), [1, 0, 0])]]), m, 'roof');
+  }
+}
+function buildRoofs() {
+  const outer = [MAT.roof, MAT.soffit, MAT.fascia];
+  for (const r of ROOFS) {
+    if (r.id === 'R2') {
+      const inner = [MAT.roof, MAT.ceil, MAT.fascia];
+      const X0 = 10010, X1 = 18200, Y0 = 455, Y1 = 8190;
+      roofSlab(X0, X1, Y0, Y1, r, inner);
+      roofSlab(r.x0, X0, r.y0, r.y1, r, outer);
+      roofSlab(X1, r.x1, r.y0, r.y1, r, outer);
+      roofSlab(X0, X1, r.y0, Y0, r, outer);
+      roofSlab(X0, X1, Y1, r.y1, r, outer);
+    } else if (r.id === 'C2') {
+      roofSlab(r.x0, 11828, r.y0, r.y1, r, outer);
+      roofSlab(11828, 18200, r.y0, 9100, r, [MAT.roof, MAT.ceil, MAT.fascia]);
+      roofSlab(11828, 18200, 9100, r.y1, r, outer);
+      roofSlab(18200, r.x1, r.y0, r.y1, r, outer);
+    } else {
+      roofSlab(r.x0, r.x1, r.y0, r.y1, r, outer);
+    }
+  }
+  for (const r of ROOFS) {
+    const hh = (y) => r.h(y) + 6, m = [MAT.fascia, MAT.fascia, MAT.fascia];
+    if (r.ridge) { const y = r[r.ridge]; slab(r.x0, r.x1, r.ridge === 'y0' ? y : y - 80, r.ridge === 'y0' ? y + 80 : y, hh, 12, m, 'roof'); }
+    if (['A1', 'A2', 'C1', 'C3', 'C2', 'B', 'R2'].includes(r.id)) slab(r.x0, r.x0 + 80, r.y0, r.y1, hh, 12, m, 'roof');
+    if (['A1', 'C2', 'R2'].includes(r.id)) slab(r.x1 - 80, r.x1, r.y0, r.y1, hh, 12, m, 'roof');
+  }
+  box(9523, 18684, -15, 25, 7935, 7978, MAT.fascia, 'roof');
+  const R2 = ROOFS.find((r) => r.id === 'R2');
+  for (let i = 0; i < 9; i++) {
+    const x0 = 10005 + i * 910, x1 = x0 + 902;
+    const hp = (y) => R2.h(y) + 79;
+    slab(x0, x1, 768, 2512, hp, 76, [MAT.pv, MAT.sash, MAT.silver], 'roof', { uv: false });
+  }
+  slab(10005, 18195, 556, 762, (y) => R2.h(y) + 255, 253, [MAT.fascia, MAT.fascia, MAT.fascia], 'roof', { uv: false });   // 棟側の箱（立面図）
+  const cx = PRODUCTS.stove.cx, cy = PRODUCTS.stove.cy; const hr = R2.h(cy);
+  cyl(cx, cy, hr - 300, 7434, 101, MAT.silver, 'roof');
+  cyl(cx, cy, 7434, 7452, 150, MAT.silver, 'roof');
+  cyl(cx, cy, 7452, 7564, 112, MAT.silver, 'roof');
+  cyl(cx, cy, 7564, 7626, 150, MAT.silver, 'roof');
+  cyl(cx, cy, hr - 10, hr + 60, 220, MAT.fascia, 'roof');
+}
+const DIRV = { N: [0, -1], S: [0, 1], E: [1, 0], W: [-1, 0] };
+function wallTop(w, X, Y) {
+  if (typeof w.top === 'number') return w.top;
+  const v = roofTopAt(w.top, X, Y); return v === null ? 3000 : v - 5;
+}
+function buildWall(w) {
+  let a = w.a, b = w.b; const horiz = a[1] === b[1];
+  const ext = !!w.ext; const tin = ext ? 60 : 60, tout = ext ? 90 : 60;
+  let d = [Math.sign(b[0] - a[0]), Math.sign(b[1] - a[1])];
+  let zdir = [-d[1], d[0]];           // d×up を平面(X,Y)で
+  const want = ext ? DIRV[w.out] : zdir;
+  if (zdir[0] * want[0] + zdir[1] * want[1] < 0) { [a, b] = [b, a]; d = [-d[0], -d[1]]; zdir = [-d[1], d[0]]; }
+  const L = Math.abs(horiz ? b[0] - a[0] : b[1] - a[1]);
+  const e0 = ext ? 90 : 0, e1 = ext ? 90 : 0;
+  const sOf = (v) => (horiz ? (v - a[0]) * d[0] : (v - a[1]) * d[1]);
+  const P = (s) => (horiz ? [a[0] + d[0] * s, a[1]] : [a[0], a[1] + d[1] * s]);
+  const bot = w.bot;
+  const ops = (w.ops || []).map((o) => {
+    let s0 = sOf(o[0]), s1 = sOf(o[1]); let h1a = o[3], h1b = o[5] != null ? o[5] : o[3];
+    if (s0 > s1) { [s0, s1] = [s1, s0]; [h1a, h1b] = [h1b, h1a]; }
+    return { s0, s1, h0: o[2], h1a, h1b, type: o[4], opt: o[6] || {}, mid: o[6] && o[6].mid ? sOf(o[6].mid) : (s0 + s1) / 2, notch: o[2] <= bot + 20 };
+  }).sort((p, q) => p.s0 - q.s0);
+  const samples = new Set([-e0, L + e1]);
+  for (let s = 0; s < L; s += 100) samples.add(s);
+  for (const k of [455, 4555, 5915, 8190, 8285]) { const s = sOf(k); if (s > -e0 && s < L + e1) samples.add(s); }
+  const ss = [...samples].sort((p, q) => p - q);
+  const topPts = ss.map((s) => { const p = P(Math.max(0, Math.min(L, s))); return [s, wallTop(w, p[0], p[1])]; });
+  const outline = [[-e0, bot]];
+  for (const o of ops.filter((o) => o.notch)) { outline.push([o.s0, bot], [o.s0, o.h1a], [o.s1, o.h1b], [o.s1, bot]); }
+  outline.push([L + e1, bot]);
+  for (let i = topPts.length - 1; i >= 0; i--) outline.push(topPts[i]);
+  const shape = new THREE.Shape(outline.map(([s, h]) => new THREE.Vector2(s * M, h * M)));
+  for (const o of ops.filter((o) => !o.notch)) {
+    shape.holes.push(new THREE.Path([[o.s0, o.h0], [o.s1, o.h0], [o.s1, o.h1b], [o.s0, o.h1a]].map(([s, h]) => new THREE.Vector2(s * M, h * M))));
+  }
+  const geo = new THREE.ExtrudeGeometry(shape, { depth: (tin + tout) * M, bevelEnabled: false, curveSegments: 1 });
+  geo.translate(0, 0, -tin * M);
+  const pos = geo.attributes.position; const nCap = geo.groups[0].count; const half = nCap / 2;
+  geo.clearGroups();
+  const z0 = pos.getZ(0);
+  const firstIsInner = Math.abs(z0 + tin * M) < 1e-6;
+  geo.addGroup(0, half, firstIsInner ? 0 : 1);
+  geo.addGroup(half, half, firstIsInner ? 1 : 0);
+  geo.addGroup(nCap, pos.count - nCap, 2);
+  const mtx = new THREE.Matrix4().makeBasis(
+    new THREE.Vector3(d[0], 0, d[1]), new THREE.Vector3(0, 1, 0), new THREE.Vector3(zdir[0], 0, zdir[1]));
+  mtx.setPosition(a[0] * M, 0, a[1] * M);
+  geo.applyMatrix4(mtx);
+  geo.computeVertexNormals();
+  const g = w.g || (w.top === 'r2' && !ext && w.bot >= LV.U2F ? 'f2' : (w.bot >= 3400 ? 'f2' : 'walls'));
+  const inMat = MAT.plaster, outMat = ext ? MAT.siding : MAT.plaster, sideMat = ext ? MAT.siding : MAT.plaster;
+  mesh(geo, [inMat, outMat, sideMat], g, { collide: true });
+  for (const o of ops) buildOpening(o, mtx, ext, tin, tout, g, w);
+}
+function localBox(mtx, s0, s1, h0, h1, z0, z1, mat, group, opt) {
+  const g = new THREE.BoxGeometry((s1 - s0) * M, (h1 - h0) * M, (z1 - z0) * M);
+  g.translate((s0 + s1) / 2 * M, (h0 + h1) / 2 * M, (z0 + z1) / 2 * M);
+  g.applyMatrix4(mtx);
+  return mesh(g, mat, group, opt);
+}
+function localPoly(mtx, pts, z0, z1, mat, group, holePts, opt) {
+  const sh = new THREE.Shape(pts.map(([s, h]) => new THREE.Vector2(s * M, h * M)));
+  if (holePts) sh.holes.push(new THREE.Path(holePts.map(([s, h]) => new THREE.Vector2(s * M, h * M))));
+  const g = new THREE.ExtrudeGeometry(sh, { depth: (z1 - z0) * M, bevelEnabled: false, curveSegments: 1 });
+  g.translate(0, 0, z0 * M); g.applyMatrix4(mtx);
+  return mesh(g, mat, group, opt);
+}
+function frameRing(mtx, s0, s1, h0, h1a, h1b, fw, z0, z1, mat, group, withBottom = true) {
+  const slope = (h1b - h1a) / (s1 - s0);
+  const out = [[s0, h0], [s1, h0], [s1, h1b], [s0, h1a]];
+  const ib = withBottom ? h0 + fw : h0;
+  const inn = [[s0 + fw, ib], [s1 - fw, ib], [s1 - fw, h1a + slope * (s1 - fw - s0) - fw], [s0 + fw, h1a + slope * fw - fw]];
+  if (withBottom) return localPoly(mtx, out, z0, z1, mat, group, inn, { uv: false });
+  localBox(mtx, s0, s0 + fw, h0, h1a, z0, z1, mat, group, { uv: false });
+  localBox(mtx, s1 - fw, s1, h0, h1b, z0, z1, mat, group, { uv: false });
+  localBox(mtx, s0, s1, Math.min(h1a, h1b) - fw, Math.max(h1a, h1b), z0, z1, mat, group, { uv: false });
+}
+function glassPane(mtx, pts, z, group, mat = MAT.glass) {
+  const sh = new THREE.Shape(pts.map(([s, h]) => new THREE.Vector2(s * M, h * M)));
+  const g = new THREE.ShapeGeometry(sh); g.translate(0, 0, z * M); g.applyMatrix4(mtx);
+  const m = new THREE.Mesh(g, mat); m.castShadow = false; m.receiveShadow = false; m.renderOrder = 2;
+  grp(group).add(m); return m;
+}
+
+function buildOpening(o, mtx, ext, tin, tout, group, w) {
+  const { s0, s1, h0, h1a, h1b, type } = o; const W = s1 - s0; const fw = 45;
+  const slope = (h1b - h1a) / W;
+  const hAt = (s) => h1a + slope * (s - s0);
+  const U = { uv: false }, k = o.opt.k, set = `${w.id}-${Math.round(s0)}-${h0}`;
+  const ex = new THREE.Vector3().setFromMatrixColumn(mtx, 0), ez = new THREE.Vector3().setFromMatrixColumn(mtx, 2), up = new THREE.Vector3(0, 1, 0);
+  const at = (s, h, z) => new THREE.Vector3(s * M, h * M, z * M).applyMatrix4(mtx);
+  const along = (v, dir) => Math.sign(v.x * DIRV[dir][0] + v.z * DIRV[dir][1]);      // 方角が局所軸の＋側なら 1
+  const side = (sa, sb, z, n, ang) => {                                                // 縦軸まわりの開き（吊元は o.opt.hinge の方角）
+    const end = along(ex, o.opt.hinge) > 0; return swing(at(end ? sb : sa, 0, z), ex.clone().multiplyScalar(end ? -1 : 1), n, ang);
+  };
+  if (type === 'win' || type === 'gdoor') {
+    const zf0 = tout - 78, zf1 = tout - 5;
+    frameRing(mtx, s0, s1, h0, h1a, h1b, fw, zf0, zf1, MAT.sash, group);
+    if (k === 'hiki') {
+      const pw = (W - 2 * fw) / 2;
+      for (const i of [0, 1]) {
+        const a = s0 + fw + i * (pw - 18), b = a + pw + 18, z = zf0 + (i ? 40 : 8);
+        addPart(group, set, { vec: ex.clone().multiplyScalar((i ? -1 : 1) * (pw - 70) * M) }, () => {
+          frameRing(mtx, a, b, h0 + fw, h1a - fw, h1a - fw, 38, z, z + 28, MAT.sash, group);
+          glassPane(mtx, [[a + 38, h0 + fw + 38], [b - 38, h0 + fw + 38], [b - 38, h1a - fw - 38], [a + 38, h1a - fw - 38]], z + 14, group);
+          const hx = i ? a + 9 : b - 29, hc = Math.min(h0 + 975, (h0 + h1a) / 2);
+          localBox(mtx, hx, hx + 20, hc - 125, hc + 125, z - 12, z, MAT.sashIn, group, U);   // 引手
+        });
+      }
+    } else {
+      const a = s0 + fw, b = s1 - fw, top = h1a - fw;
+      const pane = () => {
+        if (k || (Math.abs(slope) < 1e-6 && W > 350)) frameRing(mtx, a, b, h0 + fw, h1a - fw, h1b - fw, 28, zf0 + 20, zf0 + 55, MAT.sash, group);
+        glassPane(mtx, [[a, h0 + fw], [b, h0 + fw], [b, hAt(b) - fw], [a, hAt(a) - fw]], zf0 + 38, group);
+      };
+      if (!k) pane();
+      else {
+        const zo = zf1 + 2;
+        const def = k === 'yoko' ? swing(at(a, top, zo), up.clone().negate(), ez, 55) : side(a, b, zo, ez, k === 'tate' ? 80 : 88);
+        addPart(group, set, def, () => {
+          pane();
+          if (k === 'yoko') return void localBox(mtx, (a + b) / 2 - 50, (a + b) / 2 + 50, h0 + fw + 4, h0 + fw + 22, zf0 + 4, zf0 + 20, MAT.sashIn, group, U);
+          const hs = along(ex, o.opt.hinge) > 0 ? a + 5 : b - 23, hc = k === 'katte' ? h0 + 1000 : (h0 + h1a) / 2;
+          localBox(mtx, hs, hs + 18, hc - 60, hc + 60, zf0 - 20, zf0 + 20, MAT.sashIn, group, U);
+          if (k === 'katte') localBox(mtx, hs, hs + 18, hc - 60, hc + 60, zf0 + 55, zf0 + 95, MAT.silver, group, U);
+        });
+      }
+    }
+    if (ext) {
+      if (type === 'win') localBox(mtx, s0 - 25, s1 + 25, h0 - 22, h0, tout - 5, tout + 38, MAT.sash, group, U);
+      frameRing(mtx, s0, s1, h0, h1a, h1b, 22, -tin - 14, zf0, MAT.white, group, type === 'win');
+      if (type === 'win') localBox(mtx, s0 - 18, s1 + 18, h0 - 6, h0 + 22, -tin - 28, zf0, MAT.white, group, U);
+    }
+  } else if (type === 'door') {
+    const D = PRODUCTS.door;
+    frameRing(mtx, s0, s1, h0, h1a, h1b, 55, tout - 85, tout - 5, MAT.sash, group, false);
+    localBox(mtx, s0 - 10, s1 + 10, h0 - 10, h0 + 12, tout - 90, tout + 30, MAT.silver, group, U);            // 下枠（ステンレス沓摺）
+    const lz0 = tout - 75, lz1 = tout - 15; const top = hAt(s0) - 55;
+    addPart(group, set, side(s0 + 55, s1 - 55, lz1, ez, 85), () => {
+    localBox(mtx, s0 + 55, s1 - 55, h0 + 12, top, lz0, lz1, MAT.door, group, U);
+    const gw = (s1 - s0 - 110 - 120) / D.grooves;
+    for (let i = 0; i <= D.grooves; i++) {
+      const gx = s0 + 55 + 60 + i * gw;
+      localBox(mtx, gx - 4, gx + 4, h0 + 80, top - 80, lz1 - 2, lz1 + 4, MAT.sash, group, U);
+    }
+    const hx = s0 + 55 + 110;
+    localBox(mtx, hx, hx + 32, h0 + D.barBot, h0 + D.barBot + D.barLen, lz1 + 45, lz1 + 75, MAT.silver, group, U);
+    for (const hh of [D.barBot + 60, D.barBot + D.barLen - 60]) localBox(mtx, hx + 6, hx + 26, h0 + hh, h0 + hh + 25, lz1, lz1 + 45, MAT.silver, group, U);
+    localBox(mtx, hx, hx + 140, h0 + 1000, h0 + 1030, lz0 - 50, lz0, MAT.silver, group, U);
+    });
+    frameRing(mtx, s0, s1, h0, h1a, h1b, 22, -tin - 14, tout - 85, MAT.white, group, false);
+  } else {
+    let zz0 = -tin - 12, zz1 = tout + 12; const bk = o.opt.flush ? 48 : 66;
+    if (o.opt.flush) { if (along(ez, o.opt.side) > 0) zz0 = -tin + 10; else zz1 = tout - 10; }   // 裏側（階段）には枠を出さない
+    localBox(mtx, s0, s0 + 25, h0, hAt(s0), zz0, zz1, MAT.trim, group, U);
+    localBox(mtx, s1 - 25, s1, h0, hAt(s1), zz0, zz1, MAT.trim, group, U);
+    localBox(mtx, s0, s1, hAt(s0) - 25, hAt(s0), zz0, zz1, MAT.trim, group, U);
+    const lh = hAt(s0) - 25 - h0 - 10;
+    if (type === 'hinge') {
+      const sg = along(ez, o.opt.swing), a = s0 + 28, b = s1 - 28, zf = sg > 0 ? tout : -tin, zb = zf - sg * 36;
+      addPart(group, set, side(a, b, zf, ez.clone().multiplyScalar(sg), 88), () => {
+        localBox(mtx, a, b, h0 + 10, h0 + 10 + lh, Math.min(zf, zb), Math.max(zf, zb), MAT.leaf, group, U);
+        const end = along(ex, o.opt.hinge) > 0, hs = end ? a + 50 : b - 170;
+        for (const [z, q] of [[Math.max(zf, zb), 1], [Math.min(zf, zb), -1]]) localBox(mtx, hs, hs + 120, h0 + 900, h0 + 918, Math.min(z, z + q * 50), Math.max(z, z + q * 50), MAT.silver, group, U);
+      });
+    } else if (type === 'slide') {
+      const mid = o.mid, pk = along(ex, o.opt.park), sg = along(ez, o.opt.side), zs = (u, v) => [Math.min(sg * u, sg * v), Math.max(sg * u, sg * v)];
+      const [f0, f1] = pk > 0 ? [mid, s1 - 25] : [s0 + 25, mid], [c0, c1] = pk > 0 ? [s0 + 25, mid + 25] : [mid - 25, s1 - 25];
+      localBox(mtx, f0, f1, h0, hAt(s0) - 25, ...zs(-Math.min(bk, 60), 0), MAT.plaster, group, { collide: true });
+      localBox(mtx, mid - 21, mid + 21, h0, hAt(s0) - 25, ...zs(-bk, 2), MAT.trim, group, U);
+      addPart(group, set, { vec: ex.clone().multiplyScalar(pk * (c1 - c0 - 35) * M) }, () => {
+        localBox(mtx, c0, c1, h0 + 8, h0 + 10 + lh, ...zs(10, 43), MAT.leaf, group, U);
+        const hs = pk > 0 ? c0 + 45 : c1 - 65;
+        for (const z of [[43, 46], [7, 10]]) localBox(mtx, hs, hs + 20, h0 + 850, h0 + 1050, ...zs(...z), MAT.dark, group, U);
+      });
+    } else if (type === 'ub') {
+      frameRing(mtx, s0 + 25, s1 - 25, h0 + 10, h0 + 10 + lh, h0 + 10 + lh, 30, -5, 45, MAT.white, group);
+      const pw = (W - 110) / 2;
+      for (const i of [0, 1]) {
+        const a = s0 + 55 + i * (pw - 15), b = a + pw + 15, z = i ? 22 : -2;
+        addPart(group, set, { vec: ex.clone().multiplyScalar((i ? -1 : 1) * (pw - 20) * M) }, () => {
+          frameRing(mtx, a, b, h0 + 40, h0 + lh - 20, h0 + lh - 20, 25, z, z + 20, MAT.white, group);
+          localBox(mtx, a + 25, b - 25, h0 + 65, h0 + lh - 45, z + 6, z + 14, MAT.frosted, group, U);
+        });
+      }
+    }
+  }
+}
+function buildFloors() {
+  for (const [x0, x1, y0, y1, h, m] of FLOORS) {
+    const mat = MAT[m] || MAT.floor;
+    box(x0, x1, y0, y1, h - 150, h, [mat === MAT.floor ? MAT.trim : mat, mat === MAT.floor ? MAT.trim : mat, mat, mat, mat === MAT.floor ? MAT.trim : mat, mat === MAT.floor ? MAT.trim : mat], 'floor1', { walk: true });
+  }
+  box(5460, 18200, 0, 9100, LV.FDN - 50, LV.FDN, MAT.fdn, 'floor1', { cast: false });
+  for (const [x0, x1, y0, y1] of FLOORS2) {
+    box(x0, x1, y0, y1, LV.U2F, LV.FL2, [MAT.plaster, MAT.plaster, MAT.floor, MAT.ceil, MAT.plaster, MAT.plaster], 'f2', { walk: true });
+  }
+  for (const [x0, x1, y0, y1] of CEILINGS1) box(x0, x1, y0, y1, LV.CEIL1, LV.CEIL1 + 20, MAT.ceil, 'ceil', { cast: false });
+  box(11830, 18200, 4490, 4610, 3500, LV.FL2, MAT.trim, 'f2');
+}
+function buildStairs() {
+  const S = STAIR, r = S.rise, g = 'stairs', { f1, f2 } = S, T = S.tread;
+  const stepMat = [MAT.trim, MAT.trim, MAT.floor, MAT.trim, MAT.trim, MAT.trim], lv = (k) => LV.FL1 + k * r;   // lv(k)＝k段目の上面
+  const side = (x0, x1, pts, mat, grp = g, opt) => {
+    const s = new THREE.Shape(pts.map(([y, h]) => new THREE.Vector2(-y * M, h * M))), q = new THREE.ExtrudeGeometry(s, { depth: (x1 - x0) * M, bevelEnabled: false });
+    q.rotateY(Math.PI / 2); q.translate(x0 * M, 0, 0); return mesh(q, mat, grp, opt);
+  };
+  for (let k = 1; k <= 6; k++) {
+    const yb = f1.yStart - (k - 1) * T, ya = k === 6 ? f1.yEnd : yb - T;
+    box(f1.x0, f1.x1, ya - 2, yb, LV.FL1, lv(k) - 30, MAT.trim, g);
+    box(f1.x0, f1.x1, ya - 2, yb + 22, lv(k) - 30, lv(k), stepMat, g, { walk: true });
+  }
+  box(f1.x0, S.mid, S.yTop, f1.yEnd, LV.FL1, lv(7) - 30, MAT.trim, g);
+  box(f1.x0, S.mid, S.yTop, f1.yEnd + 22, lv(7) - 30, lv(7), stepMat, g, { walk: true });
+  box(S.mid, f2.x1, S.yTop, f2.yStart, LV.FL1, lv(8) - 30, [MAT.trim, MAT.trim, MAT.trim, MAT.trim, MAT.plaster, MAT.trim], g);
+  box(S.mid - 22, f2.x1, S.yTop, f2.yStart, lv(8) - 30, lv(8), stepMat, g, { walk: true });
+  for (let k = 9; k <= 16; k++) {
+    const ya = f2.yStart + (k - 9) * T, yb = k === 16 ? f2.yEnd : ya + T;
+    box(f2.x0, f2.x1, ya, yb + 2, lv(k) - 215, lv(k) - 30, MAT.trim, g);
+    box(f2.x0, f2.x1, ya - 22, yb + 2, lv(k) - 30, lv(k), stepMat, g, { walk: true });
+  }
+  box(f2.x0, f2.x1, f2.yEnd - 22, f2.yEnd, LV.FL2 - 30, LV.FL2, stepMat, g, { walk: true });
+  box(f2.x0, f2.x1, f2.yEnd - 5, f2.yEnd + 4, LV.U2F, LV.FL2 - 30, MAT.trim, g);
+  const nose = (y) => lv(9) + (y - f2.yStart) / T * r, ub = (y) => nose(y) - 250;
+  side(f2.x0 - 4, f2.x1 + 4, [[f2.yStart, ub(f2.yStart)], [f2.yEnd + 4, ub(f2.yEnd + 4)], [f2.yEnd + 4, ub(f2.yEnd + 4) + 40], [f2.yStart, ub(f2.yStart) + 40]], MAT.plaster);
+  const n1 = (y) => lv(1) + (f1.yStart - y) / T * r + 60, bw = 28, c7 = lv(7) + 90, c8 = lv(8) + 90;
+  side(f1.x0, f1.x0 + bw, [[f1.yStart, LV.FL1], [f1.yStart, n1(f1.yStart)], [f1.yEnd, n1(f1.yEnd) - 0], [f1.yEnd, c7], [S.yTop, c7], [S.yTop, LV.FL1]], MAT.trim);
+  box(f1.x0, S.mid, S.yTop, S.yTop + bw, lv(7) - 30, c7, MAT.trim, g); box(S.mid, f2.x1, S.yTop, S.yTop + bw, lv(8) - 30, c8, MAT.trim, g);
+  side(f2.x1 - bw, f2.x1, [[S.yTop, lv(8) - 30], [S.yTop, c8], [f2.yStart - 60, c8], [f2.yStart, nose(f2.yStart) + 60], [f2.yEnd, LV.FL2 + 60], [f2.yEnd, LV.FL2 - 220], [f2.yStart, lv(8) - 60]], MAT.trim);
+  box(10861, 10979, 1306, 2793, LV.FL1, LV.FL2 + 900, MAT.plaster, g, { collide: true });
+  box(10861, 10979, 2793, 3245, LV.CEIL1 + 6, LV.FL2 + 900, MAT.plaster, g, { collide: true });
+  box(10855, 10985, 1300, 3250, LV.FL2 + 900, LV.FL2 + 940, MAT.trim, g);
+  box(10068, 10863, 2673, 2792, LV.CEIL1 - 1, LV.FL2 + 900, MAT.plaster, g, { collide: true });
+  box(10068, 10863, 2667, 2798, LV.FL2 + 900, LV.FL2 + 940, MAT.trim, g);
+  const w1 = (y) => lv(1) + (f1.yStart - y) / T * r + 850, yw = [2792, 1878];
+  side(9951, 10069, [[yw[0], LV.FL1], [yw[0], w1(yw[0])], [yw[1], w1(yw[1])], [yw[1], LV.FL1]], MAT.plaster, g, { collide: true });
+  side(9945, 10075, [[yw[0] + 6, w1(yw[0])], [yw[1], w1(yw[1])], [yw[1], w1(yw[1]) + 40], [yw[0] + 6, w1(yw[0]) + 40]], MAT.trim);
+  box(f2.x0, f2.x1, f2.yStart, 2670, LV.FL1, LV.DK, stepMat, g, { walk: true });
+  box(11760, 11900, 1450, 3095, LV.DK - 20, LV.DK + 4, MAT.trim, g, { walk: true });   // 敷居
+  for (const h of [450, 850, 1250]) box(f2.x0 + 2, f2.x1 - 2, 2330, 2668, LV.DK + h, LV.DK + h + 24, MAT.oak, g);
+  { const h = 3006, ye = 1450 + (h - ub(1450)) * 1000 / (ub(2450) - ub(1450)); side(f2.x1 - 2, f2.x1 + 14, [[1450, ub(1450)], [ye, h], [1450, h]], MAT.plaster); }   // 戸の上の壁（3006から上）と重ねない。重なると黒い筋が出る
+  box(11160, 11470, 3240, 4450, LV.FL1, LV.FL1 + 150, stepMat, g, { walk: true });
+  box(11470, 11780, 3240, 4450, LV.FL1, LV.FL1 + 300, stepMat, g, { walk: true });
+  box(16900, 18140, 4885, 5200, LV.FL1, LV.FL1 + 150, stepMat, g, { walk: true });
+  box(16900, 18140, 4550, 4885, LV.FL1, LV.FL1 + 300, stepMat, g, { walk: true });
+  box(11160, 16900, 4490, 4640, LV.DK - 40, LV.DK, MAT.trim, g);
+  box(11780, 16900, 4545, 4560, LV.FL1, LV.DK - 40, MAT.trim, g);
+}
+function buildStructure() {
+  const R2 = ROOFS.find((r) => r.id === 'R2'); const g = 'struct';
+  for (const x of [14562, 15470]) box(x - 60, x + 60, 4490, 4610, LV.FL1, 3500, MAT.trim, g, { collide: true });
+  for (const x of [14562, 15470]) box(x - 60, x + 60, 4610, 8130, LV.VB - 240, LV.VB, MAT.trim, g);
+  for (const [a, b] of [[11885, 14502], [15530, 18140]]) box(a, b, 6310, 6430, LV.VB - 240, LV.VB, MAT.trim, g);
+  box(11885, 18140, 8130, 8250, LV.VB - 240, LV.VB, MAT.trim, g);
+  box(11885, 18140, 8130, 8280, LV.VB, 3575, MAT.plaster, g);
+  for (const y of [4550, 6370]) {
+    const hu = R2.h(y) - R2.t;
+    box(11885, 18140, y - 60, y + 60, hu - 210, hu, MAT.trim, g);
+    for (const x of [13651, 16379]) box(x - 60, x + 60, y - 60, y + 60, y === 6370 ? LV.VB : LV.FL2, hu - 210, MAT.trim, g);
+  }
+  const hb = LV.FL2 + 1100;
+  box(11830, 18200, 4525, 4575, hb - 9, hb, MAT.steel, g);
+  for (let x = 11900; x < 18180; x += 110) box(x, x + 9, 4525, 4575, LV.FL2, hb, MAT.steel, g);
+  COLLIDE.push(box(11830, 18200, 4540, 4560, LV.FL2, hb, MAT.glass, g, { cast: false, uv: false }));
+  box(11885, 12284, 470, 970, LV.DK, LV.U2F, MAT.plaster, g, { collide: true });
+}
+function deckBoards(xa, xb, ya, yb, top, along, poly) {
+  const g = 'site';
+  if (along === 'y') {
+    for (let x = xa; x < xb - 20; x += 113) box(x, Math.min(x + 105, xb), ya, yb, top - 25, top, MAT.deckR, g, { walk: true });
+  } else {
+    for (let y = ya; y < yb - 20; y += 113) {
+      let x0 = xa, x1 = xb;
+      if (poly) [x0, x1] = poly(y + 52);
+      if (x1 - x0 > 50) box(x0, x1, y, Math.min(y + 105, yb), top - 25, top, MAT.deck, g, { walk: true });
+    }
+  }
+}
+function buildSite() {
+  const g = 'site';
+  for (const w of WALLS) {
+    if (!w.ext || w.bot !== LV.FDN) continue;
+    const [ax, ay] = w.a, [bx, by] = w.b; const o = DIRV[w.out];
+    const off = 15; const t = 75;
+    const hz = ay === by, e0 = Math.min(hz ? ax : ay, hz ? bx : by) - 90, e1 = Math.max(hz ? ax : ay, hz ? bx : by) + 90; let e = e0;
+    const seg = (u, v, h) => { if (v - u < 1) return; if (hz) box(u, v, ay + o[1] * off - t, ay + o[1] * off + t, -100, h, MAT.fdn, g); else box(ax + o[0] * off - t, ax + o[0] * off + t, u, v, -100, h, MAT.fdn, g); };
+    for (const q of w.ops.filter((q) => q[2] < LV.FDN).sort((p, q) => p[0] - q[0])) { seg(e, q[0], LV.FDN); seg(q[0], q[1], q[2]); e = q[1]; }
+    seg(e, e1, LV.FDN);
+  }
+  deckFrame(18290, 21457, 385, 4630, 800, 'y', null, { px: [18365, 19791, 21382], py: [455, 1820, 3185, 4550], z: 649 });
+  deckBoards(18290, 21457, 385, 4630, 800, 'y');
+  box(18290, 21457, 4630, 4975, -50, 649, MAT.deck, g, { walk: true });
+  box(18290, 21457, 4975, 5325, -50, 501, MAT.deck, g, { walk: true });
+  deckFrame(18290, 21457, 5325, 10085, 353, 'y', null, { px: [18365, 19791, 21382], py: [5916, 7281, 8646, 10009], z: 201 });
+  deckBoards(18290, 21457, 5325, 10085, 353, 'y');
+  const pent = [[4470, -75], [4470, -2785], [7280, -3720], [10085, -2785], [10085, -75]];
+  const pentX = (y) => {
+    if (y >= -2785) return [4470, 10085];
+    const k = (y + 2785) / (-3720 + 2785); return [4470 + k * 2810, 10085 - k * 2805];
+  };
+  const inPent = (x, y) => { const [a, b] = pentX(y); return x > a + 60 && x < b - 60; }; inPent.span = pentX;
+  deckFrame(4470, 10085, -3720, -75, 360, 'x', inPent, { z: 182, pts: pent });
+  deckBoards(4470, 10085, -3720, -75, 360, 'x', pentX);
+  box(7340, 8125, -400, -75, 330, 460, MAT.deck, g, { walk: true });
+  box(11754, 18273, 9190, 10085, -50, 350, MAT.tile, g, { walk: true });
+  box(-485, 6370, 2730, 9100, -100, 50, MAT.concrete, g, { walk: true });
+  prism([[1250, 2730], [6370, 2730], [6370, 4250], [3270, 4250], [2750, 3980], [1940, 3630], [1360, 3170]], 40, 60, MAT.stone, g, { walk: true });
+  box(5160, 5460, 2730, 4247, 50, 181, MAT.stone, g, { walk: true });
+  box(5160, 6370, 4247, 4547, 50, 181, MAT.stone, g, { walk: true });
+  box(5460, 6370, 2730, 4247, 50, 360, MAT.stone, g, { walk: true });
+  for (const [x, y] of [[0, 2730], [1820, 2730], [3640, 2730], [0, 4247], [1820, 4247], [3640, 4247], [0, 9100], [1820, 9100], [3640, 9100], [5460, 9100]]) {
+    const top = Math.max(roofTopAt('r1', x, y) || 3000, 0);
+    box(x - 60, x + 60, y - 60, y + 60, 153, top, MAT.sash, g, { collide: true });
+    box(x - 76, x + 76, y - 76, y + 76, -40, 153, MAT.fdn, g);
+  }
+  for (const y of [2730, 9100]) { const top = roofTopAt('r1', 1000, y); box(-485, 5005, y - 60, y + 60, top - 240, top, MAT.soffit, g); }
+  box(-60, 60, 2790, 9039, 3041, 3401, MAT.sash, g);
+  for (const [a, b] of [[2790, 4187], [4307, 9040]]) box(-45, 45, a, b, 2957, 3041, MAT.sash, g);
+  for (const [a, b] of [[5855, 5974], [7523, 7642]]) box(-60, 60, a, b, 3401, roofTopAt('r1', 0, b), MAT.sash, g);
+  prism([[3730, 30], [5400, 30], [5400, 2700], [3730, 2700]], 0, 150, MAT.fdn, g);
+  box(3790, 5340, 90, 2640, 100, 155, MAT.soil, g);
+  for (const [x, y, s] of [[4020, 380, 320], [4780, 370, 330], [3990, 2080, 330], [4720, 2290, 330], [5150, 1300, 260]]) {
+    const sp = new THREE.SphereGeometry(s * M, 14, 10); sp.scale(1, 0.8, 1); sp.translate(x * M, (200 + s * 0.6) * M, y * M); mesh(sp, MAT.leafGreen2, g, { uv: false });
+  }
+  tree(4538, 1382, 200, 3800, 1300);
+  for (let i = 0; i < 21; i++) {   // 立面図：187〜1617に21段、上に笠木〜1651
+    const h = 187 + i * 69;
+    box(3640, 3698, -3640, -90, h, h + 48, MAT.cedar, g, { collide: true });
+    box(3640, 4470, -90, -30, h, h + 48, MAT.cedar, g);
+  }
+  box(3640, 3790, -3716, -30, -40, 150, MAT.fdn, g); box(3715, 4473, -140, -30, -40, 153, MAT.fdn, g);   // 塀の基礎
+  box(3640, 3698, -3640, -90, 1617, 1651, MAT.cedar, g); box(3640, 4470, -90, -30, 1617, 1651, MAT.cedar, g);
+  for (const y of [-3600, -1820, -130]) box(3698, 3778, y - 40, y + 40, 0, 1617, MAT.sash, g);
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), MAT.grass);
+  ground.geometry.rotateX(-Math.PI / 2); ground.geometry.translate(9.1, -0.005, 4.55); worldUV(ground.geometry);
+  ground.receiveShadow = true; grp('ground').add(ground); WALKABLE.push(ground);
+  ground.material = MAT.field;
+  prism(SITE, -20, 8, MAT.grass, 'ground', { cast: false, walk: true });
+  for (let i = 0; i < SITE.length; i++) {
+    const p = SITE[i], q = SITE[(i + 1) % SITE.length];
+    const len = Math.hypot(q[0] - p[0], q[1] - p[1]);
+    const bg = new THREE.BoxGeometry(len * M, 0.12, 0.12); bg.rotateY(-Math.atan2(q[1] - p[1], q[0] - p[0])); bg.translate((p[0] + q[0]) / 2 * M, 0.06, (p[1] + q[1]) / 2 * M);
+    mesh(bg, MAT.boundary, 'ground', { uv: true });
+  }
+  for (let i = 0; i < ROAD_EDGE.length - 1; i++) {
+    const p = SITE[ROAD_EDGE[i]], q = SITE[ROAD_EDGE[i + 1]];
+    const dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy); const nx = -dy / l, ny = dx / l; const W = 6000;
+    prism([p, q, [q[0] + nx * W, q[1] + ny * W], [p[0] + nx * W, p[1] + ny * W]], -40, -2, MAT.asphalt, 'ground', { cast: false });
+  }
+  prism([[-485, 2730], [-485, 9100], [-11700, 9100], [-11300, 2730]], -20, 15, MAT.concrete, 'ground', { cast: false });
+  buildGaikou();
+}
+function buildGaikou() {
+  const F = GAIKOU['塀'], [gA, gB] = F['門'], n = SITE.length, cx = SITE.reduce((a, p) => a + p[0], 0) / n, cy = SITE.reduce((a, p) => a + p[1], 0) / n;
+  for (const [x, y, r] of GAIKOU['木']) tree(x, y, 0, r * 2.9, r * 0.8);
+  if (GAIKOU['菜園']) {
+  const [x0, y0, x1, y1] = GAIKOU['菜園'];
+  box(x0, x1, y0, y1, -20, 30, MAT.soil, 'gaikou');
+  for (let y = y0 + 500; y < y1 - 300; y += 900) { box(x0 + 200, x1 - 200, y, y + 500, 30, 170, MAT.soil, 'gaikou'); for (let x = x0 + 450; x < x1 - 300; x += 550) { const s = new THREE.SphereGeometry(0.17, 8, 6); s.scale(1, 0.8, 1); s.translate(x * M, 0.27, (y + 250) * M); mesh(s, MAT.leafGreen, 'gaikou', { uv: false }); } }
+  }
+  const wall = (a, b) => {
+    const dx = b[0] - a[0], dy = b[1] - a[1], L = Math.hypot(dx, dy), ang = -Math.atan2(dy, dx); if (L < 100) return;
+    const bar = (u, v, z0, z1, t, off, mat, collide) => { const w = (v - u) * M, g = new THREE.BoxGeometry(w, (z1 - z0) * M, t * M); g.rotateY(ang); const k = (u + v) / 2 / L; g.translate((a[0] + dx * k - dy / L * off) * M, (z0 + z1) / 2 * M, (a[1] + dy * k + dx / L * off) * M); mesh(g, mat, 'gaikou', { uv: true, collide }); };
+    for (let i = 0; i < 21; i++) { const h = 187 + i * F['ピッチ']; bar(0, L, h, h + F['横板'], 30, 0, MAT.cedar, i % 5 === 0); }
+    bar(0, L, 1617, F['高さ'], 58, 0, MAT.cedar, true);
+    const m = Math.max(1, Math.ceil(L / F['柱の間隔'])); for (let i = 0; i <= m; i++) { const u = 40 + (L - 80) * i / m; bar(u - 40, u + 40, 0, 1617, 60, -47, MAT.sash); }
+  };
+  const off = [];
+  for (let i = 0; i < n; i++) { const p = SITE[i], q = SITE[(i + 1) % n], l = Math.hypot(q[0] - p[0], q[1] - p[1]); let nx = (q[1] - p[1]) / l, ny = -(q[0] - p[0]) / l; if (nx * (cx - p[0]) + ny * (cy - p[1]) < 0) { nx = -nx; ny = -ny; } off.push([p[0] + nx * F['内側へ'], p[1] + ny * F['内側へ'], q[0] - p[0], q[1] - p[1]]); }
+  const cross = (e, f) => { const d = e[2] * f[3] - e[3] * f[2], t = ((f[0] - e[0]) * f[3] - (f[1] - e[1]) * f[2]) / d; return [e[0] + e[2] * t, e[1] + e[3] * t]; };
+  const C = off.map((e, i) => cross(off[(i + n - 1) % n], e));
+  for (let i = 0; i < n; i++) {
+    const a = C[i], b = C[(i + 1) % n];
+    if (i !== ROAD_EDGE[0]) { wall(a, b); continue; }
+    const at = (y) => [a[0] + (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]), y]; wall(a, at(gA)); wall(at(gB), b);
+  }
+}
+function tree(x, y, h0, H, R) {
+  const r = rnd(x + y), bk = [], lf = [], A = new THREE.Vector3(), B = new THREE.Vector3(), up = new THREE.Vector3(0, 1, 0);
+  const stick = (p, q, ra, rb, n) => { const L = p.distanceTo(q), g = new THREE.CylinderGeometry(rb, ra, L, n, 1, true); g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up, B.copy(q).sub(p).normalize())); g.translate((p.x + q.x) / 2, (p.y + q.y) / 2, (p.z + q.z) / 2); bk.push(g.toNonIndexed()); };
+  const o = new THREE.Vector3(x * M, h0 * M, y * M), k = R * M, h = H * M;
+  for (let s = 0; s < 4; s++) {
+    const a = s * 1.57 + r() * 1.2, l = 0.35 + r() * 0.3, base = o.clone().add(A.set(Math.cos(a) * 0.08, 0, Math.sin(a) * 0.08)), top = o.clone().add(A.set(Math.cos(a) * k * l, h * (0.8 + r() * 0.18), Math.sin(a) * k * l));
+    stick(base, top, 0.032, 0.007, 6);
+    for (let i = 0; i < 9; i++) {
+      const t = 0.32 + 0.66 * (i + r()) / 9, p = base.clone().lerp(top, t), c = r() * 6.28, w = k * (0.35 + r() * 0.5) * Math.sqrt(Math.max(0.1, 1 - (t * 1.3 - 0.6) ** 2 * 1.5)), q = p.clone().add(A.set(Math.cos(c) * w, w * 0.45, Math.sin(c) * w)); stick(p, q, 0.009, 0.003, 4);
+      for (let j = 0; j < 46; j++) {
+        const u = 0.3 + r() * 0.8, e = p.clone().lerp(q, u), sp = 0.24 * k / 1.6; e.x += (r() - 0.5) * 2 * sp; e.y += (r() - 0.5) * 1.6 * sp; e.z += (r() - 0.5) * 2 * sp;
+        const m = 0.045 + r() * 0.035, d = r() * 6.28, dx = Math.cos(d) * m, dz = Math.sin(d) * m, v = (r() - 0.6) * m, w2 = (r() - 0.5) * m;
+        const P = [e.x - dx, e.y - v, e.z - dz], Q = [e.x - dz * 0.6, e.y + w2, e.z + dx * 0.6], S = [e.x + dx, e.y + v, e.z + dz], T = [e.x + dz * 0.6, e.y - w2, e.z - dx * 0.6]; lf.push(...P, ...Q, ...S, ...P, ...S, ...T);
+      }
+    }
+  }
+  const n = bk.reduce((c, g) => c + g.attributes.position.array.length, 0), bp = new Float32Array(n); let c = 0; for (const g of bk) { bp.set(g.attributes.position.array, c); c += g.attributes.position.array.length; g.dispose(); }
+  const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(bp, 3)); mesh(bg, MAT.trunk, 'gaikou', {});
+  const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(lf), 3)); lg.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(lf.length).map((_, i) => i % 3 === 1 ? 1 : 0), 3)); mesh(lg, r() < 0.5 ? MAT.treeLeaf : MAT.treeLeaf2, 'gaikou', {});
+}
+function buildLabels(CSS2DObject) {
+  for (const [x, y, h, t] of ROOMS) {
+    const el = document.createElement('div'); el.className = 'room-label'; el.textContent = t;
+    const o = new CSS2DObject(el); o.position.set(x * M, (h + 150) * M, y * M); o.userData.h = h;
+    grp('labels').add(o);
+  }
+}
+
+function buildAll(root, CSS2DObject) {
+  ROOT = root;
+  makeMaterials();
+  WALLS.forEach(buildWall);
+  buildRoofs();
+  buildFloors();
+  buildStairs();
+  buildStructure();
+  buildKitchen(); buildStove(); buildLiving(); buildBedroom(); buildWet(); buildCar(); buildSauna();
+  buildSite();
+  buildDetails();
+  buildLabels(CSS2DObject);
+}
+
+// ---- detail.js ----
+const UV0 = { uv: false };
+function geoMesh(g, mat, group, opt) { return mesh(g, mat, group, Object.assign({ uv: false }, opt)); }
+function ellipseCyl(cx, cy, rx, ry, h0, h1, mat, group, seg = 40) {
+  const g = new THREE.CylinderGeometry(1, 1, (h1 - h0) * M, seg); g.scale(rx * M, 1, ry * M); g.translate(cx * M, (h0 + h1) / 2 * M, cy * M);
+  return geoMesh(g, mat, group);
+}
+const vec3 = (dir) => new THREE.Vector3(DIRV[dir][0], 0, DIRV[dir][1]);
+function fbox(dir, f, a0, a1, d0, d1, h0, h1, mat, g = 'furn', opt = UV0) {
+  const s = DIRV[dir][0] + DIRV[dir][1], u = Math.min(f + s * d0, f + s * d1), v = Math.max(f + s * d0, f + s * d1);
+  return DIRV[dir][1] ? box(a0, a1, u, v, h0, h1, mat, g, opt) : box(u, v, a0, a1, h0, h1, mat, g, opt);
+}
+function drawer(set, dir, f, a0, a1, h0, h1, len, mat, extra, th = 20) {
+  addPart('furn', set, { vec: vec3(dir).multiplyScalar(len * M) }, () => {
+    fbox(dir, f, a0, a1, 0, th, h0, h1, mat);
+    const b0 = h0 + 25, b1 = h0 + (h1 - h0) * 0.7, L = -(len + 30), c0 = a0 + 25, c1 = a1 - 25;
+    fbox(dir, f, c0, c1, L, 0, b0, b0 + 12, MAT.white);
+    for (const s of [c0, c1 - 14]) fbox(dir, f, s, s + 14, L, 0, b0, b1, MAT.white);
+    extra?.();
+  }, { front: vec3(dir), near: 1.1 });
+}
+function leafDoor(set, dir, f, a0, a1, h0, h1, hinge, mat, extra, th = 18, ang = 100) {
+  const s = DIRV[dir][0] + DIRV[dir][1], e = hinge === 'a0' ? a0 : a1, q = f + s * th, lat = DIRV[dir][1] ? new THREE.Vector3(1, 0, 0) : new THREE.Vector3(0, 0, 1);
+  const pivot = DIRV[dir][1] ? new THREE.Vector3(e * M, 0, q * M) : new THREE.Vector3(q * M, 0, e * M);
+  addPart('furn', set, swing(pivot, lat.multiplyScalar(hinge === 'a0' ? 1 : -1), vec3(dir), ang), () => { if (mat) fbox(dir, f, a0, a1, 0, th, h0, h1, mat); extra?.(); }, { front: vec3(dir), near: 1.1 });
+}
+function shell(x0, x1, y0, y1, h0, h1, mat, shelves = [], th = 20) {
+  const g = 'furn', C = { collide: true };
+  box(x0, x1, y0, y0 + th, h0, h1, mat, g, C);
+  for (const x of [x0, x1 - th]) box(x, x + th, y0 + th, y1, h0, h1, mat, g, C);
+  for (const h of [h0, h1 - th]) box(x0 + th, x1 - th, y0 + th, y1, h, h + th, mat, g, C);
+  for (const h of shelves) box(x0 + th, x1 - th, y0 + th, y1 - 30, h, h + 15, MAT.white, g, UV0);
+}
+function buildKitchen() {
+  const g = 'furn', K = PRODUCTS.kitchen, dk = LV.DK;
+  const x0 = K.x0, x1 = K.x0 + K.W, y0 = K.y0, y1 = K.y0 + K.D, top = dk + K.H, CT = 22;
+  const sink = [14975, 15755, 2250, 2700], ih = [16460, 17220, 2215, 2725];
+  box(x0 + 40, x1 - 40, y0 + 80, y1 - 60, dk, dk + 100, MAT.dark, g);               // 奥まった台輪
+  const bx0 = x0 + 20, bx1 = x1 - 20, by1 = y1 - 26;
+  box(bx0, sink[0] - 12, y0 + 20, by1, dk + 100, top - CT, MAT.kitchen, g, { collide: true });
+  box(sink[1] + 12, bx1, y0 + 20, by1, dk + 100, top - CT, MAT.kitchen, g, { collide: true });
+  box(sink[0] - 12, sink[1] + 12, y0 + 20, by1, dk + 100, top - 236, MAT.kitchen, g, { collide: true });
+  box(sink[0] - 12, sink[1] + 12, y0 + 20, sink[2] - 12, top - 236, top - CT, MAT.kitchen, g);
+  box(sink[0] - 12, sink[1] + 12, sink[3] + 12, by1, top - 236, top - CT, MAT.kitchen, g);
+  const louver = (dir, f, a, b, h0, h1) => { const n = Math.round((h1 - h0) / 30), q = (h1 - h0) / n; for (let i = 0; i < n; i++) fbox(dir, f, a, b, 0, 14, h0 + i * q + 5, h0 + (i + 1) * q - 5, MAT.louver, g); };
+  louver('S', by1, bx0 + 3, bx1 - 3, dk + 112, top - CT - 14);
+  for (const [a, b] of [[x0, bx0], [bx1, x1]]) box(a, b, y0 + 2, y1 - 4, dk + 40, top - CT, MAT.kitchen, g);   // 側板
+  const cols = [bx0, x0 + 900, x0 + 1700, bx1], rows = [dk + 100, dk + 400, dk + 660, top - CT - 4];
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) {
+    const a = cols[i] + 2, b = cols[i + 1] - 2, h0 = rows[j] + 2, h1 = rows[j + 1] - 2;
+    if (j === 2 && i === 2) continue;                                             // コンロの下はグリル
+    drawer('キッチン引出し', 'N', y0 + 20, a, b, h0, h1, j === 2 && a < sink[1] && b > sink[0] ? 165 : 420, MAT.kitchen, () => { if (j < 2) louver('N', y0 + 2, a, b, h0 + 4, h1 - 26); }, 18);
+  }
+  { const a = cols[2] + 2, b = cols[3] - 2, h0 = rows[2] + 2, h1 = rows[3] - 2;
+    box(a, b, y0 + 8, y0 + 20, h0, h1, MAT.dark, g, UV0); box(a + 160, b - 330, y0 + 2, y0 + 8, h0 + 14, h1 - 14, MAT.ih, g, UV0); box(a + 180, b - 350, y0 - 26, y0 - 14, h1 - 44, h1 - 34, MAT.silver, g, UV0);
+    for (const x of [a + 190, b - 372]) box(x, x + 12, y0 - 16, y0 + 4, h1 - 44, h1 - 34, MAT.silver, g, UV0);
+    for (const x of [a + 45, a + 110, b - 250, b - 180, b - 110]) { const c = new THREE.CylinderGeometry(0.019, 0.021, 0.024, 28); c.rotateX(Math.PI / 2); c.translate(x * M, (h0 + h1) / 2 * M, (y0 - 3) * M); geoMesh(c, MAT.silver, g); } }
+  const ct = [top - CT, top];
+  box(x0, sink[0], y0, y1, ...ct, MAT.ktop, g);
+  box(sink[1], x1, y0, y1, ...ct, MAT.ktop, g);
+  box(sink[0], sink[1], y0, sink[2], ...ct, MAT.ktop, g);
+  box(sink[0], sink[1], sink[3], y1, ...ct, MAT.ktop, g);
+  box(sink[0] - 8, sink[1] + 8, sink[2] - 8, sink[3] + 8, top - 234, top - 228, MAT.ksink, g, UV0);
+  for (const [a, b, c, d] of [[sink[0] - 8, sink[0], sink[2] - 8, sink[3] + 8], [sink[1], sink[1] + 8, sink[2] - 8, sink[3] + 8], [sink[0], sink[1], sink[2] - 8, sink[2]], [sink[0], sink[1], sink[3], sink[3] + 8]])
+    box(a, b, c, d, top - 230, top - 4, MAT.ksink, g, UV0);
+  cyl(15365, 2520, top - 228, top - 225, 55, MAT.stainless, g, 40); cyl(15365, 2520, top - 225, top - 224, 38, MAT.dark, g, 32);
+  { const fx = 15365, fy = 2790, pts = [];
+    cyl(fx, fy, top, top + 14, 27, MAT.stainless, g, 32); cyl(fx, fy, top + 14, top + 200, 13, MAT.stainless, g, 24);
+    const R = 95, hA = top + 400; pts.push([fy, top + 200], [fy, top + 300], [fy, hA]); for (let i = 1; i <= 12; i++) { const t = Math.PI * i / 12; pts.push([fy - R + R * Math.cos(t), hA + R * Math.sin(t)]); } pts.push([fy - 2 * R, hA - 60], [fy - 2 * R, hA - 120]);
+    const cv = new THREE.CatmullRomCurve3(pts.map(([y, h]) => new THREE.Vector3(fx * M, h * M, y * M)), false, 'centripetal');
+    geoMesh(new THREE.TubeGeometry(cv, 90, 0.007, 10), MAT.dark, g);
+    const N = 1300, turns = 62, h = [], fr = cv.computeFrenetFrames(N, false), P = new THREE.Vector3();
+    const X = new THREE.Vector3(1, 0, 0), T = new THREE.Vector3(), Q = new THREE.Vector3(); for (let i = 0; i <= N; i++) { const u = i / N, a = u * turns * 2 * Math.PI; cv.getPointAt(u, P); cv.getTangentAt(u, T); Q.crossVectors(T, X).normalize(); h.push(P.clone().addScaledVector(X, 0.0125 * Math.cos(a)).addScaledVector(Q, 0.0125 * Math.sin(a))); }
+    geoMesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(h), N, 0.0021, 5), MAT.stainless, g);
+    cyl(fx, fy - 2 * R, hA - 235, hA - 115, 17, MAT.stainless, g, 24); cyl(fx, fy - 2 * R, hA - 243, hA - 235, 15, MAT.dark, g, 24);
+    box(fx - 6, fx + 6, fy - 2 * R, fy, top + 268, top + 278, MAT.stainless, g, UV0); cyl(fx, fy - 2 * R, top + 262, top + 284, 22, MAT.stainless, g, 24);
+    box(fx + 12, fx + 62, fy - 5, fy + 5, top + 120, top + 130, MAT.stainless, g, UV0); }
+  box(...ih, top, top + 7, MAT.ih, g, UV0);
+  for (const [cx, cy, r] of [[16655, 2560, 52], [17025, 2560, 52], [16840, 2345, 34]]) {
+    cyl(cx, cy, top + 7, top + 16, r + 12, MAT.steel, g, 40); cyl(cx, cy, top + 16, top + 26, r, MAT.steel, g, 40); cyl(cx, cy, top + 26, top + 30, r * 0.72, MAT.dark, g, 40);
+    const o = r + 58, i0 = r + 4, ring = new THREE.TorusGeometry(o * M, 0.0045, 8, 56); ring.rotateX(Math.PI / 2); ring.translate(cx * M, (top + 12) * M, cy * M); geoMesh(ring, MAT.steel, g);
+    for (let k = 0; k < 6; k++) { const t = k * Math.PI / 3 + Math.PI / 6, q = new THREE.BoxGeometry((o - i0 + 14) * M, 0.007, 0.007); q.translate((o + i0 - 14) / 2 * M, 0, 0); const v = new THREE.BoxGeometry(0.007, 0.030, 0.007); v.translate(o * M, -0.013, 0);
+      for (const e of [q, v]) { e.rotateY(t); e.translate(cx * M, (top + 38) * M, cy * M); geoMesh(e, MAT.steel, g); } }
+  }
+  box(16390, 17290, 2170, 2770, dk + 1870, dk + 1905, MAT.hood, g, UV0); box(16430, 17250, 2210, 2730, dk + 1862, dk + 1870, MAT.stainless, g, UV0);
+  box(16690, 16990, 2320, 2620, dk + 1905, LV.U2F, MAT.hood, g, UV0);
+  box(12890, x0, y0, y1, dk + 700, dk + 740, MAT.oak, 'rep');
+  for (const xx of [12930, 14610]) for (const yy of [y0 + 90, y1 - 90]) cyl(xx + 20, yy, dk, dk + 700, 28, MAT.oak, 'rep', 20, { collide: true });
+  box(12278, 14610, 529, 990, dk + 690, dk + 720, MAT.oak, g);
+  for (const xx of [12278, 14560]) box(xx, xx + 50, 529, 990, dk, dk + 690, MAT.oak, g, { collide: true });
+  for (let i = 0; i < 3; i++) shell(14645 + i * 592, 14645 + (i + 1) * 592 + (i === 2 ? 1 : 0), 540, 990, dk + 100, dk + 880, MAT.kitchen, [dk + 370, dk + 620]);
+  box(14700, 16370, 560, 980, dk, dk + 100, MAT.dark, g);
+  for (let i = 0; i < 3; i++) { const a = 14645 + i * 592; leafDoor('カップボード', 'S', 990, a + 2, a + 590, dk + 102, dk + 878, i === 2 ? 'a1' : 'a0', MAT.kitchen, () => box(a + 2, a + 590, 1006, 1010, dk + 846, dk + 866, MAT.dark, g, UV0)); }
+  box(14640, 16427, 535, 1012, dk + 880, dk + 902, MAT.ktop, g);
+  shell(16422, 17357, 540, 990, dk, dk + 945, MAT.kitchen, [dk + 330, dk + 640]);
+  shell(16422, 17357, 540, 990, dk + 945, dk + 1505, MAT.kitchen);
+  shell(16422, 17357, 540, 990, dk + 1505, dk + 2250, MAT.kitchen, [dk + 1880]);
+  for (const [n, h0, h1, hh] of [['下', dk + 20, dk + 940, dk + 700], ['上', dk + 1510, dk + 2240, dk + 1560]]) for (const [a, b, e] of [[16426, 16888, 'a0'], [16891, 17353, 'a1']])
+    leafDoor(`家電収納${n}`, 'S', 990, a, b, h0, h1, e, MAT.kitchen, () => { const x = e === 'a0' ? b - 30 : a + 18; box(x, x + 12, 1008, 1024, hh, hh + 160, MAT.dark, g, UV0); });
+  box(16640, 17140, 565, 950, dk + 973, dk + 1312, MAT.dark, g, UV0); box(16645, 17135, 950, 965, dk + 978, dk + 1307, MAT.ih, g, UV0); box(16680, 17100, 985, 997, dk + 1262, dk + 1274, MAT.silver, g, UV0);
+  for (const x of [16700, 17068]) box(x, x + 12, 965, 987, dk + 1262, dk + 1274, MAT.silver, g, UV0);
+  { const fx0 = 17445, fx1 = 18035, fy0 = 535, fd = 1118, H = dk + 1798, m1 = dk + 1010, m0 = dk + 560;
+    shell(fx0, fx1, fy0, fd, m1 - 6, H, MAT.fridge, [dk + 1290, dk + 1530], 35); box(fx0 + 36, fx1 - 36, fy0 + 36, fy0 + 42, m1 + 30, H - 36, MAT.white, g, UV0);
+    box(fx0, fx1, fy0, fd, dk + 25, m1 - 6, MAT.fridge, g, { collide: true }); box(fx0 + 20, fx1 - 20, fy0 + 40, fd - 10, dk, dk + 25, MAT.dark, g, UV0);
+    leafDoor('冷蔵庫', 'S', fd, fx0, fx1, m1, H, 'a1', MAT.fridge, () => { box(fx0 + 30, fx1 - 30, fd - 10, fd, m1 + 40, H - 40, MAT.white, g, UV0); box(fx0 - 0.5, fx0 + 14, fd + 12, fd + 50.5, m1 + 4, H - 4, MAT.dark, g, UV0); }, 50);
+    for (const [h0, h1] of [[dk + 30, m0 - 3], [m0 + 3, m1 - 6]]) drawer('冷蔵庫', 'S', fd, fx0, fx1, h0, h1 - 14, 400, MAT.fridge, () => box(fx0 + 4, fx1 - 4, fd, fd + 34, h1 - 14, h1, MAT.dark, g, UV0), 50); }
+}
+function buildStove() {
+  const g = 'furn', S = PRODUCTS.stove, f1 = LV.FL1;
+  box(13300, 14202, 4640, 5542, f1, f1 + 50, MAT.hearth, g);                       // 炉台
+  const x0 = S.cx - S.W / 2, x1 = S.cx + S.W / 2, y0 = S.cy - S.D / 2, y1 = S.cy + S.D / 2, b = f1 + 50;
+  box(x0 + 40, x1 - 40, y0 + 40, y1 - 40, b, b + 70, MAT.steel, g);                 // 台座
+  box(x0, x1, y0, y1, b + 70, b + S.H - 30, MAT.steel, g, { collide: true });       // 鋳鉄本体
+  box(x0 - 15, x1 + 15, y0 - 15, y1 + 15, b + S.H - 30, b + S.H, MAT.steel, g);     // 天板（ホットプレート）
+  box(x0 + 85, x1 - 85, y1, y1 + 3, b + 275, b + 545, MAT.dark, g, UV0);            // 燃焼室の口
+  leafDoor('薪ストーブ', 'S', y1 + 3, x0 + 60, x1 - 60, b + 250, b + 570, 'a0', null, () => {
+    for (const [u, v, h0, h1] of [[x0 + 60, x0 + 85, b + 250, b + 570], [x1 - 85, x1 - 60, b + 250, b + 570], [x0 + 85, x1 - 85, b + 250, b + 275], [x0 + 85, x1 - 85, b + 545, b + 570]]) box(u, v, y1 + 3, y1 + 21, h0, h1, MAT.steel, g, UV0);
+    box(x0 + 85, x1 - 85, y1 + 10, y1 + 16, b + 275, b + 545, MAT.ih, g, UV0);
+    box(x1 - 80, x1 - 62, y1 + 21, y1 + 90, b + 400, b + 420, MAT.steel, g, UV0);
+  }, 18, 105);
+  drawer('薪ストーブ', 'S', y1, x0 + 60, x1 - 60, b + 110, b + 220, 180, MAT.steel, null, 12);   // 灰受け
+  cyl(S.cx, S.cy, b + S.H, ROOFS.find((r) => r.id === 'R2').h(S.cy) - 280, S.flue / 2, MAT.steel, g, 24);
+}
+function buildLiving() {
+  const g = 'rep', f1 = LV.FL1;
+  box(14275, 16722, 4661, 5550, f1 + 120, f1 + 300, MAT.fabric, g, { collide: true });
+  box(15915, 16722, 5550, 6185, f1 + 120, f1 + 300, MAT.fabric, g, { collide: true });
+  const seats = [[14455, 15270, 4860, 5540], [15270, 16085, 4860, 5540], [16085, 16540, 4860, 5540], [15925, 16540, 5540, 6175]];
+  for (const [a, b, c, d] of seats) box(a + 8, b - 8, c + 8, d - 8, f1 + 300, f1 + 430, MAT.fabric, g);
+  for (const [a, b] of [[14455, 15270], [15270, 16085], [16085, 16722]]) box(a + 8, b - 8, 4671, 4860, f1 + 300, f1 + 700, MAT.fabric, g);
+  box(16540, 16712, 4860, 6175, f1 + 300, f1 + 700, MAT.fabric, g);
+  box(14275, 14455, 4661, 5550, f1 + 300, f1 + 600, MAT.fabric, g);
+  for (const [xa, ya, yb] of [[14300, 4700, 5520], [16690, 4700, 6150]]) {
+    box(xa - 12, xa + 12, ya, yb, f1, f1 + 25, MAT.steel, g, UV0);
+    for (const yy of [ya, yb - 25]) box(xa - 12, xa + 12, yy, yy + 25, f1, f1 + 125, MAT.steel, g, UV0);
+  }
+  box(14450, 15990, 5640, 6900, f1, f1 + 10, MAT.rug, g, { cast: false });
+  box(14760, 15660, 5666, 6589, f1 + 310, f1 + 350, MAT.hearth, g);
+  box(14820, 15600, 5720, 6530, f1 + 10, f1 + 310, MAT.dark, g, { collide: true });
+  box(11874, 12359, 5412, 7224, f1 + 80, f1 + 420, MAT.oak, g, { collide: true });
+  box(11900, 12330, 5440, 7196, f1, f1 + 80, MAT.dark, g);
+  { const q = [5414, 5900, 6380, 6860, 7222]; for (let i = 0; i < 4; i++) drawer('TVボード', 'E', 12359, q[i] + 2, q[i + 1] - 2, f1 + 90, f1 + 412, 320, MAT.oak, () => box(12377, 12381, q[i] + 2, q[i + 1] - 2, f1 + 388, f1 + 400, MAT.dark, g, UV0)); }
+  box(11990, 12030, 5590, 7040, f1 + 520, f1 + 1340, MAT.ih, g, UV0);
+  box(12030, 12160, 6250, 6390, f1 + 420, f1 + 440, MAT.dark, g, UV0);
+  box(12000, 12030, 6260, 6380, f1 + 440, f1 + 520, MAT.dark, g, UV0);
+  box(12200, 12290, 5800, 6830, f1 + 420, f1 + 480, MAT.dark, g, UV0);
+}
+function buildBedroom() {
+  const g = 'rep', f1 = LV.FL1;
+  const bx0 = 7334, bx1 = 9054, by0 = 6862, by1 = 9032;
+  box(bx0, bx1, by0, by1 - 150, f1 + 205, f1 + 295, MAT.oak, g, { collide: true });
+  for (const x of [bx0 + 60, bx1 - 120]) for (const y of [by0 + 120, by1 - 260]) box(x, x + 60, y, y + 60, f1, f1 + 205, MAT.oak, g);
+  box(bx0, bx1, by1 - 60, by1, f1 + 120, f1 + 820, MAT.oak, g, { collide: true });
+  box(bx0 + 50, bx1 - 50, by0 + 25, by0 + 1985, f1 + 295, f1 + 505, MAT.bed, g);
+  box(bx0 + 20, bx1 - 20, by0 + 5, by0 + 1350, f1 + 500, f1 + 570, MAT.linen, g);
+  for (const x of [bx0 + 110, bx0 + 910]) box(x, x + 700, by0 + 1480, by0 + 1900, f1 + 505, f1 + 640, MAT.white, g);
+  box(10072, 11766, 5522, 5919, f1 + 1880, f1 + 1905, MAT.oak, 'furn'); box(10072, 11766, 5522, 5919, f1 + 900, f1 + 925, MAT.oak, 'furn');
+  box(11330, 11766, 6430, 9038, f1 + 1880, f1 + 1905, MAT.oak, 'furn');
+  { const c = new THREE.CylinderGeometry(0.016, 0.016, 2.608, 20); c.rotateX(Math.PI / 2); c.translate(11.417, (f1 + 1780) * M, 7.734); geoMesh(c, MAT.silver, 'furn'); }
+  for (const y of [6440, 7300, 8160, 9010]) { box(11330, 11766, y, y + 20, f1 + 1840, f1 + 1880, MAT.oak, 'furn'); box(11409, 11425, y + 4, y + 16, f1 + 1780, f1 + 1880, MAT.silver, 'furn', UV0); }
+  for (const x of [6436, 7262, 8096]) box(x, x + 20, 5042, 5398, LV.DOMA, LV.DOMA + 2100, MAT.oak, 'furn', { collide: true });
+  box(6456, 8096, 5388, 5398, LV.DOMA, LV.DOMA + 2100, MAT.oak, 'furn');
+  for (const [a, b] of [[6456, 7262], [7282, 8096]]) for (const h of [60, 330, 600, 870, 1200, 1530, 1860, 2080]) box(a, b, 5050, 5388, LV.DOMA + h, LV.DOMA + h + 20, MAT.oak, 'furn');
+}
+function buildWet() {
+  const g = 'rep', f1 = LV.FL1;
+  for (const [a, b, c, d] of [[5522, 7218, 62, 106], [5522, 7218, 1715, 1758], [5522, 5566, 62, 1758], [7175, 7218, 62, 190], [7175, 7218, 1700, 1758]]) box(a, b, c, d, f1, f1 + 2200, MAT.ub, 'furn', UV0);
+  box(7175, 7218, 190, 1700, f1 + 2000, f1 + 2200, MAT.ub, 'furn', UV0);
+  box(5522, 7218, 62, 1758, f1 + 2200, f1 + 2220, MAT.white, 'furn', { cast: false }); box(5566, 7175, 930, 1715, f1, f1 + 12, MAT.ubfloor, 'furn', UV0);
+  box(5566, 7175, 890, 930, f1, f1 + 560, MAT.white, g, { collide: true });
+  for (const [a, b, c, d] of [[5566, 7175, 106, 170], [5566, 5680, 106, 930], [7060, 7175, 106, 930]]) box(a, b, c, d, f1, f1 + 560, MAT.white, g);
+  box(5680, 7060, 170, 890, f1, f1 + 80, MAT.white, g);
+  box(5566, 5852, 957, 1663, f1 + 560, f1 + 590, MAT.white, g, UV0);                 // 洗い場カウンター
+  box(5566, 5572, 1130, 1490, f1 + 850, f1 + 1850, MAT.mirror, g, UV0);
+  box(9045, 9945, 66, 600, f1 + 90, f1 + 640, MAT.white, g, { collide: true });
+  box(9045, 9945, 66, 616, f1 + 640, f1 + 800, MAT.porcelain, g);
+  box(9045, 9945, 66, 190, f1 + 1000, f1 + 1900, MAT.white, g); box(9047, 9943, 190, 194, f1 + 1002, f1 + 1898, MAT.mirror, g, UV0);
+  box(8331, 8970, 190, 912, f1, f1 + 1060, MAT.white, g, { collide: true }); cyl(8650, 760, f1 + 1060, f1 + 1061, 60, MAT.dark, g);
+  { const c = new THREE.CylinderGeometry(0.21, 0.21, 0.02, 48); c.rotateX(Math.PI / 2); c.translate(8.65, (f1 + 560) * M, 0.915); geoMesh(c, MAT.ih, g); }
+  box(5524, 5790, 2113, 2499, f1, f1 + 515, MAT.porcelain, g, { collide: true });
+  ellipseCyl(5950, 2306, 286, 180, f1, f1 + 380, MAT.porcelain, g); ellipseCyl(5956, 2306, 280, 190, f1 + 380, f1 + 440, MAT.white, g);
+  box(5522, 6430, 1882, 1992, f1 + 780, f1 + 800, MAT.oak, 'furn'); box(6430, 6739, 1882, 2085, f1 + 680, f1 + 800, MAT.porcelain, g);
+}
+function buildCar() {
+  const g = 'car', x0 = 706, x1 = 5231, y0 = 5883, y1 = 7845, L = x1 - x0, Wd = y1 - y0 - 120;
+  const prof = [[0, 380], [0, 760], [120, 880], [1050, 960], [1650, 1430], [3150, 1470], [3950, 1040], [L, 950], [L, 380]];
+  const body = new THREE.Shape(prof.map(([x, h]) => new THREE.Vector2(x * M, h * M)));
+  const eg = new THREE.ExtrudeGeometry(body, { depth: Wd * M, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.04, bevelSegments: 3, curveSegments: 4 });
+  eg.translate(x0 * M, 0, (y0 + 60) * M); geoMesh(eg, MAT.car, g);
+  const win = [[1110, 985], [1660, 1405], [3120, 1440], [3880, 1050]];
+  const ws = new THREE.Shape(win.map(([x, h]) => new THREE.Vector2(x * M, h * M)));
+  const wg = new THREE.ExtrudeGeometry(ws, { depth: (Wd + 70) * M, bevelEnabled: false }); wg.translate(x0 * M, 0, (y0 + 25) * M); geoMesh(wg, MAT.carGlass, g);
+  for (const xx of [x0 + 780, x1 - 820]) for (const yy of [y0 + 40, y1 - 40]) {
+    const t = new THREE.CylinderGeometry(0.33, 0.33, 0.22, 32); t.rotateX(Math.PI / 2); t.translate(xx * M, 0.33, yy * M); geoMesh(t, MAT.tire, g);
+    const h = new THREE.CylinderGeometry(0.2, 0.2, 0.23, 20); h.rotateX(Math.PI / 2); h.translate(xx * M, 0.33, yy * M); geoMesh(h, MAT.silver, g);
+  }
+  for (const yy of [y0 + 200, y1 - 340]) { box(x1 - 10, x1 + 5, yy, yy + 140, 780, 860, MAT.white, g, UV0); box(x0 - 5, x0 + 10, yy, yy + 140, 780, 840, MAT.dark, g, UV0); }
+}
+function buildSauna() {
+  const g = 'site', S = PRODUCTS.sauna; const cx = 6425, cy = -2328, base = 360;
+  const ang = Math.atan2(-760, 2280);
+  const R = S.Dia / 2, L = S.L, hc = base + (S.H - S.Dia) + R;
+  const grpS = new THREE.Group(); grpS.position.set(cx * M, hc * M, cy * M); grpS.rotation.y = -ang;
+  const add = (geo, mat) => { const m = new THREE.Mesh(geo, mat); m.castShadow = m.receiveShadow = true; grpS.add(m); return m; };
+  const N = 48, sw = 2 * Math.PI * R / N - 4;
+  for (let i = 0; i < N; i++) {
+    const a = i / N * Math.PI * 2;
+    const b = new THREE.BoxGeometry((L - 80) * M, 0.042, sw * M);
+    b.translate(0, (R - 21) * M, 0); b.rotateX(a); worldUV(b);
+    add(b, MAT.cedar);
+  }
+  const endW = new THREE.CylinderGeometry((R - 40) * M, (R - 40) * M, 0.045, 48); endW.rotateZ(Math.PI / 2); endW.translate((L / 2 - 90) * M, 0, 0); add(endW, MAT.cedar);
+  const fx0 = -(L / 2 - 90) * M, rr = (R - 40) * M, dw = 0.33, dh = Math.sqrt(rr * rr - dw * dw) - 0.04;
+  for (const s of [-1, 1]) {
+    const sh = new THREE.Shape(); const a0 = Math.acos(dw / rr); sh.absarc(0, 0, rr, -a0, a0, false); sh.closePath();
+    const gg = new THREE.ShapeGeometry(sh, 32); gg.rotateY(s > 0 ? -Math.PI / 2 : Math.PI / 2); gg.translate(fx0, 0, 0); const m = add(gg, MAT.glass); m.castShadow = false;
+  }
+  const ring = new THREE.TorusGeometry((R - 45) * M, 0.03, 8, 48); ring.rotateY(Math.PI / 2); ring.translate(fx0, 0, 0); add(ring, MAT.cedar);
+  for (const z of [-dw, dw]) { const p = new THREE.BoxGeometry(0.05, (S.Dia - 200) * M, 0.06); p.translate(fx0, 0, z); add(p, MAT.cedar); }
+  for (const y of [-dh, dh]) { const p = new THREE.BoxGeometry(0.05, 0.05, dw * 2 - 0.06); p.translate(fx0, y, 0); add(p, MAT.cedar); }
+  grpS.updateMatrix();
+  { const w2 = dw - 0.035, h2 = dh - 0.03, dirS = (x, z) => new THREE.Vector3(x, 0, z).applyQuaternion(grpS.quaternion);
+    addPart(g, 'サウナの扉', swing(new THREE.Vector3(fx0 - 0.03, 0, w2).applyMatrix4(grpS.matrix), dirS(0, -1), dirS(-1, 0), 88), () => {
+      const put = (geo, mat, cast) => { geo.applyMatrix4(grpS.matrix); geoMesh(geo, mat, g, { cast }); };
+      const gl = new THREE.BoxGeometry(0.01, h2 * 2, w2 * 2); gl.translate(fx0 - 0.01, 0, 0); put(gl, MAT.glass, false);
+      for (const z of [-w2 + 0.025, w2 - 0.025]) { const p = new THREE.BoxGeometry(0.03, h2 * 2, 0.05); p.translate(fx0 - 0.01, 0, z); put(p, MAT.cedar); }
+      for (const y of [-h2 + 0.025, h2 - 0.025]) { const p = new THREE.BoxGeometry(0.03, 0.05, w2 * 2 - 0.1); p.translate(fx0 - 0.01, y, 0); put(p, MAT.cedar); }
+      const hd = new THREE.BoxGeometry(0.03, 0.3, 0.03); hd.translate(fx0 - 0.045, 0, -w2 + 0.03); put(hd, MAT.silver);
+    });
+  }
+  for (const t of [-0.42, 0, 0.42]) { const hp = new THREE.TorusGeometry((R + 3) * M, 0.01, 6, 64); hp.rotateY(Math.PI / 2); hp.translate(t * L * M, 0, 0); add(hp, MAT.stainless); }
+  for (const t of [-0.32, 0.32]) {
+    const c = new THREE.BoxGeometry(0.14, (S.H - S.Dia + 220) * M, (S.Dia - 300) * M); c.translate(t * L * M, -(R + (S.H - S.Dia) / 2 - 110) * M, 0); add(c, MAT.cedar);
+  }
+  grp(g).add(grpS);
+  const fx = cx - Math.cos(ang) * (L / 2 + 250), fy = cy - Math.sin(ang) * (L / 2 + 250);
+  const st = new THREE.BoxGeometry(0.45, 0.18, 0.9); st.rotateY(-ang); st.translate(fx * M, (base + 90) * M, fy * M); mesh(st, MAT.cedar, g);
+}
+function buildDetails() {
+  const gut = (x0, x1, y, h) => {
+    const c = new THREE.CylinderGeometry(0.06, 0.06, (x1 - x0) * M, 16, 1, true, Math.PI / 2, Math.PI); c.rotateZ(Math.PI / 2); c.translate((x0 + x1) / 2 * M, h * M, y * M);
+    const m = geoMesh(c, MAT.fascia, 'roof'); m.material = MAT.fascia;
+  };
+  for (const r of ROOFS) if (r.eave) { const y = r[r.eave], s = r.eave === 'y0' ? -1 : 1; gut(r.x0, r.x1, y - s * 10, r.h(y) - 150); }
+  const rod = (p, q) => {   // 2点をつなぐ丸パイプ（φ60）
+    const A = new THREE.Vector3(p[0] * M, p[2] * M, p[1] * M), B = new THREE.Vector3(q[0] * M, q[2] * M, q[1] * M), d = B.clone().sub(A);
+    const c = new THREE.CylinderGeometry(0.03, 0.03, d.length() + 0.03, 14); c.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize())); c.translate((A.x + B.x) / 2, (A.y + B.y) / 2, (A.z + B.z) / 2);
+    const m = geoMesh(c, MAT.fascia, 'roof'); m.material = MAT.fascia;
+  };
+  const pipes = [
+    [18200, 10040, 9225, 'C2'], [11600, 10040, 9225, 'C2'], [5560, 10040, 9225, 'C2'], [0, 10040, 9195, 'C2'],
+    [5500, -935, -125, 'A1'], [9900, -935, -125, 'A1'], [0, 1795, 2635, 'B'], [3640, 1795, 2635, 'B'],
+  ];
+  for (const [x, ye, yw, rid] of pipes) {
+    const r = ROOFS.find((q) => q.id === rid), h = r.h(r[r.eave]) - 200, k = Math.min(420, Math.abs(ye - yw) * 0.5);
+    rod([x, ye, h], [x, ye, h - 90]); rod([x, ye, h - 90], [x, yw, h - 90 - k]); rod([x, yw, h - 90 - k], [x, yw, 0]);
+  }
+  for (const w of WALLS) {
+    if (!w.ext || w.bot !== LV.FDN) continue;
+    const [ax, ay] = w.a, [bx, by] = w.b; const o = DIRV[w.out];
+    if (ay === by) box(Math.min(ax, bx) - 95, Math.max(ax, bx) + 95, ay + o[1] * 90, ay + o[1] * 112, 385, 405, MAT.sash, 'walls', UV0);
+    else box(ax + o[0] * 90, ax + o[0] * 112, Math.min(ay, by) - 95, Math.max(ay, by) + 95, 385, 405, MAT.sash, 'walls', UV0);
+  }
+  const BB = [ // [X0,Y0,X1,Y1,高さ(床), 室内側オフセット方向]
+    [5520, 1760, 7220, 1760, LV.FL1], [7340, 60, 9950, 60, LV.FL1], [7340, 1760, 9950, 1760, LV.FL1],
+    [6430, 5520, 10010, 5520, LV.FL1], [6430, 9040, 9950, 9040, LV.FL1], [6430, 5520, 6430, 9040, LV.FL1], [9950, 5520, 9950, 9040, LV.FL1],
+    [11888, 515, 18140, 515, LV.DK], [18140, 515, 18140, 4550, LV.DK], [18140, 4550, 18140, 7300, LV.FL1],
+    [11888, 5520, 11888, 7300, LV.FL1], [10070, 5520, 10070, 9040, LV.FL1], [11768, 5520, 11768, 9040, LV.FL1],
+    [11890, 515, 13590, 515, LV.FL2], [13710, 515, 18140, 515, LV.FL2], [18140, 515, 18140, 4550, LV.FL2],
+    [10070, 4610, 10070, 8130, LV.FL2], [11768, 4610, 11768, 8130, LV.FL2], [10070, 3245, 10070, 4490, LV.FL2],
+  ];
+  for (const [ax, ay, bx, by, h] of BB) {
+    if (ay === by) box(Math.min(ax, bx), Math.max(ax, bx), ay - 9, ay + 9, h, h + 60, MAT.silver, 'walls', UV0);
+    else box(ax - 9, ax + 9, Math.min(ay, by), Math.max(ay, by), h, h + 60, MAT.silver, 'walls', UV0);
+  }
+  for (const [x, y, h, dir] of [[6200, -95, 2700, 'N'], [9600, -95, 2750, 'N'], [5365, 2350, 2700, 'W'], [17500, 365, 3300, 'N'], [9400, 9195, 2700, 'S']]) {
+    const o = DIRV[dir]; const cx = x + o[0] * 60, cy = y + o[1] * 60;
+    box(cx - 110, cx + 110, cy - 110, cy + 110, h - 110, h + 110, MAT.stainless, 'walls', UV0);
+  }
+  const DL = [
+    [13300, 1500, LV.U2F], [15900, 1500, LV.U2F], [13300, 3600, LV.U2F], [16000, 3800, LV.U2F], [17500, 2500, LV.U2F],
+    [9900, 3200, LV.CEIL1], [9900, 4700, LV.CEIL1], [8600, 3500, LV.CEIL1], [7000, 3500, LV.CEIL1], [7300, 4850, LV.CEIL1],
+    [8200, 6400, LV.CEIL1], [8200, 8200, LV.CEIL1], [10920, 6500, LV.CEIL1], [10920, 8200, LV.CEIL1], [8600, 900, LV.CEIL1], [6370, 2280, LV.CEIL1],
+    [5900, 3500, 3150], [13000, 8650, 3500], [16500, 8650, 3500],
+  ];
+  for (const [x, y, h] of DL) { cyl(x, y, h - 12, h - 1, 52, MAT.light, 'ceil', 20, { cast: false }); }
+  box(6215, 6280, 3960, 4040, 2300, 2520, MAT.fascia, 'walls', UV0);
+  box(6205, 6215, 3970, 4030, 2320, 2500, MAT.light, 'walls', UV0);
+}
+function deckFrame(x0, x1, y0, y1, top, along, inside, o = {}) {
+  const g = 'site', tb = top - 25; const ok = inside || (() => true);
+  const pw = o.py ? 74 : 45;
+  const px = o.px || []; if (!o.px) { for (let x = x0 + 60; x <= x1 - 60; x += 910) px.push(x); if (x1 - 60 - px[px.length - 1] > 300) px.push(x1 - 60); }
+  const py = o.py || []; if (!o.py) { for (let y = y0 + 60; y <= y1 - 60; y += 1365) py.push(y); if (y1 - 60 - py[py.length - 1] > 300) py.push(y1 - 60); }
+  for (const x of px) for (const y of py) if (ok(x, y)) { box(x - pw, x + pw, y - pw, y + pw, 0, tb - 135, MAT.deckSide, g); box(x - 90, x + 90, y - 90, y + 90, -40, 30, MAT.fdn, g, UV0); }
+  if (o.z) {
+    const pts = o.pts || [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
+    pts.forEach((p, i) => {
+      const q = pts[(i + 1) % pts.length], dx = q[0] - p[0], dy = q[1] - p[1], l = Math.hypot(dx, dy);
+      const b = new THREE.BoxGeometry(l * M, (tb - o.z) * M, 0.03); const nx = -dy / l * 15, ny = dx / l * 15;
+      b.rotateY(-Math.atan2(dy, dx)); b.translate(((p[0] + q[0]) / 2 + nx) * M, (tb + o.z) / 2 * M, ((p[1] + q[1]) / 2 + ny) * M); mesh(b, MAT.deck, g);
+    });
+  }
+  if (along === 'y') {
+    for (const y of py) box(x0 + 15, x1 - 15, y - 45, y + 45, tb - 135, tb - 45, MAT.deckSide, g);
+    for (let x = x0 + 30; x < x1 - 20; x += 455) box(x, x + 45, y0 + 15, y1 - 15, tb - 45, tb, MAT.deckSide, g);
+  } else {
+    for (const x of px) box(x - 45, x + 45, y0 + 15, y1 - 15, tb - 135, tb - 45, MAT.deckSide, g);
+    for (let y = y0 + 30; y < y1 - 20; y += 455) { let a = x0, b = x1; if (inside && inside.span) [a, b] = inside.span(y); box(a + 15, b - 15, y, y + 45, tb - 45, tb, MAT.deckSide, g); }
+  }
+}
+function loadModels(GLTFLoader, MeshoptDecoder, onDone) {
+  const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
+  const dk = LV.DK;
+  const jobs = [
+    ['dining_chair_02', [[13173, 1700, dk, 0], [13808, 1700, dk, 0], [14402, 1700, dk, 0], [13173, 3300, dk, 180], [13808, 3300, dk, 180], [14402, 3300, dk, 180]], 1],
+    ['modern_ceiling_lamp_01', [[13200, 2508, LV.U2F - 951, 0], [13800, 2508, LV.U2F - 951, 0], [14400, 2508, LV.U2F - 951, 0]], 1],
+  ];
+  let left = jobs.length;
+  for (const [file, places, sc] of jobs) {
+    loader.load(`assets/models/${file}.glb`, (gl) => {
+      gl.scene.traverse((o) => {
+        if (!o.isMesh) return; o.castShadow = true; o.receiveShadow = true;
+        const g = o.geometry;
+        for (const k of Object.keys(g.attributes)) {
+          const a = g.attributes[k];
+          if (!(a.array instanceof Float32Array) || a.isInterleavedBufferAttribute) {
+            const f = new Float32Array(a.count * a.itemSize);
+            for (let i = 0; i < a.count; i++) for (let j = 0; j < a.itemSize; j++) f[i * a.itemSize + j] = a.getComponent ? a.getComponent(i, j) : [a.getX(i), a.getY(i), a.getZ(i), a.getW(i)][j];
+            g.setAttribute(k, new THREE.BufferAttribute(f, a.itemSize));
+          }
+        }
+      });
+      for (const [x, y, h, rot] of places) {
+        const c = gl.scene.clone(true); c.scale.setScalar(sc); c.position.set(x * M, h * M, y * M); c.rotation.y = THREE.MathUtils.degToRad(rot);
+        c.userData.model = file; grp('furn').add(c);
+      }
+      if (--left === 0 && onDone) onDone();
+    }, undefined, () => { if (--left === 0 && onDone) onDone(); });
+  }
+}
+function optimizeScene(mergeGeometries) {
+  const walkSet = new Set(WALKABLE), colSet = new Set(COLLIDE);
+  WALKABLE.length = 0; COLLIDE.length = 0;
+  let before = 0, after = 0;
+  for (const p of PARTS) p.g.removeFromParent();                         // 開く部品は本体と混ぜず、部品ごとにまとめる
+  for (const g of [...Object.entries(GROUPS).filter(([n]) => n !== 'labels').map(([, g]) => g), ...PARTS.map((p) => p.g)]) {
+    g.updateMatrixWorld(true);
+    const inv = new THREE.Matrix4().copy(g.matrixWorld).invert();
+    const buckets = new Map(); const remove = [];
+    g.traverse((o) => {
+      if (!o.isMesh || o.userData.keep) return;
+      before++; remove.push(o);
+      const mats = Array.isArray(o.material) ? o.material : [o.material];
+      let geo = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone();
+      geo.applyMatrix4(new THREE.Matrix4().multiplyMatrices(inv, o.matrixWorld));
+      if (!geo.attributes.normal) geo.computeVertexNormals();
+      const n = geo.attributes.position.count;
+      if (!geo.attributes.uv) geo.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(n * 2), 2));
+      for (const k of Object.keys(geo.attributes)) if (!['position', 'normal', 'uv'].includes(k)) geo.deleteAttribute(k);
+      const groups = Array.isArray(o.material) && geo.groups.length ? geo.groups : [{ start: 0, count: n, materialIndex: 0 }];
+      for (const gr of groups) {
+        const mat = mats[gr.materialIndex]; if (!mat || gr.count === 0) continue;
+        const sub = new THREE.BufferGeometry();
+        for (const k of ['position', 'normal', 'uv']) {
+          const at = geo.attributes[k]; sub.setAttribute(k, new THREE.BufferAttribute(at.array.slice(gr.start * at.itemSize, (gr.start + gr.count) * at.itemSize), at.itemSize));
+        }
+        const key = `${mat.uuid}|${walkSet.has(o) ? 1 : 0}${colSet.has(o) ? 1 : 0}|${o.castShadow ? 1 : 0}|${o.renderOrder}`;
+        if (!buckets.has(key)) buckets.set(key, { mat, walk: walkSet.has(o), col: colSet.has(o), cast: o.castShadow, ro: o.renderOrder, list: [] });
+        buckets.get(key).list.push(sub);
+      }
+    });
+    for (const o of remove) o.parent.remove(o);
+    for (const b of buckets.values()) {
+      const geo = mergeGeometries(b.list, false); if (!geo) continue;
+      { const n = geo.attributes.position.count, idx = new Uint32Array(n); for (let i = 0; i < n; i++) idx[i] = i; geo.setIndex(new THREE.BufferAttribute(idx, 1)); }   // パストレーサー/BVH用に全てインデックス付きで統一
+      const m = new THREE.Mesh(geo, b.mat); m.castShadow = b.cast; m.receiveShadow = true; m.renderOrder = b.ro;
+      g.add(m); after++;
+      if (b.walk) WALKABLE.push(m); if (b.col) COLLIDE.push(m);
+    }
+    g.children.filter((c) => c.isGroup && c.children.length === 0).forEach((c) => g.remove(c));
+  }
+  for (const p of PARTS) GROUPS[p.group].add(p.g);
+  return { before, after };
+}
+
+// ---- doors.js ----
+const easeDoor = (t) => t * t * (3 - 2 * t);
+const _dp = new THREE.Vector3(), _dq = new THREE.Vector3(), _doorPrev = new THREE.Vector3(Infinity, 0, 0);
+function initDoors() {
+  for (const p of PARTS) {
+    p.t = 0; p.v = 0; p.want = 0; p.box = new THREE.Box3();
+    for (const m of p.g.children) { m.geometry.computeBoundingBox(); p.box.union(m.geometry.boundingBox); }   // 閉じた位置の箱（建物の座標）
+    p.mid = p.box.getCenter(new THREE.Vector3()); p.dur = p.axis ? 0.8 : 0.9;
+    p.g.userData = p.axis ? { pivot: p.pivot.toArray(), axis: p.axis.toArray(), angle: p.ang } : { slide: p.vec.toArray() };   // GLBにも残す
+  }
+}
+function poseDoor(p, v) {
+  if (p.v === v) return false; p.v = v;
+  if (p.axis) { p.g.quaternion.setFromAxisAngle(p.axis, p.ang * v); p.g.position.copy(p.pivot).applyQuaternion(p.g.quaternion).negate().add(p.pivot); }
+  else p.g.position.copy(p.vec).multiplyScalar(v);
+  return true;
+}
+function stepDoors(world, dt, active) {
+  const pos = _dp.copy(world).sub(ROOT.position), moved = pos.distanceTo(_doorPrev); _doorPrev.copy(pos);
+  const ahead = moved < 1 && dt > 0 ? Math.min(3.5, (moved / dt) * 0.7) : 0;                          // 速いほど早めに開ける
+  let changed = false;
+  for (const s of Object.values(PSETS)) {
+    const now = s.parts.find((p) => p.want); let best = null, bd = Infinity; const near = new Set();
+    if (active) for (const p of s.parts) {
+      if (s.front && _dq.copy(pos).sub(p.mid).dot(s.front) < 0) continue;                             // 家具は正面から近づいたときだけ
+      const d = p.box.distanceToPoint(pos), key = d + 0.2 * pos.distanceTo(p.mid) - (p === now ? 0.15 : 0);   // いま開いている方を少し優先
+      if (d < s.near + (s.front ? 0 : ahead) + ((s.front ? p.want : now) ? 0.5 : 0)) { near.add(p); if (key < bd) { bd = key; best = p; } }
+    }
+    for (const p of s.parts) {
+      p.want = (EXT.space && /^[IJ]\d/.test(s.name) ? true : s.front ? near.has(p) : p === best) ? 1 : 0;                                         // 窓・ドアは近い1枚、家具は届く範囲を全部
+      if (p.t !== p.want) { p.t = p.want ? Math.min(1, p.t + dt / p.dur) : Math.max(0, p.t - dt / p.dur); changed = poseDoor(p, easeDoor(p.t)) || changed; }
+    }
+  }
+  return changed;
+}
+// ---- view.js ----
+// 画面の土台：描画・光・背景・切断・視点
+const $ = (id) => document.getElementById(id), rad = THREE.MathUtils.degToRad, clampN = THREE.MathUtils.clamp;
+const W = (X, H, Y) => new THREE.Vector3(X / 1000 - 9.1, H / 1000, Y / 1000 - 4.55);
+const UAx = navigator.userAgent, isIOS = /iPhone|iPad|iPod/.test(UAx) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1), isAndroid = /Android/.test(UAx), PHONE = isIOS || isAndroid || matchMedia('(pointer:coarse)').matches;
+const low = () => innerHeight < 500, narrow = () => innerWidth < 860 || low();
+THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree; THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree; THREE.Mesh.prototype.raycast = acceleratedRaycast;
+const S = { theme: 'B', mode: 'ext', sub: {}, cut: null, day: 266, time: 13.5 };
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, PHONE ? 1.75 : 1.5)); renderer.setSize(innerWidth, innerHeight); renderer.setClearColor(0, 0);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false; renderer.localClippingEnabled = true;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; $('view').appendChild(renderer.domElement);
+let dirty = 10; const redraw = (n = 3) => { dirty = Math.max(dirty, n); }, shadowsDirty = () => { renderer.shadowMap.needsUpdate = true; redraw(); };
+window.__onTex = () => redraw(4);
+
+const scene = new THREE.Scene(), pmrem = new THREE.PMREMGenerator(renderer);
+const ENV = { room: pmrem.fromScene(new RoomEnvironment(), 0.04).texture }; ENV.sky = scene.environment = ENV.room;
+new RGBELoader().load('assets/hdri/sky.hdr', (t) => { t.mapping = THREE.EquirectangularReflectionMapping; ENV.sky = scene.environment = pmrem.fromEquirectangular(t).texture; t.dispose(); redraw(); });
+const camera = new THREE.PerspectiveCamera(30, innerWidth / innerHeight, 0.05, 2000), flat = new THREE.OrthographicCamera(-10, 10, 10, -10, 0.1, 400);
+const controls = new OrbitControls(camera, renderer.domElement); Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, maxPolarAngle: Math.PI * 0.495, minDistance: 3, maxDistance: 90 });
+controls.addEventListener('change', () => redraw(2)); controls.addEventListener('start', () => { anim = null; });
+const sky = new Sky(); sky.scale.setScalar(1500); scene.add(sky); const su = sky.material.uniforms; su.turbidity.value = 3; su.rayleigh.value = 1; su.mieCoefficient.value = .004; su.mieDirectionalG.value = .8;
+const hemi = new THREE.HemisphereLight(0xfff4e6, 0x7a6c58, .35), sun = new THREE.DirectionalLight(0xfff3e2, 3.2); scene.add(hemi, sun, sun.target);
+sun.castShadow = true; sun.shadow.mapSize.setScalar(PHONE ? 2048 : 4096); Object.assign(sun.shadow.camera, { left: -22, right: 22, top: 22, bottom: -22, near: 1, far: 120 }); sun.shadow.bias = -.0003; sun.shadow.normalBias = .02;
+
+// ---- 家 ----
+const root = new THREE.Group(); root.position.set(-9.1, 0, -4.55); scene.add(root);
+class NoLabel extends THREE.Object3D { }
+buildAll(root, NoLabel); GROUPS.labels.visible = false; if (GROUPS.rep) { root.remove(GROUPS.rep); delete GROUPS.rep; }   // 簡単な形の家具は、写真用に作った家具と入れ替える
+optimizeScene(mergeGeometries); initDoors();
+MAT.trim.color.set(0xb98a66); MAT.leaf.color.set(0xc49a74); MAT.cedar.color.set(0xcfa27c); MAT.floor.color.set(0xb5a596);
+const fieldMesh = GROUPS.ground.children.find((c) => c.material === MAT.field); MAT.field.color.set(0xb9bd94);
+const disc = new THREE.Mesh(new THREE.CircleGeometry(46, 64).rotateX(-Math.PI / 2).translate(0, -.012, 0), new THREE.MeshStandardMaterial({ color: 0x3d4433, roughness: 1, transparent: true, depthWrite: false })); disc.receiveShadow = true; scene.add(disc);
+{ const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'), r = g.createRadialGradient(128, 128, 40, 128, 128, 127); r.addColorStop(0, '#fff'); r.addColorStop(1, '#000'); g.fillStyle = r; g.fillRect(0, 0, 256, 256); disc.material.alphaMap = new THREE.CanvasTexture(c); }
+// 家具（tools/家具.py と 家具軽量化）。色と木目はこちらで付ける
+const plainMat = (color, roughness = .8, metalness = 0, o = {}) => new THREE.MeshStandardMaterial({ color, roughness, metalness, ...o });
+const woodMat = (color) => { const m = MAT.oak.clone(); m.color.set(color); return m; };
+const FM = { p_oakF: woodMat(0xe2c29a), p_lam: woodMat(0xd9b286), p_table: woodMat(0xcfa577), hq_steel: plainMat(0x1b1c1e, .45, .6), hq_iron: plainMat(0x202123, .6, .4), hq_soot: plainMat(0x100f0e, 1), hq_chrome: plainMat(0xd5d7da, .18, .95), hq_linen: plainMat(0xdcd6c9, 1), hq_rug: plainMat(0xc3b9a6, 1), hq_terra: plainMat(0xa8674a, 1), hq_sage: plainMat(0x8a937a, 1), hq_blanket: plainMat(0xb9a88c, 1), hq_sheer: plainMat(0xf3efe6, 1, 0, { transparent: true, opacity: .55, side: THREE.DoubleSide }), hq_screen: plainMat(0x08090a, .15, .1), hq_dark: plainMat(0x1a1a1b, .7), hq_bulb: MAT.light, p_sheet: plainMat(0xf0ece3, 1), p_duvet: plainMat(0xc9c0b0, 1), p_towel: plainMat(0xe6dfd2, 1), p_sani: plainMat(0xf4f3ef, .15), p_wwhite: plainMat(0xe9e9e6, .35), p_mirror2: MAT.mirror, p_smoke: plainMat(0x0b0c0d, .08), p_stglass: plainMat(0x0c0a09, .06) };
+for (const [k, m] of Object.entries(FM)) if (!m.name) m.name = k;
+const ready = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(new URLSearchParams(location.search).has('ar') ? 'assets/ar/furniture_ar.glb' : 'assets/models/furniture.glb').then((g) => {
+  const G = new THREE.Group(); G.name = 'rep'; G.position.set(10.4, 0, 3.2); GROUPS.rep = G; root.add(G); g.scene.updateMatrixWorld(true); const by = new Map();
+  g.scene.traverse((o) => { if (!o.isMesh) return; const n = o.material.name, q = o.geometry.clone(); for (const k of ['position', 'normal', 'uv']) { const a = q.attributes[k]; if (!a) continue; const f = new Float32Array(a.count * a.itemSize); for (let i = 0; i < a.count; i++) for (let j = 0; j < a.itemSize; j++) f[i * a.itemSize + j] = a.getComponent(i, j); q.setAttribute(k, new THREE.BufferAttribute(f, a.itemSize)); } q.applyMatrix4(o.matrixWorld); if (!by.has(n)) by.set(n, []); by.get(n).push(worldUV(q.index ? q : q)); });
+  for (const [n, l] of by) { for (const q of l) for (const k of Object.keys(q.attributes)) if (!['position', 'normal', 'uv'].includes(k)) q.deleteAttribute(k); const q = l.length > 1 ? mergeGeometries(l) : l[0], m = new THREE.Mesh(q, FM[n] || plainMat(0xff00ff)); m.castShadow = n !== 'hq_sheer'; m.receiveShadow = true; G.add(m); }
+}).catch((e) => console.error('家具', e));
+
+// 室内の灯り
+const lamps = new THREE.Group(); root.add(lamps);
+for (const [x, y, h, i] of PHONE ? [[15000, 2500, 3300, 16], [14500, 6300, 5600, 42], [8600, 7000, 2700, 14], [15800, 2400, 6000, 14]] : [[15000, 2500, 3300, 14], [14500, 6300, 5600, 34], [15000, 8300, 3300, 10], [8200, 7200, 2700, 10], [9900, 3900, 2800, 8], [15800, 2400, 6000, 14], [10900, 6300, 6000, 6], [8650, 900, 2700, 6]]) { const p = new THREE.PointLight(0xffd0a0, i, 0, 2); p.position.set(x / 1000, h / 1000, y / 1000); lamps.add(p); }
+
+// ---- 切断：材料ごとに切り、切り口（面の裏）を1色で塗る ----
+const capU = { value: new THREE.Vector4(0, 0, 0, 0) }, MATS = new Set();
+function hookMats() {
+  root.traverse((o) => { if (o.isMesh) (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => {
+    if (MATS.has(m) || m.isMeshBasicMaterial) return; MATS.add(m); m.userData.side = m.side; if (m.side !== THREE.FrontSide || m.transparent) return;
+    m.onBeforeCompile = (s) => { s.uniforms.uCap = capU; s.fragmentShader = s.fragmentShader.replace('void main() {', 'uniform vec4 uCap;\nvoid main() {').replace('#include <dithering_fragment>', '#include <dithering_fragment>\nif (uCap.a > .5 && !gl_FrontFacing) gl_FragColor = vec4(uCap.rgb, 1.);'); };
+    m.shadowSide = THREE.BackSide; m.needsUpdate = true;
+  }); });
+}
+hookMats(); ready.then(() => { hookMats(); setCut(S.cut); shadowsDirty(); });
+const cutPlane = new THREE.Plane(); let cutOn = null;
+// {x:m} 平面図のXより東を外す ／ {h:m} その高さより上を外す ／ null
+function setCut(c) {
+  S.cut = c; const on = !!c; if (c?.x != null) cutPlane.set(new THREE.Vector3(-1, 0, 0), c.x - 9.1); if (c?.h != null) cutPlane.set(new THREE.Vector3(0, -1, 0), c.h);
+  const key = `${on}|${S.mode === 'sun'}|${MATS.size}`; if (key !== cutOn) { cutOn = key; for (const m of MATS) { m.clippingPlanes = on ? [cutPlane] : null; m.clipShadows = S.mode !== 'sun'; const s = on && m.userData.side === THREE.FrontSide ? THREE.DoubleSide : m.userData.side; if (m.side !== s) m.side = s; m.needsUpdate = true; } }
+  const k = new THREE.Color(S.theme === 'C' ? '#17284a' : '#c9b48c'); capU.value.set(k.r, k.g, k.b, on ? 1 : 0); { const h = S.theme === 'C' ? [23, 40, 74] : [201, 180, 140]; capU.value.set(h[0] / 255, h[1] / 255, h[2] / 255, on ? 1 : 0); } shadowsDirty();
+}
+// 屋根や2階を隠しても、影だけは落とす（日当たりの「1階の中」用）
+const ghost = new THREE.Group(); root.add(ghost); { const gm = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false }); for (const k of ['roof', 'ceil', 'f2']) for (const o of [...(GROUPS[k]?.children || [])]) if (o.isMesh && !o.material.transparent) { const m = new THREE.Mesh(o.geometry, gm); m.castShadow = true; ghost.add(m); } } ghost.visible = false;
+const ALL = { roof: 1, ceil: 1, f2: 1, gaikou: 1, site: 1, car: 1, ground: 1, furn: 1, rep: 1 };
+function layers(o = {}) { const L = { ...ALL, ...o }; for (const [k, v] of Object.entries(L)) if (GROUPS[k]) GROUPS[k].visible = !!v; ghost.visible = !!o.ghost; shadowsDirty(); }
+
+// ---- 太陽と背景 ----
+const tn = rad(TRUE_NORTH_DEG), NORTH = new THREE.Vector3(-Math.sin(tn), 0, -Math.cos(tn)), EAST = new THREE.Vector3(Math.cos(tn), 0, -Math.sin(tn)); let sunInfo = {};
+function sunAt(day, t) {
+  const phi = rad(SITE_LAT), b = 2 * Math.PI * (day - 81) / 364, eot = 9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b), dec = rad(23.45 * Math.sin(b)), H = rad(15 * (t + (SITE_LON - 135) / 15 + eot / 60 - 12));
+  const alt = Math.asin(Math.sin(phi) * Math.sin(dec) + Math.cos(phi) * Math.cos(dec) * Math.cos(H)), az = Math.atan2(Math.sin(H), Math.cos(H) * Math.sin(phi) - Math.tan(dec) * Math.cos(phi)) + Math.PI;
+  const d = NORTH.clone().multiplyScalar(Math.cos(az) * Math.cos(alt)).addScaledVector(EAST, Math.sin(az) * Math.cos(alt)); d.y = Math.sin(alt); return { d: d.normalize(), alt: THREE.MathUtils.radToDeg(alt), az: (THREE.MathUtils.radToDeg(az) + 360) % 360 };
+}
+const isNight = () => S.theme === 'B' && S.mode !== 'sun' && S.mode !== 'sheet', isSky = () => S.mode === 'sun' || (S.theme === 'C' && S.mode === 'drone');
+function light() {
+  const night = isNight(), [d0, t0] = SET.昼の見え方; sunInfo = S.mode === 'sun' ? sunAt(S.day, S.time) : sunAt(d0, t0); const lampOn = night || (S.theme === 'C' && S.mode !== 'sun' && S.mode !== 'sheet'); lamps.visible = lampOn; MAT.light.emissiveIntensity = lampOn ? 3 : 0; sky.visible = isSky();
+  scene.environment = ENV.sky;
+  if (night) { sun.position.set(26, 34, 30); sun.color.set(0x9fb4dc); sun.intensity = 1.5; hemi.color.set(0xa9b8d6); hemi.groundColor.set(0x4a4238); hemi.intensity = .9; scene.environmentIntensity = .3; renderer.toneMappingExposure = 1.05; }
+  else {
+    const s = Math.sin(rad(sunInfo.alt)), k = clampN(s * 3, 0, 1); sun.position.copy(sunInfo.d).multiplyScalar(60); su.sunPosition.value.copy(sunInfo.d); sun.color.setHSL(.09, .6, .55 + .4 * Math.min(1, s * 2)); hemi.color.set(0xfff4e6); hemi.groundColor.set(0x7a6c58);
+    sun.intensity = 3.3 * k; hemi.intensity = .05 + .5 * clampN((s + .1) * 2.5, 0, 1); scene.environmentIntensity = .06 + .75 * clampN((s + .05) * 3, 0, 1); scene.environmentRotation.y = -Math.atan2(sunInfo.d.x, sunInfo.d.z) + Math.PI / 2; renderer.toneMappingExposure = .95; if (S.theme === 'C' && S.mode !== 'sun') { hemi.intensity = .95; scene.environmentIntensity = .95; renderer.toneMappingExposure = 1.05; }
+  }
+  if (fieldMesh) fieldMesh.visible = isSky(); disc.visible = night && GROUPS.ground.visible && S.mode !== 'sheet'; shadowsDirty();
+}
+
+// ---- 隅の陰り（PCだけ） ----
+let composer = null, gtao = null;
+if (!PHONE) { composer = new EffectComposer(renderer); for (const t of [composer.renderTarget1, composer.renderTarget2]) { t.samples = 4; t.dispose(); } composer.addPass(new RenderPass(scene, camera)); gtao = new GTAOPass(scene, camera, innerWidth, innerHeight); gtao.updateGtaoMaterial({ radius: .6, distanceExponent: 1.5, thickness: 1, scale: 1.2, samples: 16 }); gtao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 }); composer.addPass(gtao); composer.addPass(new OutputPass()); }
+const cam = () => (S.mode === 'sheet' ? flat : camera);
+function draw() { if (composer && !S.cut && S.mode !== 'sheet' && S.mode !== 'om' && !isNoAO) composer.render(); else renderer.render(scene, cam()); }
+let isNoAO = false;
+
+// ---- 視点：{方位（南=0・東=90）, 見下ろし, 的, 幅, 高} を、文字にかからない所に収める ----
+let anim = null; const insets = () => (low() ? { t: S.mode === 'om' ? 66 : 50, b: ['drone', 'om'].includes(S.mode) ? 66 : 112, l: 6, r: 6 } : narrow() ? { t: 120, b: S.theme === 'B' ? 210 : 220, l: 6, r: 6 } : S.theme === 'B' ? { t: 90, b: 230, l: 40, r: 40 } : { t: 96, b: 190, l: 50, r: 50 });
+function shift(I) { const w = innerWidth, h = innerHeight; camera.aspect = w / h; if (I) camera.setViewOffset(w, h, (I.r - I.l) / 2, (I.b - I.t) / 2, w, h); else camera.clearViewOffset(); camera.updateProjectionMatrix(); }
+function poseOf(v, fov = 28) {
+  const I = insets(), w = innerWidth - I.l - I.r, h = Math.max(160, innerHeight - I.t - I.b), tan = Math.tan(rad(fov / 2)), px = innerHeight / 2 / tan, d = Math.max(v.幅 * px / w, v.高 * px / h) + (v.幅 > 12 ? 4 : 1), a = rad(v.方位), e = rad(v.見下ろし), t = W(...v.的);
+  return { p: new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e)).multiplyScalar(d).add(t), t, f: fov, I };
+}
+function goView(v, quick) {
+  const q = poseOf(v); shift(q.I); controls.enabled = true;
+  if (quick) { camera.position.copy(q.p); controls.target.copy(q.t); camera.fov = q.f; camera.updateProjectionMatrix(); controls.update(); anim = null; }
+  else anim = { k: 0, p0: camera.position.clone(), t0: controls.target.clone(), f0: camera.fov, ...q }; redraw();
+}
+function stepAnim(dt) {
+  if (!anim) return; anim.k = Math.min(1, anim.k + dt * 1.1); const e = anim.k < .5 ? 4 * anim.k ** 3 : 1 - (-2 * anim.k + 2) ** 3 / 2;
+  const a = new THREE.Spherical().setFromVector3(anim.p0.clone().sub(anim.t0)), b = new THREE.Spherical().setFromVector3(anim.p.clone().sub(anim.t)); let dq = b.theta - a.theta; dq -= Math.round(dq / 6.2832) * 6.2832;   // 家のまわりを回って移る
+  controls.target.lerpVectors(anim.t0, anim.t, e); camera.position.setFromSpherical(new THREE.Spherical(a.radius + (b.radius - a.radius) * e, a.phi + (b.phi - a.phi) * e, a.theta + dq * e)).add(controls.target);
+  camera.fov = anim.f0 + (anim.f - anim.f0) * e; camera.updateProjectionMatrix(); if (anim.k >= 1) anim = null; redraw();
+}
+const shown = (o) => { while (o) { if (!o.visible) return false; o = o.parent; } return true; };
+
+// ---- drone.js ----
+// ドローン：自由に飛ぶ。スマホ＝左の丸で移動・右の丸で向きと高さ・絵をなぞって見回す。PC＝WASD・矢印・ドラッグ、コントローラーも可
+const FLY = { yaw: 0, pitch: 0, v: new THREE.Vector3(), vy: 0, vg: 0, speed: 1, solids: null, L: [0, 0], R: [0, 0], t: 0, off: new THREE.Vector3(), room: '' }, keys = {}, FSP = [['ゆっくり', .9, .5], ['ふつう', 2.2, .9], ['はやい', 6, 1.4]], BODY = .22;
+addEventListener('keydown', (e) => { if (e.target.closest?.('input,dialog')) return; keys[e.code] = true; if (S.mode === 'drone' && /^Arrow|Space/.test(e.code)) e.preventDefault(); }); addEventListener('keyup', (e) => { keys[e.code] = false; }); addEventListener('blur', () => { for (const k in keys) keys[k] = false; });
+function solidFit(s) { s.m.updateWorldMatrix(true, false); s.inv.copy(s.m.matrixWorld).invert(); s.box.copy(s.m.geometry.boundingBox).applyMatrix4(s.m.matrixWorld); s.v = s.part?.v; return s; }
+function solids() {
+  const l = [], put = (m, part) => { if (!m.isMesh || m === fieldMesh || m.material === MAT.treeLeaf || m.material === MAT.treeLeaf2 || m.material === FM.hq_sheer) return; if (!m.geometry.boundsTree) m.geometry.computeBoundsTree(); if (!m.geometry.boundingBox) m.geometry.computeBoundingBox(); l.push(solidFit({ m, part, inv: new THREE.Matrix4(), box: new THREE.Box3() })); };
+  for (const p of PARTS) p.g.children.forEach((m) => put(m, p)); const own = new Set(PARTS.map((p) => p.g)), walk = (o) => { if (own.has(o)) return; put(o); o.children.forEach(walk); };
+  for (const [k, g] of Object.entries(GROUPS)) if (k !== 'labels' && k !== 'ground') walk(g); return l;
+}
+const _fl = new THREE.Vector3(), _fc = new THREE.Vector3(), _fh = { point: new THREE.Vector3() };
+function keepOut(p) {
+  let hit = false;
+  for (const s of FLY.solids) {
+    if (s.part) { if (s.part.t !== s.part.want || (s.part.t && s.part.t < 1)) continue; if (s.v !== s.part.v) solidFit(s); }
+    if (s.box.distanceToPoint(p) > BODY || !shown(s.m)) continue; const h = s.m.geometry.boundsTree.closestPointToPoint(_fl.copy(p).applyMatrix4(s.inv), _fh, 0, BODY); if (!h || h.distance >= BODY) continue;
+    const n = p.clone().sub(_fc.copy(h.point).applyMatrix4(s.m.matrixWorld)), d = n.length(); if (d < 1e-5) continue; n.divideScalar(d); p.addScaledVector(n, BODY - d); const i = FLY.v.dot(n); if (i < 0) FLY.v.addScaledVector(n, -i); hit = true;
+  } return hit;
+}
+function flyTo(name) {
+  const r = SET.部屋.find((q) => q.名 === name); if (!r) return; FLY.room = name; const go = () => { const p = W(...r.所), e = new THREE.Euler().setFromRotationMatrix(new THREE.Matrix4().lookAt(p, W(...r.見る), camera.up), 'YXZ'); FLY.off.set(0, 0, 0); camera.position.copy(p); FLY.yaw = e.y; FLY.pitch = e.x; FLY.v.set(0, 0, 0); FLY.vy = FLY.vg = 0; redraw(); $('fade').classList.remove('on'); };
+  $('fade').classList.add('on'); setTimeout(go, 260);
+}
+const bend = (x) => { const a = Math.abs(x); if (a < .08) return 0; const k = (a - .08) / .92; return Math.sign(x) * (.35 * k + .65 * k ** 3); }, wob = (t, s) => (Math.sin(t * .83 + s) + .62 * Math.sin(t * 1.71 + s * 2.3)) / 1.62;
+function fly(dt) {
+  const gp = [...(navigator.getGamepads?.() || [])].find((g) => g?.connected), ga = (i) => (gp ? bend(gp.axes[i] || 0) : 0), gb = (i) => gp?.buttons[i]?.value || 0, k = (a, b) => (keys[a] ? 1 : 0) - (keys[b] ? 1 : 0), c1 = (x) => clampN(x, -1, 1), [, vm, ym] = FSP[FLY.speed];
+  const f = c1(k('KeyW', 'KeyS') - bend(FLY.L[1]) - ga(1)), s = c1(k('KeyD', 'KeyA') + bend(FLY.L[0]) + ga(0)), u = c1(k('ArrowUp', 'ArrowDown') - bend(FLY.R[1]) + gb(7) - gb(6)), y = c1(k('ArrowRight', 'ArrowLeft') + bend(FLY.R[0]) + ga(2)), g = c1(k('KeyR', 'KeyF') - ga(3));
+  const e = 1 - Math.exp(-dt / .35), sn = Math.sin(FLY.yaw), cs = Math.cos(FLY.yaw), w = new THREE.Vector3(-sn * f + cs * s, 0, -cs * f - sn * s); if (w.length() > 1) w.normalize(); w.multiplyScalar(vm); w.y = u * vm * .6; FLY.v.lerp(w, e); FLY.vy += (-y * ym - FLY.vy) * e; FLY.vg += (g * .7 - FLY.vg) * e; FLY.yaw += FLY.vy * dt; FLY.pitch = clampN(FLY.pitch + FLY.vg * dt, -1.5, 1);
+  const p = camera.position; p.sub(FLY.off); const n = Math.max(1, Math.ceil(FLY.v.length() * dt / .1)); FLY.solids ||= solids(); for (let i = 0; i < n; i++) { p.addScaledVector(FLY.v, dt / n); for (let j = 0; j < 3 && keepOut(p); j++); }
+  const r = Math.hypot(p.x, p.z); if (r > 45) { p.x *= 45 / r; p.z *= 45 / r; } p.y = clampN(p.y, .35, 30);
+  FLY.t += dt; const inn = p.x > -3.6 && p.x < 9.1 && Math.abs(p.z) < 4.5 && p.y < 7 ? .4 : 1; if (!isNight()) { const q = Math.min(1, dt * 2.5), IN = inn < 1; scene.environment = IN ? ENV.room : ENV.sky;   // 部屋の中では、床に青空を映さない
+     renderer.toneMappingExposure += ((IN ? 1.3 : 1.05) - renderer.toneMappingExposure) * q; scene.environmentIntensity += ((IN ? .5 : .95) - scene.environmentIntensity) * q; }   // 中に入ると、目が慣れるように明るくする
+   FLY.off.set(wob(FLY.t, 1) * .02 * inn, wob(FLY.t * .8, 4) * .014 * inn, wob(FLY.t, 7) * .02 * inn); p.add(FLY.off);   // 止まっていても、わずかに漂う
+  camera.quaternion.setFromEuler(new THREE.Euler(FLY.pitch, FLY.yaw, FLY.vy * Math.min(FLY.v.length(), 6) * .006, 'YXZ')); redraw(1);
+}
+{ // 見回す（ドラッグ）と2本のスティック
+  const el = renderer.domElement; let d = null; el.addEventListener('pointerdown', (e) => { if (S.mode === 'drone' && !d) { d = [e.pointerId, e.clientX, e.clientY]; el.setPointerCapture(e.pointerId); } });
+  el.addEventListener('pointermove', (e) => { if (!d || d[0] !== e.pointerId || S.mode !== 'drone') return; const q = camera.fov / innerHeight * Math.PI / 180 * 1.2; FLY.yaw += (e.clientX - d[1]) * q; FLY.pitch = clampN(FLY.pitch + (e.clientY - d[2]) * q, -1.5, 1); d = [d[0], e.clientX, e.clientY]; });
+  for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, (e) => { if (d?.[0] === e.pointerId) d = null; });
+  for (const [id, key] of [['stL', 'L'], ['stR', 'R']]) { const b = $(id), i = b.firstElementChild; let pid = null; const mv = (e) => { const r = b.getBoundingClientRect(), R = r.width / 2; let x = (e.clientX - r.left - R) / (R * .8), y = (e.clientY - r.top - R) / (R * .8); const l = Math.hypot(x, y); if (l > 1) { x /= l; y /= l; } FLY[key] = [x, y]; i.style.transform = `translate(${x * R * .55}px,${y * R * .55}px)`; }, end = (e) => { if (e.pointerId !== pid) return; pid = null; FLY[key] = [0, 0]; i.style.transform = ''; };
+    b.addEventListener('pointerdown', (e) => { pid = e.pointerId; b.setPointerCapture(pid); mv(e); e.preventDefault(); }); b.addEventListener('pointermove', (e) => { if (e.pointerId === pid) mv(e); }); b.addEventListener('pointerup', end); b.addEventListener('pointercancel', end); }
+}
+
+// ---- sheet.js ----
+// 図面と重ねる：正投影の3Dに図面をぴったり重ね、つまみの右側だけ図面を見せる
+const SH = { meta: null, now: '南', split: .5, up: null, z: 1 }; const flatCtl = new OrbitControls(flat, renderer.domElement); Object.assign(flatCtl, { enabled: false, enableRotate: false, enableDamping: true, screenSpacePanning: true, zoomToCursor: true, minZoom: .6, maxZoom: 8, mouseButtons: { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN }, touches: { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_PAN } }); flatCtl.addEventListener('change', () => redraw(2));
+const metaReady = fetch('assets/drawings/drawings.json').then((r) => r.json()).then((m) => { SH.meta = m; });
+async function sheet(name) {
+  await metaReady; if (S.mode !== 'sheet') return; SH.now = name; const q = SET.図面[name], m = SH.meta[q.絵], plan = !q.向き; $('sheet').firstElementChild.src = `assets/drawings/${q.絵}.webp`;
+  let c, w, h; if (plan) { const [x0, x1] = m.x, [y0, y1] = m.y; c = W((x0 + x1) * 500, 0, (y0 + y1) * 500); w = x1 - x0; h = y1 - y0; SH.pts = [W(x0 * 1e3, 0, y0 * 1e3), W(x1 * 1e3, 0, y1 * 1e3)]; flat.up.set(0, 0, -1); flat.position.copy(c).setY(60); }
+  else { const [a0, a1] = m.h, [z0, z1] = m.z, P3 = (a, z) => (m.axis === 'y' ? W(9100, z * 1e3, a * 1e3) : W(a * 1e3, z * 1e3, 4550)), D = { S: [0, 0, 1], N: [0, 0, -1], E: [1, 0, 0], W: [-1, 0, 0] }[q.向き]; c = P3((a0 + a1) / 2, (z0 + z1) / 2); w = a1 - a0; h = z1 - z0; SH.pts = [P3(a0, z1), P3(a1, z0)]; flat.up.set(0, 1, 0); flat.position.copy(c).add(new THREE.Vector3(...D).multiplyScalar(80)); }
+  layers({ gaikou: 0, ground: 0, car: plan ? 1 : 0, roof: name !== '1階平面', ceil: 0, f2: name !== '1階平面' }); setCut(plan ? { h: q.切る高さ } : null); light();
+  SH.w = w; SH.h = h; flatCtl.target.copy(c); flat.zoom = 1; flat.lookAt(c); fitFlat(); flatCtl.update(); redraw(5);
+}
+function fitFlat() { const I = insets(), aw = innerWidth - I.l - I.r, ah = innerHeight - I.t - I.b, k = Math.max(SH.w / aw, SH.h / ah), cx = I.l + aw / 2, cy = I.t + ah / 2; flat.left = -cx * k; flat.right = (innerWidth - cx) * k; flat.top = cy * k; flat.bottom = -(innerHeight - cy) * k; flat.updateProjectionMatrix(); }
+const _s1 = new THREE.Vector3(), _s2 = new THREE.Vector3();
+function placeSheet() {
+  if (!SH.pts) return; flat.updateMatrixWorld(); const a = _s1.copy(SH.pts[0]).project(flat), b = _s2.copy(SH.pts[1]).project(flat), X = (v) => (v + 1) / 2 * innerWidth, Y = (v) => (1 - v) / 2 * innerHeight, im = $('sheet').firstElementChild, x0 = X(a.x), x1 = X(b.x);
+  im.style.width = `${Math.abs(x1 - x0)}px`; im.style.height = `${Math.abs(Y(b.y) - Y(a.y))}px`; im.style.transform = `translate(${Math.min(x0, x1)}px,${Math.min(Y(a.y), Y(b.y))}px) scaleX(${x1 < x0 ? -1 : 1})`;
+  const s = SH.split * innerWidth; $('sheet').style.clipPath = `inset(0 0 0 ${s}px)`; $('split').style.left = `${s}px`; $('split').setAttribute('aria-valuenow', Math.round(SH.split * 100));
+  // 図面の側では3Dを消す
+  renderer.domElement.style.clipPath = S.mode === 'sheet' ? `inset(0 ${innerWidth - s}px 0 0)` : '';
+}
+{ const b = $('split'); let on = false; b.addEventListener('pointerdown', (e) => { on = true; b.setPointerCapture(e.pointerId); e.preventDefault(); }); b.addEventListener('pointermove', (e) => { if (on) { SH.split = clampN(e.clientX / innerWidth, .02, .98); redraw(); } }); for (const n of ['pointerup', 'pointercancel']) b.addEventListener(n, () => { on = false; }); b.addEventListener('keydown', (e) => { const d = { ArrowLeft: -.03, ArrowRight: .03 }[e.key]; if (d) { SH.split = clampN(SH.split + d, .02, .98); redraw(); } }); }
+// 照合表：3Dの形から測って、図面の値と並べる
+function measure() {
+  const q = SET.照合, rc = new THREE.Raycaster(); rc.firstHitOnly = true; const down = new THREE.Vector3(0, -1, 0), hitY = (x, y, h, l) => { rc.set(W(x, h, y), down); rc.far = 30; const r = rc.intersectObjects(l, false)[0]; return r ? r.point.y * 1000 : NaN; };
+  const roofs = GROUPS.roof.children.filter((m) => m.material === MAT.roof), walls = ['walls', 'f2', 'roof', 'struct'].flatMap((k) => GROUPS[k].children.filter((m) => m.material === MAT.siding)), rows = [], bb = new THREE.Box3(); root.updateMatrixWorld(true); for (const m of roofs) bb.union(new THREE.Box3().setFromObject(m));
+  const span = (ax, at, h) => { const a = ax === 'x' ? W(-3000, h, at) : W(at, h, -7000), b = ax === 'x' ? W(26000, h, at) : W(at, h, 16000), d = b.clone().sub(a), L = d.length(); d.normalize(); const t = (o, v) => { rc.set(o, v); rc.far = 40; return rc.intersectObjects(walls, false)[0]?.distance ?? NaN; }; return (L - t(a, d) - t(b, d.clone().negate())) * 1000 - 2 * q.外面から芯; };
+  for (const [n, k] of [['1階の床の高さ', 'FL1'], ['ダイニングキッチンの床', 'DK'], ['2階の床の高さ', 'FL2']]) rows.push([n, q[k][2], hitY(...q[k][0], q[k][1], WALKABLE)]); rows.push(['いちばん高い所', q.最高, bb.max.y * 1000]);
+  const [a, b, g] = q.勾配; rows.push(['屋根の勾配（3寸）', g, Math.abs(hitY(...a, 12000, roofs) - hitY(...b, 12000, roofs)) / Math.hypot(a[0] - b[0], a[1] - b[1])]);
+  for (const [n, k, ax] of [['1階 東西の長さ', '東西1階', 'x'], ['1階 南北の長さ', '南北1階', 'y'], ['2階 東西の長さ', '東西2階', 'x'], ['2階 南北の長さ', '南北2階', 'y']]) rows.push([n, q[k][2], span(ax, q[k][0], q[k][1])]);
+  return rows;
+}
+function showTable() {
+  const f = (v) => (isNaN(v) ? '—' : v < 1 ? v.toFixed(2) : Math.round(v).toLocaleString('ja-JP'));
+  dialog('寸法の照合', `<p>図面の寸法と、3Dの形から測った寸法です（mm、長さは壁の芯から芯）。</p><table><tr><th>場所</th><th>図面</th><th>3D</th><th>差</th></tr>${measure().map(([n, a, b]) => { const d = a < 1 ? b - a : Math.round(b - a); return `<tr><td>${n}</td><td>${f(a)}</td><td>${f(b)}</td><td>${isNaN(d) ? '—' : a < 1 ? d.toFixed(2) : (d > 0 ? '+' : '') + d}</td></tr>`; }).join('')}</table>`);
+}
+
+// ---- om.js ----
+// OMソーラーの空気の流れ：線香の煙のように淡く、ゆっくり
+const OM = (() => {
+  const group = new THREE.Group(); group.visible = false; scene.add(group); const N = PHONE ? 300 : 480, TR = 14, SLOW = 1 / 3;
+  const C = { cool: new THREE.Color(0x8cbfe8), warm: new THREE.Color(0xffb38a), hot: new THREE.Color(0xf2a292) }, geo = new THREE.BufferGeometry(), arr = (n) => new Float32Array(N * TR * n), pos = arr(3), col = arr(3), alp = arr(1), siz = arr(1);
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('color', new THREE.BufferAttribute(col, 3)); geo.setAttribute('aA', new THREE.BufferAttribute(alp, 1)); geo.setAttribute('aS', new THREE.BufferAttribute(siz, 1));
+  const uH = { value: 1 }, mat = new THREE.ShaderMaterial({ uniforms: { uH }, vertexColors: true, transparent: true, depthWrite: false, vertexShader: 'attribute float aA,aS;uniform float uH;varying vec3 vC;varying float vA;void main(){vC=color;vA=aA;vec4 m=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*m;gl_PointSize=aS*uH/-m.z;}', fragmentShader: 'varying vec3 vC;varying float vA;void main(){float a=pow(smoothstep(.5,0.,length(gl_PointCoord-.5)),1.3);gl_FragColor=vec4(vC,a*vA);\n#include <colorspace_fragment>\n}' }), pts = new THREE.Points(geo, mat); pts.frustumCulled = false; pts.renderOrder = 5; group.add(pts);
+  const hz = { uL: { value: 0 }, uC: { value: new THREE.Color() }, uS: { value: 0 } }, hm = new THREE.ShaderMaterial({ uniforms: hz, transparent: true, depthWrite: false, side: THREE.BackSide, vertexShader: 'varying vec3 w;void main(){vec4 p=modelMatrix*vec4(position,1.);w=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}', fragmentShader: 'uniform float uL,uS;uniform vec3 uC;varying vec3 w;void main(){float y=w.z+4.55;float r=7.76-.3*(y-.455)-.3;if(y>8.2)r=3.6;if(w.y>r)discard;float f=smoothstep(uL+.6,uL-.6,w.y);gl_FragColor=vec4(uC,f*uS*(.6+.4*smoothstep(0.,2.5,uL-w.y)));\n#include <colorspace_fragment>\n}' });
+  const V = (x, y, z) => W(x * 1000, z * 1000, y * 1000), F1 = LV.FL1 / 1000, FD = LV.DK / 1000, F0 = LV.DOMA / 1000, F2 = LV.FL2 / 1000, zU = (y) => 7.76 - .3 * (y - .455);
+  for (const [x0, x1, y0, y1, z0, z1] of [[12.15, 17.9, .55, 4.48, FD + .02, 3.5], [12.15, 17.9, 4.62, 9.02, F0 + .02, 7.4], [12.15, 17.9, .55, 4.48, F2 + .02, 7.65]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, z1 - z0, y1 - y0), hm); m.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2)); m.renderOrder = 4; group.add(m); }
+  const up = { dk: [V(13.2, 1.4, .25), V(14.6, 2.4, .25), V(15.2, 1.2, .5), V(15.1, 1.25, FD + .1), V(15.4, 2, 2.3), V(15.8, 3.6, 3.2), V(15.5, 4.8, 4.4), V(15.6, 3, 5.8)], liv: [V(13, 3, .25), V(15.2, 5.8, .25), V(17.4, 6.6, .3), V(17.7, 6.6, F1 + .08), V(16.8, 6.3, 1.6), V(15.6, 6, 3.4), V(15.2, 5, 5), V(16.2, 2.6, 6.2)], doma: [V(13, 3.5, .25), V(14.2, 7.6, .22), V(14.8, 8.75, .25), V(14.9, 8.85, F0 + .08), V(14.6, 8, 1.8), V(14.2, 6.8, 3.6), V(14.4, 5.4, 5.4), V(14.8, 3.2, 6.5)] };
+  const intake = (x) => [V(x, 9.6, 4.9), V(x, 9, zU(9) - .08), V(x, 6.5, zU(6.5) - .08), V(x, 3.5, zU(3.5) - .08), V((x + 12.85) / 2, .75, zU(.75) - .12), V(12.85, 1.4, zU(1.4) - .45), V(12.85, 1.4, F2 + .9), V(12.4, 1.1, F2 + .4), V(12.06, .75, F2 + .2), V(12.06, .75, 2), V(12.06, .75, .32)];
+  const out = [V(13.6, 1.5, 6.6), V(12.85, 1.4, F2 + 1.6), V(12.85, 1.4, zU(1.4) - .3), V(12.85, .5, zU(.5) + .3), V(12.85, -1, zU(0) + .9)];
+  const PATH = {
+    冬の昼: () => [12.6, 14.2, 15.8, 17.4].flatMap((x) => Object.values(up).map((b) => { const p = [...intake(x), ...b], n = p.length; return { p, v: 1.6, t: (u) => clampN((u * n - 1) / 3.5, .08, 1) }; })),
+    冬の夜: () => Object.values(up).flatMap((b) => [-.8, 0, .9].map((d) => ({ p: b.map((q) => q.clone().setX(q.x + d * .7)), v: .8, t: () => .85 }))),
+    夏の昼: () => [...[0, 1, 2].map((k) => [V(12.15, 6.15 + k * .15, 3.1), V(13.4, 6.2 + k * .3, 2.7), V(15.2, 6.4 + k * .4, 1.5), V(16.9, 7.4, .95), V(16.4, 8.6, .9), V(14, 8.4, 1.1), V(13.3, 7, 2.2), V(13.6, 5.6, 4.2), V(14.8, 4, 5.6), V(14.4, 2.4, 6.6), ...out]), [V(12.15, 6, 3.1), V(13.3, 5.4, 2.6), V(14.3, 4.3, 2.1), V(15.5, 2.9, 1.9), V(17, 1.7, 2.1), V(17.3, 3.6, 2.9), V(16.4, 4.7, 3.6), V(16, 5.4, 4.6), V(15.6, 3.4, 6.2), ...out], [V(17.45, .8, 6.15), V(17.2, 1.9, 5.3), V(16.3, 3, 4.3), V(15.6, 4.2, 4.15), V(15.2, 5.3, 3.8), V(14.8, 6.6, 2.4), V(15.6, 7.4, 1.4), V(16.6, 6.2, 2.6), V(16.2, 4.9, 4.8), V(15, 2.6, 6.5), ...out]].map((p) => ({ p, v: 1.3, t: (u) => clampN((u - .35) * 1.6, 0, .85) })).concat([12.8, 14.6, 16.4].map((x) => ({ p: [V(x, 9.6, 4.9), V(x, 9, zU(9) - .08), V(x, 5, zU(5) - .08), V(x, 1.4, zU(1.4) - .08), V(x, .4, zU(.4) + .05), V(x, -.6, zU(0) + .7)], v: 1.8, hot: 1, t: (u) => .55 + .45 * u }))),
+    夏の夜: () => [12.6, 14.2, 15.8, 17.4].flatMap((x) => Object.values(up).map((b) => ({ p: [...intake(x), ...b], v: 1.4, t: (u) => clampN((u - .75) * .8, 0, .2) }))),
+  };
+  let paths = [], parts = [], now = '', t0 = 0, T = 0; const v = new THREE.Vector3(), c = new THREE.Color();
+  function set(n) { now = n; T = t0 = 0; paths = PATH[n]().map((q) => { const cv = new THREE.CatmullRomCurve3(q.p, false, 'centripetal', .5), len = cv.getLength(); return { ...q, len, s: cv.getSpacedPoints(Math.max(60, Math.ceil(len * 12))) }; }); const R = Math.random; parts = Array.from({ length: N }, (_, i) => ({ q: paths[i % paths.length], u: R(), j: new THREE.Vector3((R() - .5) * .35, (R() - .5) * .25, (R() - .5) * .35), v: .75 + R() * .5, z: .6 + R() * .35, a: R() * 6.28, b: R() * 6.28 })); hz.uC.value.set(/冬/.test(n) ? 0xffc6a2 : 0xa6d0ee); }
+  function step(dt) {
+    T += dt; let k = 0; const dim = (now === '冬の夜' ? .34 : .4) * (S.theme === 'C' ? 1 : .8);
+    for (const q of parts) { q.u += dt * q.q.v * q.v * SLOW / q.q.len; if (q.u > 1) q.u -= 1;
+      for (let r = 0; r < TR; r++, k++) { const u = q.u - r * .11 / q.q.len; if (u < 0) { alp[k] = 0; continue; } const f = Math.min(q.q.s.length - 1.001, u * (q.q.s.length - 1)), i = Math.floor(f), w = u * q.q.len; v.lerpVectors(q.q.s[i], q.q.s[i + 1], f - i).add(q.j); v.x += Math.sin(w * 1.1 + q.a + T * .25) * .13; v.y += Math.sin(w * .7 + q.b + T * .2) * .06; v.z += Math.cos(w * .9 + q.b + T * .3) * .13; v.x = Math.min(v.x, 8.75);
+        v.toArray(pos, k * 3); c.copy(C.cool).lerp(q.q.hot ? C.hot : C.warm, q.q.t(u)).toArray(col, k * 3); alp[k] = Math.min(1, u * 10) * Math.min(1, (1 - u) * 5) * (1 - r / TR) ** .8 * dim; siz[k] = q.z * (.6 + r * .1); } }
+    for (const a of ['position', 'color', 'aA', 'aS']) geo.attributes[a].needsUpdate = true; uH.value = innerHeight * renderer.getPixelRatio() / 2 / Math.tan(rad(camera.fov / 2)) * .28;
+    const m = T % 54; hz.uL.value = m < 42 ? .4 + m / 42 * 7.2 : 7.6; hz.uS.value = (/冬/.test(now) ? .09 : .06) * (m > 49.5 ? (54 - m) / 4.5 : 1); redraw(1);
+  }
+  return { group, set, step, warm(n) { for (let i = 0; i < n; i++) step(.1); } };
+})();
+let tagList = []; function tags(l) { $('tags').innerHTML = l.map(([t, , s]) => `<span data-s="${s}">${t}</span>`).join(''); tagList = l.map(([, p], i) => [W(...p), $('tags').children[i]]); redraw(); }
+const _tv = new THREE.Vector3(); function placeTags() { for (const [p, el] of tagList) { _tv.copy(p).project(camera); el.style.transform = `translate(${clampN((_tv.x + 1) / 2 * innerWidth, el.offsetWidth / 2 + 12, innerWidth - (el.dataset.s === '右' ? el.offsetWidth + 36 : el.offsetWidth / 2 + 12))}px,${(1 - _tv.y) / 2 * innerHeight}px)`; } }
+
+// ---- spec.js ----
+// 仕様を選ぶ
+const SPEC = SET.仕様, PICK = { 外壁: 0, 床: 0, キッチン: 0 }, _tx = {}; const jpg = new THREE.TextureLoader();
+const specTex = (n, size, srgb) => (_tx[n] ||= new Promise((r) => jpg.load(`assets/tex/${n}.jpg`, (t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.setScalar(1 / size); t.anisotropy = 8; if (srgb) t.colorSpace = THREE.SRGBColorSpace; r(t); }, undefined, () => r(null))));
+async function pick(k, i) {
+  PICK[k] = i; const o = SPEC[k].選[i], map = o.絵 ? await specTex(o.絵, o.寸, true) : null, nm = o.絵 ? await specTex(`${o.絵}_n`, o.寸, false) : null; if (PICK[k] !== i) return;
+  for (const n of SPEC[k].材) { const m = MAT[n], b = (m.userData.base ||= { map: m.map, normalMap: m.normalMap, roughnessMap: m.roughnessMap, color: m.color.clone(), roughness: m.roughness, metalness: m.metalness });
+    if (!i) { Object.assign(m, { map: b.map, normalMap: b.normalMap, roughnessMap: b.roughnessMap, roughness: b.roughness, metalness: b.metalness }); m.color.copy(b.color); } else { m.map = map; m.normalMap = nm; m.roughnessMap = null; m.color.set(o.塗 || '#ffffff'); m.roughness = o.粗 ?? .6; m.metalness = o.金 ?? 0; } m.needsUpdate = true; }
+  redraw(5);
+}
+
+// ---- ar.js ----
+// ARで置く：iPhone＝ページ内で USDZ を作って Quick Look、Android＝android-ar.js、PC＝QR
+const AR = { view: 'all', busy: false, mod: isAndroid ? import('./android-ar.js') : null };
+const arFile = (scale) => `assets/ar/${AR.view}_${PICK.外壁}${PICK.床}${PICK.キッチン}_${scale}.gltf`;
+const arMsg = (t) => { const e = document.querySelector('.armsg'); if (e) e.textContent = t; };
+// iPhone用：先に作ってある形・材質・画像を、1つの .usdz（圧縮なしのzip、64バイトそろえ）にまとめる
+const CRC = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n; });
+const got = {}, file = (f) => (got[f] ||= fetch(`assets/ar/${f}`).then((r) => { if (!r.ok) throw Error(f); return r.arrayBuffer(); }).then((b) => { const u = new Uint8Array(b); let c = -1; for (let i = 0; i < u.length; i++) c = CRC[(c ^ u[i]) & 255] ^ (c >>> 8); return { u, c: ~c >>> 0 }; }).catch((e) => { delete got[f]; throw e; }));
+async function makeUSDZ(scale) {
+  const n = `${AR.view}_${PICK.外壁}${PICK.床}${PICK.キッチン}.usda`, root = new TextDecoder().decode((await file(n)).u).replaceAll('@S@', scale === 'm' ? '0.02' : '1'), names = [`${AR.view}.usdc`, ...root.match(/^#files (.*)$/m)[1].split(' ')], ru = new TextEncoder().encode(root); let rc = -1; for (const x of ru) rc = CRC[(rc ^ x) & 255] ^ (rc >>> 8);
+  const list = [['house.usda', { u: ru, c: ~rc >>> 0 }], ...await Promise.all(names.map(async (f) => [f, await file(f)]))], parts = [], dir = []; let at = 0, ds = 0;
+  for (const [name, { u, c }] of list) { const b = new TextEncoder().encode(name); let pad = (64 - (at + 30 + b.length) % 64) % 64; if (pad && pad < 4) pad += 64;
+    const h = new DataView(new ArrayBuffer(30 + b.length + pad)), d = new DataView(new ArrayBuffer(46 + b.length)); const w = (v, o, l) => l.forEach(([z, x]) => { z === 2 ? v.setUint16(o, x, true) : v.setUint32(o, x, true); o += z; });
+    const same = [[2, 0], [2, 0], [2, 0], [2, 0x21], [4, c], [4, u.length], [4, u.length], [2, b.length]]; w(h, 0, [[4, 0x04034b50], [2, 20], ...same, [2, pad]]); new Uint8Array(h.buffer).set(b, 30); if (pad) w(h, 30 + b.length, [[2, 0x1986], [2, pad - 4]]);
+    w(d, 0, [[4, 0x02014b50], [2, 20], [2, 20], ...same, [2, 0], [2, 0], [2, 0], [2, 0], [4, 0], [4, at]]); new Uint8Array(d.buffer).set(b, 46); parts.push(h.buffer, u); dir.push(d.buffer); at += h.byteLength + u.length; ds += d.byteLength; }
+  const e = new DataView(new ArrayBuffer(22)); e.setUint32(0, 0x06054b50, true); e.setUint16(8, list.length, true); e.setUint16(10, list.length, true); e.setUint32(12, ds, true); e.setUint32(16, at, true); return new Blob([...parts, ...dir, e.buffer], { type: 'model/vnd.usdz+zip' });
+}
+async function openAR(scale) {
+  if (AR.busy) return; if (isAndroid) return (await AR.mod).openAndroidAR(arFile(scale), scale);
+  if (!isIOS) return dialog('スマホで開く', `<p>スマホのカメラでQRを読み取ると、このページがスマホで開きます。「ARで置く」から置けます。</p><img class="qr" src="assets/qr.svg" alt="このページのQRコード">`);
+  AR.busy = true; arMsg('準備しています…'); try { const a = $('arLink'); a.href = URL.createObjectURL(await makeUSDZ(scale)) + `#allowsContentScaling=${scale === 'm' ? 1 : 0}`; a.click(); arMsg(''); } catch (e) { console.error(e); arMsg('開けませんでした。ページを読み込み直してください。'); } finally { AR.busy = false; }
+}
+
+// ---- ui.js ----
+// 画面の操作
+const MENU = [['ext', '外から見る', '外観', '指で回す。2本の指で近づく。', 'ドラッグで回す。ホイールで近づく。'], ['drone', 'ドローン', 'ドローン', '左の丸で進む。右の丸で向きと高さ。', 'W A S D で進む。矢印で向きと高さ。ドラッグで見回す。'], ['sheet', '図面と重ねる', '図面', 'つまみを動かすと、図面と3Dが入れ替わる。'], ['om', 'OMソーラー', 'OM', ''], ['sun', '日当たり', '日当たり', '時刻を動かすと、日差しと影が変わる。'], ['spec', '仕様を選ぶ', '仕様', '選ぶと、その場で家が変わる。'], ['ar', 'ARで置く', 'AR', SET.AR.文]];
+const ON_BAR = ['ext', 'drone', 'sheet', 'om', 'ar'];
+const btns = (el, l, now, fn) => { el.innerHTML = l.map((t) => `<button type="button" aria-pressed="${t === now}">${t}</button>`).join(''); [...el.children].forEach((b, i) => b.addEventListener('click', () => { [...el.children].forEach((x) => x.setAttribute('aria-pressed', x === b)); fn(l[i]); })); };
+function dialog(t, h) { $('dlgIn').innerHTML = `<h2>${t}</h2>${h}`; $('dlg').showModal(); } $('dlgX').onclick = () => $('dlg').close(); $('dlg').addEventListener('click', (e) => { if (e.target === $('dlg')) $('dlg').close(); });
+const assume = () => dialog('仮で決めているところ', `<ul>${SET.仮.map((t) => `<li>${t}</li>`).join('')}</ul>`);
+function nav() {
+  const bar = narrow(); $('nav').innerHTML = MENU.filter(([k]) => !bar || ON_BAR.includes(k)).map(([k, t, s]) => `<button type="button" data-k="${k}" aria-current="${k === S.mode}">${bar ? '' : `<span style="background-image:url(assets/thumb/${k}.jpg)"></span>`}${bar ? s : t}</button>`).join('') + (bar ? `<button type="button" id="moreB" aria-current="${!ON_BAR.includes(S.mode)}">ほか</button>` : `<button type="button" class="kari"><span></span>仮のところ</button>`);
+  $('nav').querySelectorAll('[data-k]').forEach((b) => b.addEventListener('click', () => setMode(b.dataset.k))); const k = $('nav').querySelector('.kari'); if (k) k.onclick = assume;
+  const m = $('moreB'); if (m) m.onclick = () => { const e = $('more'); e.hidden = !e.hidden; e.innerHTML = '<button type="button">日当たり</button><button type="button">仕様を選ぶ</button><button type="button">仮のところ</button>'; const [a, b, c] = e.children; a.onclick = () => setMode('sun'); b.onclick = () => setMode('spec'); c.onclick = () => { e.hidden = true; assume(); }; };
+}
+const slider = (id, a, b, st, v, lab) => `<label class="sl"><span>${lab}</span><input id="${id}" type="range" min="${a}" max="${b}" step="${st}" value="${v}" aria-label="${lab}"><output id="${id}O"></output></label>`;
+const hhmm = (t) => `${Math.floor(t + 1e-6)}:${String(Math.round((t % 1) * 60) % 60).padStart(2, '0')}`, mdOf = (d) => { const q = new Date(2025, 0, d); return `${q.getMonth() + 1}月${q.getDate()}日`; };
+function text(k, t) { const m = MENU.find((q) => q[0] === k); $('say').querySelector('h1').textContent = m[1]; $('say').querySelector('p').textContent = t ?? (!PHONE && m[4] ? m[4] : m[3]); }
+
+function ext(name) {
+  S.sub.ext = name; const v = SET.見る[name], c = $('ctl'); c.innerHTML = ''; const f1 = name === '1階だけ';
+  layers(name === '屋根を外す' ? { roof: 0, ceil: 0 } : f1 ? { roof: 0, ceil: 0, f2: 0 } : {});
+  if (v.動く) { const x = name === '断面'; c.innerHTML = slider('cut', ...v.動く, .05, v.はじめ, x ? '切る位置' : '切る高さ'); const s = $('cut'), f = () => { setCut(x ? { x: +s.value } : { h: +s.value }); $('cutO').textContent = `${(+s.value).toFixed(1)}m`; }; s.oninput = f; f(); } else setCut(f1 ? { h: v.切る高さ } : null);
+  light(); goView(v);
+}
+let playing = false;
+function sunMode() {
+  const q = SET.日当たり; S.sub.sun ||= '外から'; if (!S.sub.sunSet) { [S.day, S.time] = q.はじめ; S.sub.sunSet = 1; }
+  const view = (n) => { S.sub.sun = n; const v = q[n], inn = v.切る高さ; layers(inn ? { roof: 0, ceil: 0, f2: 0, ghost: 1 } : {}); setCut(inn ? { h: inn } : null); light(); goView(v); };
+  btns($('opt'), ['外から', '1階の中'], S.sub.sun, view);
+  $('ctl').innerHTML = `<div class="seg" id="sea"></div>${slider('tm', 5, 19, 1 / 12, S.time, '時刻')}<div class="row"><button type="button" id="play">1日を動かす</button><span id="sinfo"></span></div>`;
+  const show = () => { $('tmO').textContent = hhmm(S.time); light(); $('sinfo').textContent = sunInfo.alt > 0 ? `${mdOf(S.day)}　太陽の高さ ${sunInfo.alt.toFixed(0)}°` : `${mdOf(S.day)}　日が沈んでいる`; };
+  btns($('sea'), q.季節.map((s) => s[0]), q.季節.find((s) => s[1] === S.day)?.[0], (n) => { S.day = q.季節.find((s) => s[0] === n)[1]; show(); });
+  $('tm').oninput = (e) => { S.time = +e.target.value; playing = false; $('play').textContent = '1日を動かす'; show(); }; $('play').onclick = () => { playing = !playing; if (playing && S.time > 18) S.time = 5; $('play').textContent = playing ? '止める' : '1日を動かす'; }; sunMode.show = show; view(S.sub.sun); show();
+}
+function specMode() {
+  const keys3 = ['外壁', '床', 'キッチン']; S.sub.spec ||= '外壁'; const c = $('ctl');
+  const open = (k) => { S.sub.spec = k; const v = SPEC.見る[k]; layers(v.切る高さ ? { roof: 0, ceil: 0, f2: 0 } : {}); setCut(v.切る高さ ? { h: v.切る高さ } : null); light(); goView(v);
+    c.innerHTML = `<div class="sw">${SPEC[k].選.map((o, i) => `<button type="button" aria-pressed="${PICK[k] === i}"><i style="background:${o.絵 ? `url(assets/tex/${o.絵}.jpg) center/${o.寸 > 1.5 ? 130 : 60}px, ` : ''}${o.色}"></i><b>${o.名}</b>${o.注 ? `<small>${o.注}</small>` : ''}</button>`).join('')}</div>`; [...c.firstElementChild.children].forEach((b, i) => b.onclick = () => { [...c.firstElementChild.children].forEach((x) => x.setAttribute('aria-pressed', x === b)); pick(k, i); }); };
+  btns($('opt'), keys3, S.sub.spec, open); open(S.sub.spec);
+}
+function arMode() {
+  const L = { 家まるごと: 'all', 屋根を外す: 'noroof', '1階だけ': 'f1' }, show = (n) => { AR.view = L[n]; layers({ gaikou: 0, ground: 0, car: 0, ...(n !== '家まるごと' ? { roof: 0, ceil: 0 } : {}), ...(n === '1階だけ' ? { f2: 0 } : {}) }); setCut(n === '1階だけ' ? { h: SET.見る['1階だけ'].切る高さ } : null); light(); goView({ ...SET.見る[n === '家まるごと' ? 'そのまま' : n], 幅: 27, 高: n === '家まるごと' ? 12 : 14 }); };
+  btns($('opt'), Object.keys(L), Object.keys(L).find((k) => L[k] === AR.view), show); show(Object.keys(L).find((k) => L[k] === AR.view));
+  $('ctl').innerHTML = `<div class="big"><button type="button" id="arM">模型で置く</button><button type="button" id="arR">実物大で置く</button></div><p class="armsg">${PHONE ? '「仕様を選ぶ」で選んだ外壁・床・キッチンのまま置けます。' : 'パソコンでは、スマホ用のQRコードが出ます。'}</p>`; if (isIOS) makeUSDZ('m').catch(() => { }); $('arM').onclick = () => openAR('m'); $('arR').onclick = () => openAR('r'); AR.mod?.then((m) => m.setupAndroidAR((b) => $('ctl').append(b)));
+}
+function setMode(k) {
+  const was = S.mode; S.mode = k; document.body.dataset.mode = k; $('more').hidden = true; $('opt').innerHTML = $('ctl').innerHTML = ''; playing = false; OM.group.visible = false; tags([]); text(k); nav(); controls.enabled = k !== 'drone' && k !== 'sheet'; flatCtl.enabled = k === 'sheet'; renderer.domElement.style.clipPath = ''; anim = null;
+  if (was === 'drone' && k !== 'drone') { const f = new THREE.Vector3(); camera.getWorldDirection(f); controls.target.copy(camera.position).addScaledVector(f, 6); camera.up.set(0, 1, 0); }
+  if (k === 'ext') { S.sub.ext ||= 'そのまま'; btns($('opt'), Object.keys(SET.見る), S.sub.ext, ext); ext(S.sub.ext); }
+  if (k === 'drone') { layers(); setCut(null); light(); shift(null); camera.fov = narrow() ? 72 : 58; camera.updateProjectionMatrix(); FLY.room ||= '外'; btns($('opt'), SET.部屋.map((r) => r.名), FLY.room, flyTo); flyTo(FLY.room); $('ctl').innerHTML = '<div class="seg" id="spd"></div>'; btns($('spd'), FSP.map((q) => q[0]), FSP[FLY.speed][0], (n) => { FLY.speed = FSP.findIndex((q) => q[0] === n); }); }
+  if (k === 'sheet') { btns($('opt'), Object.keys(SET.図面), SH.now, sheet); sheet(SH.now); $('ctl').innerHTML = '<div class="row"><button type="button" id="tbl">寸法の照合を見る</button></div>'; $('tbl').onclick = showTable; }
+  if (k === 'om') { S.sub.om ||= '冬の昼'; const go = (n) => { S.sub.om = n; text('om', SET.OM.場面[n].文); OM.set(n); OM.warm(30); tags(SET.OM.場面[n].札); }; btns($('opt'), Object.keys(SET.OM.場面), S.sub.om, go); layers({ gaikou: 0, ground: 0, car: 0 }); setCut({ x: SET.OM.切るX }); light(); OM.group.visible = true; go(S.sub.om); goView(SET.OM.見る); }
+  if (k === 'sun') sunMode(); if (k === 'spec') specMode(); if (k === 'ar') arMode(); redraw(6);
+}
+function theme(t) { S.theme = t; document.body.dataset.theme = t; try { localStorage.setItem('hanareTheme', t); } catch { } $('theme').textContent = t === 'B' ? '昼の画面にする' : '夕暮れの画面にする'; setMode(S.mode); }
+$('theme').onclick = () => theme(S.theme === 'B' ? 'C' : 'B');
+let rzT = 0; addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); composer?.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); clearTimeout(rzT); rzT = setTimeout(() => { nav(); if (S.mode === 'drone') { shift(null); } else if (S.mode === 'sheet') fitFlat(); else shift(insets()); redraw(5); }, 120); redraw(5); });
+
+// ---- 繰り返し ----
+const clock = new THREE.Clock(); let doorN = 0;
+// 動きが遅い機械では、細かさ→陰りの順に自動で軽くする
+let slowN = 0, lastT = 0, avgT = 16, level = 0; const PR = renderer.getPixelRatio(), LEVELS = [PR, Math.min(PR, 1.15), Math.min(PR, 1)];
+function watchSpeed(now) { const d = now - lastT; lastT = now; if (!dirty || d > 400 || document.hidden) return; avgT += (d - avgT) * .05; slowN = avgT > 38 ? slowN + 1 : 0; if (slowN < 30 || level > 2) return; slowN = 0; avgT = 16; level++; if (level < 3) { renderer.setPixelRatio(LEVELS[level]); renderer.setSize(innerWidth, innerHeight); composer?.setPixelRatio(LEVELS[level]); composer?.setSize(innerWidth, innerHeight); } else isNoAO = true; redraw(5); }
+function loop(now = 0) {
+  requestAnimationFrame(loop); watchSpeed(now); const dt = Math.min(.05, clock.getDelta()); stepAnim(dt);
+  if (S.mode === 'drone') fly(dt); else if (S.mode === 'sheet') flatCtl.update(); else if (!anim) controls.update();
+  if (stepDoors(camera.position, dt, S.mode === 'drone')) { if (doorN++ % 3 === 0) shadowsDirty(); redraw(); } else if (doorN) { doorN = 0; shadowsDirty(); }
+  if (S.mode === 'om') OM.step(dt); if (playing) { S.time += dt * 1.1; if (S.time > 19) S.time = 5; $('tm').value = S.time; sunMode.show(); }
+  if (dirty > 0) { dirty--; draw(); if (S.mode === 'sheet') placeSheet(); if (tagList.length) placeTags(); }
+}
+let t0 = 'B'; try { t0 = localStorage.getItem('hanareTheme') || 'B'; } catch { } const Q = new URLSearchParams(location.search); if (/^[BC]$/.test(Q.get('t'))) t0 = Q.get('t'); if (MENU.some((m) => m[0] === Q.get('m'))) S.mode = Q.get('m');
+{ const v = poseOf(SET.見る.そのまま); camera.position.copy(v.p).multiplyScalar(1.25); controls.target.copy(v.t); }
+theme(t0); loop(); ready.finally(() => { FLY.solids = null; setTimeout(() => $('load').classList.add('off'), 200); });
+window.__h = { GLTFLoader, S, SET, scene, camera, renderer, GROUPS, MAT, FM, root, setMode, theme, ext, sheet, pick, measure, OM, FLY, flyTo, controls, THREE, W, redraw, layers, setCut, makeUSDZ, AR, draw, hemi, PARTS, get level() { return level; }, shift, goView };
+
+</script></body></html>
