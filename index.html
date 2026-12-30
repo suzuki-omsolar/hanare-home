@@ -16,7 +16,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 [data-theme=C] #frame{inset:20px;border:2px solid var(--line)}
 header{position:fixed;left:48px;top:38px;display:flex;gap:28px;align-items:baseline;z-index:4}.brand{font:400 23px/1 "Noto Serif JP",serif;letter-spacing:.22em}.brand small{display:none}
 [data-theme=C] header{left:50px;top:46px}[data-theme=C] .brand{font:700 27px/1 "Noto Sans JP";letter-spacing:0}[data-theme=C] .brand small{display:inline;font:400 16px "Noto Sans JP";margin-left:16px}
-#theme{font-size:14px;color:var(--sub);border-bottom:1px solid currentColor;padding:4px 0;white-space:nowrap}
+#theme,#lamp{font-size:14px;color:var(--sub);border-bottom:1px solid currentColor;padding:4px 0;white-space:nowrap}
 .opt{position:fixed;right:48px;top:34px;display:flex;gap:26px;z-index:4;font-size:17px}.opt button,.seg button{color:var(--sub);min-height:36px;white-space:nowrap;border-bottom:2px solid transparent}.opt [aria-pressed=true],.seg [aria-pressed=true]{color:var(--on);font-weight:500;border-color:var(--on)}
 [data-theme=C] .opt{right:50px;top:40px}
 #say{position:fixed;left:48px;bottom:188px;z-index:3;max-width:520px;pointer-events:none}#say>*{pointer-events:auto}#say h1{font:300 50px/1.25 "Noto Serif JP",serif}#say p{color:var(--sub);margin-top:6px;word-break:auto-phrase;text-wrap:balance}
@@ -34,7 +34,7 @@ nav{position:fixed;left:48px;right:48px;bottom:28px;z-index:4}[data-theme=B] nav
 #sheet,#split{display:none}[data-mode=sheet] #sheet{display:block;pointer-events:none;overflow:hidden}[data-mode=sheet] #split{display:block}#sheet img{position:absolute;left:0;top:0;transform-origin:50% 50%;max-width:none}[data-theme=B] #sheet img{filter:invert(1) hue-rotate(180deg) brightness(1.5)}
 #split{position:fixed;top:84px;bottom:176px;width:48px;margin-left:-24px;z-index:3;cursor:ew-resize;touch-action:none}#split:before{content:"";position:absolute;left:23px;top:0;bottom:0;width:2px;background:var(--on)}#split i{position:absolute;top:50%;left:-2px;width:52px;height:52px;margin-top:-26px;border-radius:50%;background:var(--on);color:#222;display:grid;place-items:center;font-style:normal;font-size:20px}[data-theme=C] #split i{color:#fff}
 #tags span{position:fixed;left:0;top:0;white-space:nowrap;font-size:16px}#tags span:before{content:attr(data-s);display:none}
-#tags span{margin:-13px 0 0 0;translate:-50% 0}#tags [data-s="上"]{translate:-60% -46px}#tags [data-s="下"]{translate:-50% 34px}#tags [data-s="右"]{translate:26px 0}#tags [data-s="左"]{translate:-50% 0}
+#tags span{margin:-13px 0 0 0;translate:-50% 0;background:color-mix(in srgb,var(--bg) 80%,transparent);padding:1px 8px}#tags [data-s="上"]{translate:-50% -30px}#tags [data-s="下"]{translate:-50% 26px}#tags b{font-weight:700}
 .stick{display:none;position:fixed;width:112px;height:112px;border-radius:50%;border:1.5px solid #ffffffbf;background:#14120f40;z-index:4;touch-action:none}.stick i{position:absolute;inset:34px;border-radius:50%;background:#ffffffe6}#stL{left:22px}#stR{right:22px}
 #fade{background:#000;opacity:0;transition:opacity .25s;z-index:2}#fade.on{opacity:1}
 #more{position:fixed;right:0;left:0;bottom:calc(58px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);z-index:6;display:grid}#more button{min-height:54px;text-align:left;padding:0 22px;border-bottom:1px solid var(--line)}
@@ -42,21 +42,27 @@ dialog{margin:auto;border:0;padding:30px 32px 22px;width:min(560px,calc(100vw - 
 #load{position:fixed;inset:0;background:var(--bg);display:grid;place-content:center;text-align:center;gap:14px;z-index:20;transition:opacity .5s}#load b{font:400 30px "Noto Serif JP",serif;letter-spacing:.26em;margin-right:-.26em}#load span{color:var(--sub);font-size:14px}#load.off{opacity:0;pointer-events:none}
 .stick:after{position:absolute;left:0;right:0;top:-26px;text-align:center;font-size:13px;color:#fff;text-shadow:0 0 6px #000}#stL:after{content:"進む"}#stR:after{content:"向きと高さ"}
 @media (pointer:coarse){[data-mode=drone] .stick{display:block;bottom:150px}}
+.tm3{display:flex;gap:18px;font-size:14px;color:var(--sub)}.tm3 span{border-top:3px solid;padding-top:4px;min-width:88px}.tm3 b{display:block;font-size:23px;font-weight:500;line-height:1.3;color:var(--ink);font-variant-numeric:tabular-nums}.tm3 .o{border-color:#5a9fe8}.tm3 .r{border-color:#f5814e}.tm3 .i{border-color:#4fae8b}
+#tch{display:block;width:100%;height:84px;margin:10px 0 2px;border-bottom:1px solid var(--line)}#tch path{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}#tch .o{stroke:#5a9fe8}#tch .r{stroke:#f5814e}#tch .i{stroke:#4fae8b}#tch line{stroke:var(--ink);vector-effect:non-scaling-stroke}
+[data-theme][data-mode=om] #say{bottom:auto;top:110px;max-width:330px}[data-mode=om] .sl input{flex:1;min-width:0}[data-mode=om] .sl output{min-width:44px}
+[data-mode=sheet][data-over="1"] #split{display:none}[data-mode=sheet][data-over="1"][data-theme] #sheet img{filter:brightness(0) invert(24%) sepia(96%) saturate(5200%) hue-rotate(352deg)}
 @media (max-width:1180px) and (min-width:860px) and (min-height:500px){.opt{gap:18px;font-size:16px}[data-theme=C] nav button{padding:0 10px;font-size:15px}.sw{flex-wrap:wrap}}
 @media (max-width:859px),(max-height:499px){
- header,[data-theme=C] header{left:18px;right:18px;top:calc(14px + env(safe-area-inset-top));justify-content:space-between;margin:0!important;padding:0!important;background:none!important}.brand{font-size:19px}[data-theme=C] .brand{font-size:21px}[data-theme=C] .brand small{font-size:13px;margin-left:10px}#theme{font-size:13px}
+ header,[data-theme=C] header{left:18px;right:18px;top:calc(14px + env(safe-area-inset-top));justify-content:space-between;margin:0!important;padding:0!important;background:none!important}.brand{font-size:19px}[data-theme=C] .brand{font-size:21px}[data-theme=C] .brand small{font-size:13px;margin-left:10px}#theme,#lamp{font-size:13px}
  [data-theme=C] #frame{inset:0 0 auto;height:calc(102px + env(safe-area-inset-top));border:0;border-bottom:1px solid var(--line);background:var(--panel)}[data-theme=C] .opt{background:none!important}
  [data-theme=C] #say{background:var(--panel)}
  .opt,[data-theme=C] .opt{left:0;right:0;top:calc(52px + env(safe-area-inset-top));padding:0 18px!important;margin:0!important;gap:20px;overflow-x:auto;scrollbar-width:none;font-size:15px}.opt button{min-height:44px}
- #say,[data-theme=C] #say,[data-theme=B][data-mode=sheet] #say,[data-theme=B][data-mode=om] #say{left:0;right:0;top:auto;bottom:calc(58px + env(safe-area-inset-bottom))!important;max-width:none;margin:0!important;padding:10px 18px 14px!important}#say h1{font-size:25px!important}#say p{font-size:14px;margin-top:2px}
+ #say,[data-theme=C] #say,[data-theme=B][data-mode=sheet] #say,[data-theme][data-mode=om] #say{left:0;right:0;top:auto;bottom:calc(58px + env(safe-area-inset-bottom))!important;max-width:none;margin:0!important;padding:10px 18px 14px!important}#say h1{font-size:25px!important}#say p{font-size:14px;margin-top:2px}
  [data-theme=B][data-mode=sheet] #grad,[data-theme=B][data-mode=om] #grad{display:block}[data-mode=drone] #say h1,[data-mode=drone] #say p{display:none}.seg button{min-height:44px}
  .sw{gap:10px;overflow-x:auto;margin:0 -18px;padding:4px 18px}.sw button{width:86px;flex:none;font-size:12.5px}.sw i{height:44px}.sl input{flex:1;min-width:0;width:auto}.big button{flex:1;padding:0 8px}
  nav,[data-theme=C] nav,[data-theme=B] nav,[data-theme=B][data-mode=drone] nav{left:0;right:0;bottom:0;width:auto;display:flex;justify-content:space-between;gap:0;padding:0 6px env(safe-area-inset-bottom);background:var(--bg);border:0;border-top:1px solid var(--line)}[data-theme] nav button{flex:1;min-height:57px;padding:0 2px;text-align:center;font-size:14px;border:0;white-space:nowrap}[data-theme=C] nav [aria-current=true]{background:none;color:var(--on)}
- #split{top:104px;bottom:200px}#tags span{font-size:13px}#tags [data-s="右"]{translate:24px -64px}#tags span{background:color-mix(in srgb,var(--bg) 82%,transparent);padding:2px 6px}[data-mode=drone] .stick{bottom:calc(126px + env(safe-area-inset-bottom))}
+ #split{top:104px;bottom:200px}#tags span{font-size:13px}[data-mode=drone] .stick{bottom:calc(126px + env(safe-area-inset-bottom))}
 }
-@media (max-height:499px) and (min-width:560px){#say h1,#say p{display:none}#split{top:50px;bottom:112px}[data-mode=drone] .stick{bottom:calc(74px + env(safe-area-inset-bottom))}[data-theme=C] #frame{height:calc(44px + env(safe-area-inset-top));background:none;border:0}
+@media (max-height:499px) and (min-width:560px){[data-mode=om] #tch,[data-mode=om] #omq,[data-mode=om] #say p{display:none}[data-mode=om] .row{margin:0}[data-mode=om] #ctl{display:flex;gap:24px;align-items:center}[data-mode=sheet] #ctl{display:flex;gap:26px;align-items:center;margin:0}[data-mode=sheet] #ctl .sl{flex:1}[data-mode=sheet] .row{margin:0}[data-mode=om] .sl{flex:1}.tm3 b{font-size:16px}#say h1,#say p{display:none}#split{top:50px;bottom:112px}[data-mode=drone] .stick{bottom:calc(74px + env(safe-area-inset-bottom))}[data-theme=C] #frame{height:calc(44px + env(safe-area-inset-top));background:none;border:0}
  .opt,[data-theme=C] .opt{top:calc(4px + env(safe-area-inset-top));left:200px;right:150px;gap:18px}[data-mode=drone] #ctl{padding:0 170px;text-align:center}[data-mode=drone] .seg{justify-content:center}[data-theme=C] .brand small{display:none}[data-theme=C] #say{background:none}}
+@media (max-width:859px){.brand,.brand small{white-space:nowrap}[data-mode=om] #tch{height:56px;margin-top:6px}[data-mode=om] #say h1{display:none}.tm3 b{font-size:19px}header{gap:14px!important;justify-content:flex-start!important}.brand{margin-right:auto}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:480px){[data-theme=C] .brand small{display:none}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/","three-mesh-bvh":"https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.8.3/build/index.module.js"}}</script>
 </head><body data-theme="B" data-mode="ext">
@@ -65,7 +71,7 @@ dialog{margin:auto;border:0;padding:30px 32px 22px;width:min(560px,calc(100vw - 
 <div id="split" role="slider" tabindex="0" aria-label="図面と3Dの境目"><i>↔</i></div>
 <div id="tags"></div>
 <div id="grad"></div><div id="frame"></div>
-<header><div class="brand">HANARE<small>富士見町の家</small></div><button id="theme" type="button"></button></header>
+<header><div class="brand">HANARE<small>富士見町の家</small></div><button id="theme" type="button"></button><button id="lamp" type="button"></button></header>
 <div id="opt" class="opt" role="group" aria-label="表示の切り替え"></div>
 <div id="say"><h1></h1><p></p><div id="ctl"></div></div>
 <div class="stick" id="stL"><i></i></div><div class="stick" id="stR"><i></i></div>
@@ -89,7 +95,7 @@ import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
-const EXT = {}, SET = {"_説明":"家ごとに変わる値は、すべてこの1つに書く。長さは mm（平面図の座標 X=東, Y=南、H=GLからの高さ）。区分：図面にある値以外は「仮」に書く","名前":"HANARE","副題":"富士見町の家","題":"HANARE｜富士見町の家","公開URL":"https://suzuki-omsolar.github.io/hanare-home/","見る":{"そのまま":{"方位":42,"見下ろし":10,"的":[9800,3000,4300],"幅":22,"高":9},"屋根を外す":{"方位":28,"見下ろし":48,"的":[10600,2600,4400],"幅":20,"高":12},"1階だけ":{"方位":18,"見下ろし":58,"的":[10600,1200,4300],"幅":20,"高":12,"切る高さ":2.45},"断面":{"方位":80,"見下ろし":8,"的":[15000,3700,4500],"幅":14,"高":9.5,"動く":[6.2,17.9],"はじめ":16.0},"水平断面":{"方位":14,"見下ろし":62,"的":[10200,1500,4300],"幅":20,"高":12,"動く":[0.8,7.6],"はじめ":5.2}},"昼の見え方":[266,13.5],"部屋":[{"名":"外","所":[26500,3400,20500],"見る":[10500,2800,4550]},{"名":"玄関","所":[1700,1650,3700],"見る":[6370,1600,3500]},{"名":"リビング","所":[17500,2050,8500],"見る":[13300,2500,4300]},{"名":"キッチン","所":[12300,2650,3950],"見る":[16500,1750,1700]},{"名":"ロフト","所":[17500,5350,900],"見る":[13200,3900,6500]},{"名":"寝室","所":[9450,2050,5950],"見る":[7000,1250,8600]}],"日当たり":{"季節":[["夏至",172],["春分・秋分",266],["冬至",356]],"はじめ":[356,10],"外から":{"方位":30,"見下ろし":24,"的":[9800,2300,4600],"幅":25,"高":11},"1階の中":{"方位":8,"見下ろし":62,"的":[12200,1200,4600],"幅":17,"高":11,"切る高さ":2.45}},"図面":{"南":{"絵":"south","向き":"S"},"東":{"絵":"east","向き":"E"},"北":{"絵":"north","向き":"N"},"西":{"絵":"west","向き":"W"},"1階平面":{"絵":"plan1","切る高さ":2.05},"2階平面":{"絵":"plan2","切る高さ":5.0}},"照合":{"FL1":[[8200,7000],2500,556],"DK":[[16200,3700],3000,1006],"FL2":[[15800,2400],5500,3836],"最高":7975,"勾配":[[16500,6500],[16500,5500],0.3],"外面から芯":90,"東西1階":[1200,1900,12740],"南北1階":[9500,1900,9100],"東西2階":[1200,4700,8190],"南北2階":[10900,4700,7735]},"仕様":{"外壁":{"材":["siding"],"選":[{"名":"グレーの塗り調","注":"図面の仕様","色":"#8b8c8d"},{"名":"白の塗り壁","色":"#e9e5dc","絵":"wall_ext","寸":2.0,"粗":0.92},{"名":"黒のガルバリウム","色":"#2b2d30","絵":"wall_galva","寸":2.0,"粗":0.42,"金":0.55},{"名":"焼杉","色":"#1d1a18","絵":"wall_yakisugi","寸":2.0,"粗":0.95}]},"床":{"材":["floor"],"選":[{"名":"ブラックチェリー","注":"図面の仕様","色":"#8a6346"},{"名":"オーク","色":"#c2a273","絵":"floor_oak","寸":2.08},{"名":"ウォルナット","色":"#5d4230","絵":"floor_walnut","寸":2.08},{"名":"パイン","色":"#d9b984","絵":"floor_pine","寸":2.08}]},"キッチン":{"材":["kitchen"],"選":[{"名":"濃いグレー","注":"仮の色","色":"#2a2b2e"},{"名":"白","色":"#f2f0eb","塗":"#f2f0eb","粗":0.35},{"名":"木目","色":"#a87f55","絵":"kitchen_wood","寸":1.0,"塗":"#ffffff","粗":0.55}]},"見る":{"外壁":{"方位":42,"見下ろし":14,"的":[9800,2700,4300],"幅":23,"高":9.5},"床":{"方位":24,"見下ろし":50,"的":[14000,1200,4600],"幅":13,"高":8.5,"切る高さ":3.2},"キッチン":{"方位":20,"見下ろし":34,"的":[15800,1700,1900],"幅":6.5,"高":4.2,"切る高さ":3.2}}},"OM":{"切るX":17.95,"見る":{"方位":90,"見下ろし":3,"的":[15000,3900,4300],"幅":14.5,"高":9.6},"場面":{"冬の昼":{"文":"屋根で暖まった空気が、床下を通って家じゅうへ。","札":[["屋根で空気を暖める",[15000,7100,5200],"上"],["ダクトで床下へ",[15000,3500,-900],"右"],["床から、じんわり暖かい",[15000,0,6000],"下"]]},"冬の夜":{"文":"昼のあいだに床下へためた熱が、夜までゆっくり部屋を暖める。","札":[["床下の熱が、ゆっくり部屋へ",[15000,0,6000],"下"]]},"夏の昼":{"文":"エアコンの涼しい風が家をめぐり、上にたまった熱気は屋根から外へ。","札":[["上にたまった熱気を外へ",[15000,7500,1400],"上"],["涼しい風が、家じゅうへ",[15000,0,6000],"下"]]},"夏の夜":{"文":"夜に冷えた外の空気を屋根から取り込み、床下を通して部屋へ。","札":[["夜空で冷えた屋根から外気を入れる",[15000,7100,5200],"上"],["床下を冷ましておく",[15000,0,6000],"下"]]}}},"AR":{"題":"HANARE","文":"机の上に模型を、敷地に実物大を。"},"仮":["ソファ・食卓・ローテーブル・テレビ台は、図面の大きさに合わせて作った仮の形です（製品ではありません）。","椅子・冷蔵庫・洗濯機・テレビなどは、公表寸法をもとにした見本です。図面の指定ではありません。","木の塀・植栽は提案です。","吹抜の梁の高さ、2階床や天井の厚みなど、図面に書かれていない寸法は仮の値です。","日当たりは富士見町の代表地点で計算しています。まわりの山や建物の影は入っていません。","空気の流れは、仕組みを伝えるためのイメージです。"]};
+const EXT = {}, SET = {"_説明":"家ごとに変わる値は、すべてこの1つに書く。長さは mm（平面図の座標 X=東, Y=南、H=GLからの高さ）。区分：図面にある値以外は「仮」に書く","名前":"HANARE","副題":"富士見町の家","題":"HANARE｜富士見町の家","公開URL":"https://suzuki-omsolar.github.io/hanare-home/","見る":{"そのまま":{"方位":42,"見下ろし":20,"的":[9800,2700,4300],"幅":22,"高":10},"屋根を外す":{"方位":28,"見下ろし":48,"的":[10600,2600,4400],"幅":20,"高":12},"1階だけ":{"方位":18,"見下ろし":58,"的":[10600,1200,4300],"幅":20,"高":12,"切る高さ":2.45},"断面":{"方位":80,"見下ろし":8,"的":[15000,3700,4500],"幅":14,"高":9.5,"動く":[6.2,17.9],"はじめ":16.0},"水平断面":{"方位":14,"見下ろし":62,"的":[10200,1500,4300],"幅":20,"高":12,"動く":[0.8,7.6],"はじめ":5.2}},"昼の見え方":[266,13.5],"部屋":[{"名":"外","所":[26500,3400,20500],"見る":[10500,2800,4550]},{"名":"玄関","所":[1700,1650,3700],"見る":[6370,1600,3500]},{"名":"リビング","所":[17500,2050,8500],"見る":[13300,2500,4300]},{"名":"キッチン","所":[12300,2650,3950],"見る":[16500,1750,1700]},{"名":"ロフト","所":[17500,5350,900],"見る":[13200,3900,6500]},{"名":"寝室","所":[9450,2050,5950],"見る":[7000,1250,8600]}],"日当たり":{"季節":[["夏至",172],["春分・秋分",266],["冬至",356]],"はじめ":[356,10],"外から":{"方位":30,"見下ろし":24,"的":[9800,2300,4600],"幅":25,"高":11},"1階の中":{"方位":8,"見下ろし":62,"的":[12200,1200,4600],"幅":17,"高":11,"切る高さ":2.45}},"図面":{"南":{"絵":"south","向き":"S"},"東":{"絵":"east","向き":"E"},"北":{"絵":"north","向き":"N"},"西":{"絵":"west","向き":"W"},"1階平面":{"絵":"plan1","切る高さ":2.05},"2階平面":{"絵":"plan2","切る高さ":5.0}},"照合":{"FL1":[[8200,7000],2500,556],"DK":[[16200,3700],3000,1006],"FL2":[[15800,2400],5500,3836],"最高":7975,"勾配":[[16500,6500],[16500,5500],0.3],"外面から芯":90,"東西1階":[1200,1900,12740],"南北1階":[9500,1900,9100],"東西2階":[1200,4700,8190],"南北2階":[10900,4700,7735]},"仕様":{"外壁":{"材":["siding"],"選":[{"名":"グレーの塗り調","注":"図面の仕様","色":"#8b8c8d"},{"名":"白の塗り壁","色":"#e9e5dc","絵":"wall_ext","寸":2.0,"粗":0.92},{"名":"黒のガルバリウム","色":"#2b2d30","絵":"wall_galva","寸":2.0,"粗":0.42,"金":0.55},{"名":"焼杉","色":"#1d1a18","絵":"wall_yakisugi","寸":2.0,"粗":0.95}]},"床":{"材":["floor"],"選":[{"名":"ブラックチェリー","注":"図面の仕様","色":"#8a6346"},{"名":"オーク","色":"#c2a273","絵":"floor_oak","寸":2.08},{"名":"ウォルナット","色":"#5d4230","絵":"floor_walnut","寸":2.08},{"名":"パイン","色":"#d9b984","絵":"floor_pine","寸":2.08}]},"キッチン":{"材":["kitchen"],"選":[{"名":"濃いグレー","注":"仮の色","色":"#2a2b2e"},{"名":"白","色":"#f2f0eb","塗":"#f2f0eb","粗":0.35},{"名":"木目","色":"#a87f55","絵":"kitchen_wood","寸":1.0,"塗":"#ffffff","粗":0.55}]},"見る":{"外壁":{"方位":42,"見下ろし":14,"的":[9800,2700,4300],"幅":23,"高":9.5},"床":{"方位":24,"見下ろし":50,"的":[14000,1200,4600],"幅":13,"高":8.5,"切る高さ":3.2},"キッチン":{"方位":20,"見下ろし":34,"的":[15800,1700,1900],"幅":6.5,"高":4.2,"切る高さ":3.2}}},"OM":{"切るX":12.3,"見る":{"方位":270,"見下ろし":3,"的":[12300,3850,4300],"幅":13.5,"高":9.4},"札":[["外気 {外}",[12100,4300,9900],"上"],["棟 {棟}",[12100,8000,1000],"上"],["OMの機械",[12100,5150,2300],"中"],["床下 {床}",[12100,0,4300],"下"],["室温 {室}",[12100,2300,6700],"中"]],"場面":{"冬の昼":"軒先から入った冷たい外気が、屋根で暖まり、ダクトを通って床下へ。床から家じゅうを暖めます。","冬の夜":"昼のあいだに床下へためた熱が、夜までゆっくり部屋を暖めます。","夏の昼":"屋根の熱い空気は、部屋に入れずに外へ。部屋はエアコンの涼しい風がめぐります。","夏の夜":"夜の涼しい外気を屋根から取り込み、床下を通して部屋へ。"},"温度":{"冬":{"日":15,"最高":2.4,"最低":-8.1,"屋根":75,"取込":0.09,"逃げ":0.05,"はじめ":19},"夏":{"日":227,"最高":28.1,"最低":17.6,"屋根":50,"取込":0.12,"逃げ":0.03,"はじめ":26}},"温度の注":["外気温：富士見町の隣、原村の平年値（気象庁 1991〜2020年）。冬は1月、夏は8月の最高・最低気温です。","棟温・室温：晴れた日のしくみを伝えるための、簡単な計算による目安です。この家の性能を約束する数字ではありません。","冬の室温は、18℃を下回らないように補助暖房を使う想定です。","2階の機械の形・大きさは仮です。"]},"AR":{"題":"HANARE","文":"机の上に模型を、敷地に実物大を。"},"仮":["ソファ・食卓・ローテーブル・テレビ台は、図面の大きさに合わせて作った仮の形です（製品ではありません）。","椅子・冷蔵庫・洗濯機・テレビなどは、公表寸法をもとにした見本です。図面の指定ではありません。","木の塀・植栽は提案です。","吹抜の梁の高さ、2階床や天井の厚みなど、図面に書かれていない寸法は仮の値です。","日当たりは富士見町の代表地点で計算しています。まわりの山や建物の影は入っていません。","空気の流れ・棟温・室温は、仕組みを伝えるためのイメージです。","2階のOMソーラーの機械は、置く場所を示す仮の形です。","車は、実在の小型SUVの公表寸法（長さ4,190×幅1,825mm）に合わせて作った仮の形です。"]};
 // ---- data.js ----
 
 const LV = {
@@ -1441,8 +1447,8 @@ hookMats(); ready.then(() => { hookMats(); setCut(S.cut); shadowsDirty(); });
 const cutPlane = new THREE.Plane(); let cutOn = null;
 // {x:m} 平面図のXより東を外す ／ {h:m} その高さより上を外す ／ null
 function setCut(c) {
-  S.cut = c; const on = !!c; if (c?.x != null) cutPlane.set(new THREE.Vector3(-1, 0, 0), c.x - 9.1); if (c?.h != null) cutPlane.set(new THREE.Vector3(0, -1, 0), c.h);
-  const key = `${on}|${S.mode === 'sun'}|${MATS.size}`; if (key !== cutOn) { cutOn = key; for (const m of MATS) { m.clippingPlanes = on ? [cutPlane] : null; m.clipShadows = S.mode !== 'sun'; const s = on && m.userData.side === THREE.FrontSide ? THREE.DoubleSide : m.userData.side; if (m.side !== s) m.side = s; m.needsUpdate = true; } }
+  S.cut = c; const on = !!c; if (c?.x != null) { const e = c.残す === '東' ? 1 : -1; cutPlane.set(new THREE.Vector3(e, 0, 0), e * (9.1 - c.x)); } if (c?.h != null) cutPlane.set(new THREE.Vector3(0, -1, 0), c.h);
+  const key = `${on}|${S.mode === 'sun'}|${S.mode === 'om'}|${MATS.size}`; if (key !== cutOn) { cutOn = key; for (const m of MATS) { m.clippingPlanes = on && !(m.userData.kit && S.mode === 'om') ? [cutPlane] : null; m.clipShadows = S.mode !== 'sun'; const s = on && m.userData.side === THREE.FrontSide ? THREE.DoubleSide : m.userData.side; if (m.side !== s) m.side = s; m.needsUpdate = true; } }
   const k = new THREE.Color(S.theme === 'C' ? '#17284a' : '#c9b48c'); capU.value.set(k.r, k.g, k.b, on ? 1 : 0); { const h = S.theme === 'C' ? [23, 40, 74] : [201, 180, 140]; capU.value.set(h[0] / 255, h[1] / 255, h[2] / 255, on ? 1 : 0); } shadowsDirty();
 }
 // 屋根や2階を隠しても、影だけは落とす（日当たりの「1階の中」用）
@@ -1459,7 +1465,7 @@ function sunAt(day, t) {
 }
 const isNight = () => S.theme === 'B' && S.mode !== 'sun' && S.mode !== 'sheet', isSky = () => S.mode === 'sun' || (S.theme === 'C' && S.mode === 'drone');
 function light() {
-  const night = isNight(), [d0, t0] = SET.昼の見え方; sunInfo = S.mode === 'sun' ? sunAt(S.day, S.time) : sunAt(d0, t0); const lampOn = night || (S.theme === 'C' && S.mode !== 'sun' && S.mode !== 'sheet'); lamps.visible = lampOn; MAT.light.emissiveIntensity = lampOn ? 3 : 0; sky.visible = isSky();
+  const night = isNight(), [d0, t0] = SET.昼の見え方; sunInfo = S.mode === 'sun' ? sunAt(S.day, S.time) : sunAt(d0, t0); const lampOn = S.lamp ?? (night || (S.theme === 'C' && S.mode !== 'sun' && S.mode !== 'sheet')); $('lamp').textContent = lampOn ? '照明を消す' : '照明をつける'; $('lamp').onclick = () => { S.lamp = !lampOn; light(); redraw(4); }; lamps.visible = lampOn; MAT.light.emissiveIntensity = lampOn ? 3 : 0; sky.visible = isSky();
   scene.environment = ENV.sky;
   if (night) { sun.position.set(26, 34, 30); sun.color.set(0x9fb4dc); sun.intensity = 1.5; hemi.color.set(0xa9b8d6); hemi.groundColor.set(0x4a4238); hemi.intensity = .9; scene.environmentIntensity = .3; renderer.toneMappingExposure = 1.05; }
   else {
@@ -1477,7 +1483,7 @@ function draw() { if (composer && !S.cut && S.mode !== 'sheet' && S.mode !== 'om
 let isNoAO = false;
 
 // ---- 視点：{方位（南=0・東=90）, 見下ろし, 的, 幅, 高} を、文字にかからない所に収める ----
-let anim = null; const insets = () => (low() ? { t: S.mode === 'om' ? 66 : 50, b: ['drone', 'om'].includes(S.mode) ? 66 : 112, l: 6, r: 6 } : narrow() ? { t: 120, b: S.theme === 'B' ? 210 : 220, l: 6, r: 6 } : S.theme === 'B' ? { t: 90, b: 230, l: 40, r: 40 } : { t: 96, b: 190, l: 50, r: 50 });
+let anim = null; const insets = () => (S.mode === 'om' && !low() ? (narrow() ? { t: 128, b: 330, l: 6, r: 6 } : { t: 100, b: S.theme === 'B' ? 190 : 170, l: 400, r: 40 }) : low() ? { t: S.mode === 'om' ? 66 : 50, b: S.mode === 'drone' ? 66 : S.mode === 'om' ? 138 : 112, l: 6, r: 6 } : narrow() ? { t: 120, b: S.theme === 'B' ? 210 : 220, l: 6, r: 6 } : S.theme === 'B' ? { t: 90, b: 230, l: 40, r: 40 } : { t: 96, b: 190, l: 50, r: 50 });
 function shift(I) { const w = innerWidth, h = innerHeight; camera.aspect = w / h; if (I) camera.setViewOffset(w, h, (I.r - I.l) / 2, (I.b - I.t) / 2, w, h); else camera.clearViewOffset(); camera.updateProjectionMatrix(); }
 function poseOf(v, fov = 28) {
   const I = insets(), w = innerWidth - I.l - I.r, h = Math.max(160, innerHeight - I.t - I.b), tan = Math.tan(rad(fov / 2)), px = innerHeight / 2 / tan, d = Math.max(v.幅 * px / w, v.高 * px / h) + (v.幅 > 12 ? 4 : 1), a = rad(v.方位), e = rad(v.見下ろし), t = W(...v.的);
@@ -1541,7 +1547,7 @@ function fly(dt) {
 
 // ---- sheet.js ----
 // 図面と重ねる：正投影の3Dに図面をぴったり重ね、つまみの右側だけ図面を見せる
-const SH = { meta: null, now: '南', split: .5, up: null, z: 1 }; const flatCtl = new OrbitControls(flat, renderer.domElement); Object.assign(flatCtl, { enabled: false, enableRotate: false, enableDamping: true, screenSpacePanning: true, zoomToCursor: true, minZoom: .6, maxZoom: 8, mouseButtons: { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN }, touches: { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_PAN } }); flatCtl.addEventListener('change', () => redraw(2));
+const SH = { meta: null, now: '南', split: .5, over: true, dark: .7, up: null, z: 1 }; const flatCtl = new OrbitControls(flat, renderer.domElement); Object.assign(flatCtl, { enabled: false, enableRotate: false, enableDamping: true, screenSpacePanning: true, zoomToCursor: true, minZoom: .6, maxZoom: 8, mouseButtons: { LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN }, touches: { ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_PAN } }); flatCtl.addEventListener('change', () => redraw(2));
 const metaReady = fetch('assets/drawings/drawings.json').then((r) => r.json()).then((m) => { SH.meta = m; });
 async function sheet(name) {
   await metaReady; if (S.mode !== 'sheet') return; SH.now = name; const q = SET.図面[name], m = SH.meta[q.絵], plan = !q.向き; $('sheet').firstElementChild.src = `assets/drawings/${q.絵}.webp`;
@@ -1555,9 +1561,9 @@ const _s1 = new THREE.Vector3(), _s2 = new THREE.Vector3();
 function placeSheet() {
   if (!SH.pts) return; flat.updateMatrixWorld(); const a = _s1.copy(SH.pts[0]).project(flat), b = _s2.copy(SH.pts[1]).project(flat), X = (v) => (v + 1) / 2 * innerWidth, Y = (v) => (1 - v) / 2 * innerHeight, im = $('sheet').firstElementChild, x0 = X(a.x), x1 = X(b.x);
   im.style.width = `${Math.abs(x1 - x0)}px`; im.style.height = `${Math.abs(Y(b.y) - Y(a.y))}px`; im.style.transform = `translate(${Math.min(x0, x1)}px,${Math.min(Y(a.y), Y(b.y))}px) scaleX(${x1 < x0 ? -1 : 1})`;
-  const s = SH.split * innerWidth; $('sheet').style.clipPath = `inset(0 0 0 ${s}px)`; $('split').style.left = `${s}px`; $('split').setAttribute('aria-valuenow', Math.round(SH.split * 100));
+  const s = SH.split * innerWidth; $('sheet').style.clipPath = SH.over ? 'none' : `inset(0 0 0 ${s}px)`; $('split').style.left = `${s}px`; $('split').setAttribute('aria-valuenow', Math.round(SH.split * 100));
   // 図面の側では3Dを消す
-  renderer.domElement.style.clipPath = S.mode === 'sheet' ? `inset(0 ${innerWidth - s}px 0 0)` : '';
+  renderer.domElement.style.clipPath = S.mode === 'sheet' && !SH.over ? `inset(0 ${innerWidth - s}px 0 0)` : ''; renderer.domElement.style.opacity = SH.over ? SH.dark : 1;
 }
 { const b = $('split'); let on = false; b.addEventListener('pointerdown', (e) => { on = true; b.setPointerCapture(e.pointerId); e.preventDefault(); }); b.addEventListener('pointermove', (e) => { if (on) { SH.split = clampN(e.clientX / innerWidth, .02, .98); redraw(); } }); for (const n of ['pointerup', 'pointercancel']) b.addEventListener(n, () => { on = false; }); b.addEventListener('keydown', (e) => { const d = { ArrowLeft: -.03, ArrowRight: .03 }[e.key]; if (d) { SH.split = clampN(SH.split + d, .02, .98); redraw(); } }); }
 // 照合表：3Dの形から測って、図面の値と並べる
@@ -1576,38 +1582,157 @@ function showTable() {
 }
 
 // ---- om.js ----
-// OMソーラーの空気の流れ：線香の煙のように淡く、ゆっくり
+// OMの機械（2階の機械室）。形と大きさは仮。公式の図（omsolar.jp/technology/floor.php）の順：屋根→棟→ハンドリングボックス→立下りダクト→床下
+const F2M = LV.FL2 / 1000, OMK = (() => {
+  const g = new THREE.Group(), full = new THREE.Group(), half = new THREE.Group(); g.name = 'omkit'; g.add(full, half); half.visible = false; GROUPS.f2.add(g);
+  const mk = (c, m, r) => { const q = new THREE.MeshStandardMaterial({ color: c, metalness: m, roughness: r, side: THREE.DoubleSide }); q.userData.kit = 1; return q; }, zinc = mk(0xb9bec2, .55, .42), dark = mk(0x3a3f44, .3, .6), inner = mk(0xd9dcde, .2, .7), wrap = mk(0xcfd3d6, .35, .55);
+  const put = (p, geo, mat, x, y, z) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, z, y); m.castShadow = m.receiveShadow = true; p.add(m); return m; }, bx = (p, x0, x1, y0, y1, z0, z1, mat) => put(p, new THREE.BoxGeometry(x1 - x0, z1 - z0, y1 - y0), mat, (x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2);
+  const pipe = (p, r, x, y, z0, z1, mat, h) => put(p, new THREE.CylinderGeometry(r, r, z1 - z0, 28, 1, true, 0, h ? Math.PI : Math.PI * 2), mat, x, y, (z0 + z1) / 2), z0 = F2M + 1.0, z1 = z0 + .62;
+  // ハンドリングボックス（西の面は断面のときだけ開く）
+  bx(g, 11.95, 12.85, .56, .58, z0, z1, zinc); bx(g, 11.95, 12.85, 1.28, 1.3, z0, z1, zinc); bx(g, 11.95, 12.85, .56, 1.3, z0, z0 + .02, zinc); bx(g, 11.95, 12.85, .56, 1.3, z1 - .02, z1, zinc); bx(g, 12.83, 12.85, .56, 1.3, z0, z1, zinc); bx(full, 11.95, 11.97, .56, 1.3, z0, z1, zinc);
+  { const f = put(g, new THREE.CylinderGeometry(.19, .19, .16, 28), dark, 12.4, .93, z0 + .3); f.rotation.z = Math.PI / 2; const h = put(g, new THREE.CylinderGeometry(.06, .06, .2, 16), zinc, 12.38, .93, z0 + .3); h.rotation.z = Math.PI / 2; }
+  for (const x of [12.0, 12.8]) for (const y of [.6, 1.26]) bx(g, x - .02, x + .02, y - .02, y + .02, F2M, z0, dark);
+  const top = 7.76 - .3 * .55 - .22; pipe(full, .16, 12.12, 1.0, z1, top, wrap); pipe(half, .16, 12.12, 1.0, z1, top, inner, 1);
+  pipe(full, .16, 12.12, .72, F2M, z0, wrap); pipe(half, .16, 12.12, .72, .12, z0, inner, 1); for (const z of [F2M + .5, z1 + .55, z1 + 1.1]) pipe(full, .168, 12.12, z < z0 ? .72 : 1.0, z, z + .04, zinc);
+  { const e = put(g, new THREE.CylinderGeometry(.09, .09, .3, 20, 1, true), wrap, 12.6, .44, z0 + .42); e.rotation.x = Math.PI / 2; bx(g, 12.95, 13.35, .56, .72, F2M + 1.15, F2M + 1.6, inner); bx(g, 13.02, 13.28, .72, .725, F2M + 1.32, F2M + 1.5, dark); }   // 夏の排気と、操作盤
+  return { group: g, show(on) { half.visible = on; full.visible = !on; } };
+})();
+
+// 1日の外気温・棟温・室温。外気＝原村（富士見町の隣）の平年値（気象庁 1991〜2020年）、棟温・室温＝しくみを伝えるための簡単な計算
+const TEMP = (() => {
+  const q0 = SET.OM.温度, out = {}, roofN = new THREE.Vector3(0, Math.cos(Math.atan(.3)), Math.sin(Math.atan(.3)));
+  for (const [n, q] of Object.entries(q0)) {
+    const win = n === '冬', oAt = (t) => { const u = t < 6 ? (t + 10) / 16 : t < 14 ? 1 - (t - 6) / 8 : (t - 14) / 16; return (q.最高 + q.最低) / 2 + (q.最高 - q.最低) / 2 * Math.cos(Math.PI * u); }; let Ts = q.はじめ, Tr = q.はじめ, R = [];
+    for (let d = 0; d < 6; d++) { R = []; for (let i = 0; i < 144; i++) { const t = i / 6, o = oAt(t), s = sunAt(q.日, t), sa = Math.sin(rad(s.alt)), I = sa > 0 ? Math.max(0, s.d.dot(roofN)) * Math.exp(-.12 / Math.max(.05, sa)) : 0, r = o + q.屋根 * I - (I < .02 ? 3 : 0), on = win ? r > Tr + 8 && r > 28 : I < .05 && r < Tr - .5;
+      Ts += ((on ? ((win ? r - 3 : r) - Ts) * q.取込 : 0) - (Ts - Tr) * .12) / 6; Tr += ((Ts - Tr) * .35 - (Tr - o) * q.逃げ + (win ? 0 : I * 1.6)) / 6; if (win) Tr = Math.max(18, Tr); else Tr = Math.min(26.5, Tr); R.push({ o, r, i: Tr, f: Ts, k: win ? (on ? '冬の昼' : '冬の夜') : on ? '夏の夜' : '夏の昼' }); } }
+    out[n] = R;
+  }
+  return (n, t) => { const R = out[n], u = (t * 6 % 144 + 144) % 144, a = R[Math.floor(u)], b = R[(Math.floor(u) + 1) % 144], w = u % 1, m = (k) => a[k] + (b[k] - a[k]) * w; return { o: m('o'), r: m('r'), i: m('i'), f: m('f'), k: a.k }; };
+})();
+
+// OMソーラーの空気の流れ：線香の煙のように淡く、ゆっくり。色は温度（冷たい＝青、暖かい＝橙）
 const OM = (() => {
-  const group = new THREE.Group(); group.visible = false; scene.add(group); const N = PHONE ? 300 : 480, TR = 14, SLOW = 1 / 3;
-  const C = { cool: new THREE.Color(0x8cbfe8), warm: new THREE.Color(0xffb38a), hot: new THREE.Color(0xf2a292) }, geo = new THREE.BufferGeometry(), arr = (n) => new Float32Array(N * TR * n), pos = arr(3), col = arr(3), alp = arr(1), siz = arr(1);
+  const group = new THREE.Group(); group.visible = false; scene.add(group); const N = PHONE ? 320 : 520, TR = 14, SLOW = 1 / 3;
+  const RAMP = [[0, 0x5a9fe8], [.38, 0x9fcdf0], [.5, 0xf2dcc0], [.64, 0xffb87e], [1, 0xf5814e]].map(([k, c]) => [k, new THREE.Color(c)]), geo = new THREE.BufferGeometry(), arr = (n) => new Float32Array(N * TR * n), pos = arr(3), col = arr(3), alp = arr(1), siz = arr(1);
+  const tint = (T, c) => { const w = /冬/.test(now), u = w ? (T < 16 ? .5 + (T - 16) / 44 : .5 + (T - 16) / 44) : (T < 27 ? .5 + (T - 27) / 18 : .5 + (T - 27) / 60), x = clampN(u, 0, 1); for (let i = 1; i < RAMP.length; i++) if (x <= RAMP[i][0]) return c.copy(RAMP[i - 1][1]).lerp(RAMP[i][1], (x - RAMP[i - 1][0]) / (RAMP[i][0] - RAMP[i - 1][0])); return c.copy(RAMP[4][1]); };
   geo.setAttribute('position', new THREE.BufferAttribute(pos, 3)); geo.setAttribute('color', new THREE.BufferAttribute(col, 3)); geo.setAttribute('aA', new THREE.BufferAttribute(alp, 1)); geo.setAttribute('aS', new THREE.BufferAttribute(siz, 1));
   const uH = { value: 1 }, mat = new THREE.ShaderMaterial({ uniforms: { uH }, vertexColors: true, transparent: true, depthWrite: false, vertexShader: 'attribute float aA,aS;uniform float uH;varying vec3 vC;varying float vA;void main(){vC=color;vA=aA;vec4 m=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*m;gl_PointSize=aS*uH/-m.z;}', fragmentShader: 'varying vec3 vC;varying float vA;void main(){float a=pow(smoothstep(.5,0.,length(gl_PointCoord-.5)),1.3);gl_FragColor=vec4(vC,a*vA);\n#include <colorspace_fragment>\n}' }), pts = new THREE.Points(geo, mat); pts.frustumCulled = false; pts.renderOrder = 5; group.add(pts);
   const hz = { uL: { value: 0 }, uC: { value: new THREE.Color() }, uS: { value: 0 } }, hm = new THREE.ShaderMaterial({ uniforms: hz, transparent: true, depthWrite: false, side: THREE.BackSide, vertexShader: 'varying vec3 w;void main(){vec4 p=modelMatrix*vec4(position,1.);w=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}', fragmentShader: 'uniform float uL,uS;uniform vec3 uC;varying vec3 w;void main(){float y=w.z+4.55;float r=7.76-.3*(y-.455)-.3;if(y>8.2)r=3.6;if(w.y>r)discard;float f=smoothstep(uL+.6,uL-.6,w.y);gl_FragColor=vec4(uC,f*uS*(.6+.4*smoothstep(0.,2.5,uL-w.y)));\n#include <colorspace_fragment>\n}' });
-  const V = (x, y, z) => W(x * 1000, z * 1000, y * 1000), F1 = LV.FL1 / 1000, FD = LV.DK / 1000, F0 = LV.DOMA / 1000, F2 = LV.FL2 / 1000, zU = (y) => 7.76 - .3 * (y - .455);
-  for (const [x0, x1, y0, y1, z0, z1] of [[12.15, 17.9, .55, 4.48, FD + .02, 3.5], [12.15, 17.9, 4.62, 9.02, F0 + .02, 7.4], [12.15, 17.9, .55, 4.48, F2 + .02, 7.65]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, z1 - z0, y1 - y0), hm); m.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2)); m.renderOrder = 4; group.add(m); }
-  const up = { dk: [V(13.2, 1.4, .25), V(14.6, 2.4, .25), V(15.2, 1.2, .5), V(15.1, 1.25, FD + .1), V(15.4, 2, 2.3), V(15.8, 3.6, 3.2), V(15.5, 4.8, 4.4), V(15.6, 3, 5.8)], liv: [V(13, 3, .25), V(15.2, 5.8, .25), V(17.4, 6.6, .3), V(17.7, 6.6, F1 + .08), V(16.8, 6.3, 1.6), V(15.6, 6, 3.4), V(15.2, 5, 5), V(16.2, 2.6, 6.2)], doma: [V(13, 3.5, .25), V(14.2, 7.6, .22), V(14.8, 8.75, .25), V(14.9, 8.85, F0 + .08), V(14.6, 8, 1.8), V(14.2, 6.8, 3.6), V(14.4, 5.4, 5.4), V(14.8, 3.2, 6.5)] };
-  const intake = (x) => [V(x, 9.6, 4.9), V(x, 9, zU(9) - .08), V(x, 6.5, zU(6.5) - .08), V(x, 3.5, zU(3.5) - .08), V((x + 12.85) / 2, .75, zU(.75) - .12), V(12.85, 1.4, zU(1.4) - .45), V(12.85, 1.4, F2 + .9), V(12.4, 1.1, F2 + .4), V(12.06, .75, F2 + .2), V(12.06, .75, 2), V(12.06, .75, .32)];
-  const out = [V(13.6, 1.5, 6.6), V(12.85, 1.4, F2 + 1.6), V(12.85, 1.4, zU(1.4) - .3), V(12.85, .5, zU(.5) + .3), V(12.85, -1, zU(0) + .9)];
+  const V = (x, y, z) => W(x * 1000, z * 1000, y * 1000), F1 = LV.FL1 / 1000, FD = LV.DK / 1000, F0 = LV.DOMA / 1000, F2 = F2M, zU = (y) => 7.76 - .3 * (y - .455);
+  for (const [x0, x1, y0, y1, z0, z1] of [[12.35, 17.9, .55, 4.48, FD + .02, 3.5], [12.35, 17.9, 4.62, 9.02, F0 + .02, 7.4], [13.75, 17.9, .55, 4.48, F2 + .02, 7.65]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, z1 - z0, y1 - y0), hm); m.position.copy(V((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2)); m.renderOrder = 4; group.add(m); }
+  // 道すじ：[位置, 温度]。温度は o＝外気、m＝屋根の途中、r＝棟、d＝ダクト、f＝床下、i＝室温
+  const roofIn = (x) => [[V(x, 9.9, 4.65), 'o'], [V(x, 9.1, zU(9.1) - .02), 'o'], [V(x, 6.4, zU(6.4) - .06), 'm'], [V(x, 3.6, zU(3.6) - .06), 'r'], [V(x, 1.35, zU(1.35) - .1), 'r'], [V(12.1, 1.0, zU(1) - .55), 'r'], [V(12.1, 1.0, F2 + 1.75), 'r'], [V(12.2, .92, F2 + 1.3), 'r']];
+  const down = [[V(12.08, .72, F2 + .9), 'd'], [V(12.08, .72, 2.4), 'd'], [V(12.08, .72, .5), 'd'], [V(12.1, .95, .26), 'd']];
+  const rise = [
+    [[V(12.12, 1.5, .24), 'd'], [V(12.15, 2.1, .3), 'f'], [V(12.35, 2.2, FD + .1), 'f'], [V(13.2, 2.4, 2), 'i'], [V(14.4, 3.7, 3), 'i'], [V(14.8, 4.9, 4.3), 'i'], [V(15, 3.4, 5.7), 'i'], [V(15.4, 1.8, 6.4), 'i']],
+    [[V(12.12, 2.6, .24), 'd'], [V(12.15, 3.7, .3), 'f'], [V(12.35, 3.8, FD + .1), 'f'], [V(12.9, 4.0, 2.1), 'i'], [V(13.4, 4.9, 3.6), 'i'], [V(14, 5.4, 5), 'i'], [V(14.6, 3.6, 6.1), 'i']],
+    [[V(12.12, 3, .24), 'd'], [V(12.15, 5.9, .24), 'f'], [V(12.35, 6.1, F1 + .08), 'f'], [V(13, 6.2, 1.9), 'i'], [V(13.8, 6, 3.6), 'i'], [V(14.4, 5.2, 5), 'i'], [V(15.2, 3, 6.2), 'i']],
+    [[V(12.12, 3.2, .22), 'd'], [V(12.15, 7, .2), 'f'], [V(12.2, 8.6, .22), 'f'], [V(12.4, 8.75, F0 + .1), 'f'], [V(13.2, 8.2, 1.8), 'i'], [V(13.8, 7.2, 3.4), 'i'], [V(14.2, 6, 5), 'i'], [V(14.8, 4, 6), 'i']]];
+  const X4 = [12.02, 12.1, 12.18, 12.26], away = [[V(12.6, .7, F2 + 1.42), 'r'], [V(12.6, .2, F2 + 1.42), 'r'], [V(12.6, -.6, F2 + 1.6), 'r'], [V(12.5, -1.5, F2 + 2.1), 'r']];
+  const cold = [[[V(12.4, 6.1, 3.1), 'c'], [V(13.4, 6.4, 2.6), 'c'], [V(15.2, 7, 1.4), 'c'], [V(16.4, 8.2, .9), 'c'], [V(14, 8.3, 1.1), 'i'], [V(13.2, 6.8, 2.4), 'i'], [V(13.8, 5.4, 4.4), 'i'], [V(14.4, 3, 6.2), 'w']], [[V(12.4, 5.9, 3.1), 'c'], [V(13.2, 4.9, 2.5), 'c'], [V(14, 3.4, 2), 'c'], [V(15.2, 1.7, 1.8), 'c'], [V(15.6, 3.2, 2.7), 'i'], [V(15, 4.9, 3.6), 'i'], [V(14.6, 5, 5), 'i'], [V(15, 2.4, 6.4), 'w']]];
   const PATH = {
-    冬の昼: () => [12.6, 14.2, 15.8, 17.4].flatMap((x) => Object.values(up).map((b) => { const p = [...intake(x), ...b], n = p.length; return { p, v: 1.6, t: (u) => clampN((u * n - 1) / 3.5, .08, 1) }; })),
-    冬の夜: () => Object.values(up).flatMap((b) => [-.8, 0, .9].map((d) => ({ p: b.map((q) => q.clone().setX(q.x + d * .7)), v: .8, t: () => .85 }))),
-    夏の昼: () => [...[0, 1, 2].map((k) => [V(12.15, 6.15 + k * .15, 3.1), V(13.4, 6.2 + k * .3, 2.7), V(15.2, 6.4 + k * .4, 1.5), V(16.9, 7.4, .95), V(16.4, 8.6, .9), V(14, 8.4, 1.1), V(13.3, 7, 2.2), V(13.6, 5.6, 4.2), V(14.8, 4, 5.6), V(14.4, 2.4, 6.6), ...out]), [V(12.15, 6, 3.1), V(13.3, 5.4, 2.6), V(14.3, 4.3, 2.1), V(15.5, 2.9, 1.9), V(17, 1.7, 2.1), V(17.3, 3.6, 2.9), V(16.4, 4.7, 3.6), V(16, 5.4, 4.6), V(15.6, 3.4, 6.2), ...out], [V(17.45, .8, 6.15), V(17.2, 1.9, 5.3), V(16.3, 3, 4.3), V(15.6, 4.2, 4.15), V(15.2, 5.3, 3.8), V(14.8, 6.6, 2.4), V(15.6, 7.4, 1.4), V(16.6, 6.2, 2.6), V(16.2, 4.9, 4.8), V(15, 2.6, 6.5), ...out]].map((p) => ({ p, v: 1.3, t: (u) => clampN((u - .35) * 1.6, 0, .85) })).concat([12.8, 14.6, 16.4].map((x) => ({ p: [V(x, 9.6, 4.9), V(x, 9, zU(9) - .08), V(x, 5, zU(5) - .08), V(x, 1.4, zU(1.4) - .08), V(x, .4, zU(.4) + .05), V(x, -.6, zU(0) + .7)], v: 1.8, hot: 1, t: (u) => .55 + .45 * u }))),
-    夏の夜: () => [12.6, 14.2, 15.8, 17.4].flatMap((x) => Object.values(up).map((b) => ({ p: [...intake(x), ...b], v: 1.4, t: (u) => clampN((u - .75) * .8, 0, .2) }))),
+    冬の昼: () => X4.flatMap((x) => rise.map((b) => ({ p: [...roofIn(x), ...down, ...b], v: 1.7 }))),
+    冬の夜: () => rise.flatMap((b) => [0, .8, 1.8].map((d) => ({ p: b.slice(1).map(([q, t]) => [q.clone().setX(q.x + d), t]), v: .8 }))),
+    夏の昼: () => [...X4.map((x) => ({ p: [...roofIn(x), ...away], v: 1.9 })), ...cold.map((p) => ({ p, v: 1.2 })), ...cold.map((p) => ({ p, v: 1.2 }))],
+    夏の夜: () => X4.flatMap((x) => rise.map((b) => ({ p: [...roofIn(x), ...down, ...b], v: 1.5 }))),
   };
-  let paths = [], parts = [], now = '', t0 = 0, T = 0; const v = new THREE.Vector3(), c = new THREE.Color();
-  function set(n) { now = n; T = t0 = 0; paths = PATH[n]().map((q) => { const cv = new THREE.CatmullRomCurve3(q.p, false, 'centripetal', .5), len = cv.getLength(); return { ...q, len, s: cv.getSpacedPoints(Math.max(60, Math.ceil(len * 12))) }; }); const R = Math.random; parts = Array.from({ length: N }, (_, i) => ({ q: paths[i % paths.length], u: R(), j: new THREE.Vector3((R() - .5) * .35, (R() - .5) * .25, (R() - .5) * .35), v: .75 + R() * .5, z: .6 + R() * .35, a: R() * 6.28, b: R() * 6.28 })); hz.uC.value.set(/冬/.test(n) ? 0xffc6a2 : 0xa6d0ee); }
+  let paths = [], parts = [], now = '', fade = 0, T = 0, tp = { o: 0, r: 40, i: 20, f: 24 }; const v = new THREE.Vector3(), c = new THREE.Color();
+  const heat = (k) => ({ o: tp.o, m: (tp.o + tp.r) / 2, r: tp.r, d: tp.r - (tp.r > 25 ? 3 : 0), f: tp.f, i: tp.i, c: 18, w: tp.i + 4 })[k];
+  function set(n) { if (n === now) return; now = n; fade = 0; paths = PATH[n]().map((q) => { const P = q.p.map((a) => a[0]), cv = new THREE.CatmullRomCurve3(P, false, 'centripetal', .5), len = cv.getLength(), L = cv.getLengths(P.length * 40 - 40); return { ...q, len, k: q.p.map((a, i) => [L[i * 40] / len, a[1]]), s: cv.getSpacedPoints(Math.max(60, Math.ceil(len * 12))) }; }); const R = Math.random; parts = Array.from({ length: N }, (_, i) => ({ q: paths[i % paths.length], u: R(), j: new THREE.Vector3(R() * .06 - .03, (R() - .5) * .2, (R() - .5) * .25), v: .75 + R() * .5, z: .5 + R() * .35, a: R() * 6.28, b: R() * 6.28 })); }
+  const at = (q, u) => { const K = q.k; let i = 1; while (i < K.length - 1 && u > K[i][0]) i++; const a = K[i - 1], b = K[i], w = clampN((u - a[0]) / (b[0] - a[0] || 1), 0, 1); return heat(a[1]) * (1 - w) + heat(b[1]) * w; };
   function step(dt) {
-    T += dt; let k = 0; const dim = (now === '冬の夜' ? .34 : .4) * (S.theme === 'C' ? 1 : .8);
+    T += dt; fade = Math.min(1, fade + dt * .8); let k = 0; const dim = (now === '冬の夜' ? .4 : .5) * fade * (S.theme === 'C' ? 1 : .85);
     for (const q of parts) { q.u += dt * q.q.v * q.v * SLOW / q.q.len; if (q.u > 1) q.u -= 1;
-      for (let r = 0; r < TR; r++, k++) { const u = q.u - r * .11 / q.q.len; if (u < 0) { alp[k] = 0; continue; } const f = Math.min(q.q.s.length - 1.001, u * (q.q.s.length - 1)), i = Math.floor(f), w = u * q.q.len; v.lerpVectors(q.q.s[i], q.q.s[i + 1], f - i).add(q.j); v.x += Math.sin(w * 1.1 + q.a + T * .25) * .13; v.y += Math.sin(w * .7 + q.b + T * .2) * .06; v.z += Math.cos(w * .9 + q.b + T * .3) * .13; v.x = Math.min(v.x, 8.75);
-        v.toArray(pos, k * 3); c.copy(C.cool).lerp(q.q.hot ? C.hot : C.warm, q.q.t(u)).toArray(col, k * 3); alp[k] = Math.min(1, u * 10) * Math.min(1, (1 - u) * 5) * (1 - r / TR) ** .8 * dim; siz[k] = q.z * (.6 + r * .1); } }
+      for (let r = 0; r < TR; r++, k++) { const u = q.u - r * .11 / q.q.len; if (u < 0) { alp[k] = 0; continue; } const f = Math.min(q.q.s.length - 1.001, u * (q.q.s.length - 1)), i = Math.floor(f), w = u * q.q.len; v.lerpVectors(q.q.s[i], q.q.s[i + 1], f - i); const free = clampN((v.x - 3.25) * 1.6, .16, 1); v.addScaledVector(q.j, free < .5 ? .35 : 1.4); v.x += Math.sin(w * 1.1 + q.a + T * .25) * .13 * (free < .5 ? 0 : free); v.y += Math.sin(w * .7 + q.b + T * .2) * .06 * free; v.z += Math.cos(w * .9 + q.b + T * .3) * .14 * free; v.x = Math.min(v.x, 8.75);
+        v.toArray(pos, k * 3); if (r % 5 === 0) tint(at(q.q, u), c); c.toArray(col, k * 3); alp[k] = Math.min(1, u * 10) * Math.min(1, (1 - u) * 5) * (1 - r / TR) ** .8 * dim * (free < .5 ? .6 : .8); siz[k] = q.z * (free < .5 ? .78 : .95) * (.7 + r * .1); } }
     for (const a of ['position', 'color', 'aA', 'aS']) geo.attributes[a].needsUpdate = true; uH.value = innerHeight * renderer.getPixelRatio() / 2 / Math.tan(rad(camera.fov / 2)) * .28;
-    const m = T % 54; hz.uL.value = m < 42 ? .4 + m / 42 * 7.2 : 7.6; hz.uS.value = (/冬/.test(now) ? .09 : .06) * (m > 49.5 ? (54 - m) / 4.5 : 1); redraw(1);
+    tint(tp.i, hz.uC.value); hz.uL.value = 7.6; hz.uS.value = .07; redraw(1);
   }
-  return { group, set, step, warm(n) { for (let i = 0; i < n; i++) step(.1); } };
+  return { group, set, step, get now() { return now; }, temp(q) { tp = q; }, warm(n) { for (let i = 0; i < n; i++) step(.1); fade = 1; } };
 })();
 let tagList = []; function tags(l) { $('tags').innerHTML = l.map(([t, , s]) => `<span data-s="${s}">${t}</span>`).join(''); tagList = l.map(([, p], i) => [W(...p), $('tags').children[i]]); redraw(); }
-const _tv = new THREE.Vector3(); function placeTags() { for (const [p, el] of tagList) { _tv.copy(p).project(camera); el.style.transform = `translate(${clampN((_tv.x + 1) / 2 * innerWidth, el.offsetWidth / 2 + 12, innerWidth - (el.dataset.s === '右' ? el.offsetWidth + 36 : el.offsetWidth / 2 + 12))}px,${(1 - _tv.y) / 2 * innerHeight}px)`; } }
+const _tv = new THREE.Vector3(); function placeTags() { for (const [p, el] of tagList) { _tv.copy(p).project(camera); const w = el.offsetWidth / 2 + 10; el.style.transform = `translate(${clampN((_tv.x + 1) / 2 * innerWidth, w, innerWidth - w)}px,${(1 - _tv.y) / 2 * innerHeight}px)`; } }
+
+// 画面：季節・時刻と、3つの温度
+function omMode() {
+  const q = SET.OM, pre = { 冬の昼: ['冬', 12], 冬の夜: ['冬', 21], 夏の昼: ['夏', 13], 夏の夜: ['夏', 2] }; S.sub.omS ||= '冬'; S.sub.omT ??= 12; let sea = '', d1 = (x) => (x < 0 ? '−' : '') + Math.abs(x).toFixed(1);
+  layers({ gaikou: 0, ground: 0, car: 0 }); OMK.show(true); setCut({ x: q.切るX, 残す: '東' }); light(); OM.group.visible = true;
+  $('ctl').innerHTML = `<div class="tm3"><span class="o">外気温<b></b></span><span class="r">棟温<b></b></span><span class="i">室温<b></b></span></div><svg id="tch" viewBox="0 0 288 84" preserveAspectRatio="none" role="img" aria-label="1日の外気温・棟温・室温"></svg>${slider('omt', 0, 24, 1 / 12, S.sub.omT, '時刻')}<div class="row"><button type="button" id="play">1日を動かす</button><button type="button" id="omq">温度の決め方</button></div>`;
+  tags(q.札.map(([t, p, s]) => [t.replace(/\{(.)\}/, '<b data-t="$1"></b>'), p, s])); const B = $('ctl').querySelectorAll('.tm3 b'), Tg = $('tags').querySelectorAll('[data-t]');
+  const chart = () => { const lo = S.sub.omS === '冬' ? -15 : 10, hi = S.sub.omS === '冬' ? 55 : 75, y = (v) => (80 - (v - lo) / (hi - lo) * 76).toFixed(1), ln = (k) => Array.from({ length: 145 }, (_, i) => `${i ? 'L' : 'M'}${i * 2} ${y(TEMP(S.sub.omS, i / 6)[k])}`).join(''); $('tch').innerHTML = ['r', 'o', 'i'].map((k) => `<path class="${k}" d="${ln(k)}"/>`).join('') + '<line id="tcx" y1="0" y2="84"/>'; };
+  const show = () => { const t = S.sub.omT, a = TEMP(S.sub.omS, t); if (sea !== S.sub.omS) { sea = S.sub.omS; chart(); } OM.temp(a); OM.set(a.k); text('om', q.場面[a.k]); [a.o, a.r, a.i].forEach((x, i) => { B[i].textContent = `${d1(x)}℃`; }); Tg.forEach((e) => { e.textContent = `${Math.round({ 外: a.o, 棟: a.r, 室: a.i, 床: a.f }[e.dataset.t])}℃`.replace('-', '−'); }); $('omtO').textContent = hhmm(t % 24); $('omt').value = t; const x = t * 12; $('tcx').setAttribute('x1', x); $('tcx').setAttribute('x2', x); [...$('opt').children].forEach((b) => b.setAttribute('aria-pressed', b.textContent === a.k)); redraw(); };
+  btns($('opt'), Object.keys(pre), '', (n) => { [S.sub.omS, S.sub.omT] = pre[n]; stop(); show(); OM.warm(20); }); const stop = () => { playing = false; $('play').textContent = '1日を動かす'; };
+  $('omt').oninput = (e) => { S.sub.omT = +e.target.value; stop(); show(); }; $('play').onclick = () => { playing = !playing; $('play').textContent = playing ? '止める' : '1日を動かす'; }; $('omq').onclick = () => dialog('温度の決め方', `<ul>${q.温度の注.map((t) => `<li>${t}</li>`).join('')}</ul>`);
+  omMode.tick = (dt) => { S.sub.omT = (S.sub.omT + dt * .8) % 24; show(); }; show(); OM.warm(40); goView(q.見る);
+}
+
+// ---- car.js ----
+// 車：実在の小型SUVの公表寸法（長さ4,190×幅1,825×高さ1,560、軸距2,580）に合わせて自作した仮の形。ロゴなし
+(() => {
+  const L = 4.19, XF = 1.24, XR = -1.34, RW = .35, HM = 1.56, g = new THREE.Group(); GROUPS.car.clear(); GROUPS.car.add(g); g.position.set(2.968, .0, 6.864);
+  const lerp = (a, b, t) => a + (b - a) * t, tab = (T, x) => { let i = 1; while (i < T.length - 1 && x > T[i][0]) i++; const a = T[i - 1], b = T[i], t = clampN((x - a[0]) / (b[0] - a[0]), 0, 1); return a.slice(1).map((v, k) => lerp(v, b[k + 1], t)); };
+  // 高さごとの輪切り：[進み, 高さ, 前の端, 後ろの端, 半分の幅, 角の丸さ]
+  const R0 = [[0, .19, 1.93, -1.9, .8, 5], [.06, .24, 2.02, -1.99, .86, 5], [.14, .4, 2.075, -2.065, .885, 4.6], [.22, .56, 2.095, -2.07, .895, 4.4], [.29, .7, 2.085, -2.055, .905, 4.2], [.35, .82, 2.04, -2.03, .908, 4], [.4, .9, 1.94, -2.02, .895, 3.8], [.45, .955, 1.7, -2.015, .872, 3.8], [.5, .995, 1.32, -2.0, .85, 4], [.55, 1.03, .95, -1.98, .83, 4.6], [.63, 1.16, .73, -1.9, .785, 5], [.72, 1.3, .48, -1.78, .725, 5], [.8, 1.42, .23, -1.66, .665, 4.6], [.86, 1.49, .02, -1.6, .61, 4], [.91, 1.53, -.2, -1.5, .5, 3.4], [.96, 1.552, -.42, -1.2, .32, 2.8], [1, 1.56, -.66, -.9, .02, 2]];
+  const cr = (s) => { let i = 0; while (i < R0.length - 2 && s > R0[i + 1][0]) i++; const p = [R0[Math.max(0, i - 1)], R0[i], R0[i + 1], R0[Math.min(R0.length - 1, i + 2)]], t = (s - p[1][0]) / (p[2][0] - p[1][0]); return [1, 2, 3, 4, 5].map((k) => { const d = (a, b) => (b[k] - a[k]) / (b[0] - a[0] || 1), h = p[2][0] - p[1][0], m1 = d(p[0], p[1]) * d(p[1], p[2]) > 0 || i === 0 ? d(p[0], p[2]) * h : 0, m2 = d(p[1], p[2]) * d(p[2], p[3]) > 0 ? d(p[1], p[3]) * h : 0, t2 = t * t, t3 = t2 * t; return (2 * t3 - 3 * t2 + 1) * p[1][k] + (t3 - 2 * t2 + t) * m1 + (3 * t2 - 2 * t3) * p[2][k] + (t3 - t2) * m2; }); };
+  const NS = 110, NA = 192, P = [], pw = (c, e) => Math.sign(c) * Math.abs(c) ** e;
+  for (let i = 0; i <= NS; i++) { const [h, xf, xr, w, n] = cr(i / NS); for (let j = 0; j <= NA; j++) { const a = j / NA * Math.PI * 2, c = pw(Math.cos(a), 2 / n), s = pw(Math.sin(a), 2 / n), u = (c + 1) / 2; let x = lerp(xr, xf, u), z = w * s, y = h;
+    const fl = (x0) => Math.exp(-(((x - x0) / .42) ** 4)) * Math.max(0, 1 - Math.abs(h - .6) / .42) * .022; z += Math.sign(z) * (fl(XF) + fl(XR));   // フェンダーのふくらみ
+    if (h > .3 && h < .62 && Math.abs(x) < 1) z -= Math.sign(z) * .022 * Math.sin((h - .3) / .32 * Math.PI) * (1 - Math.abs(x)) ** .5;   // ドア下のくぼみ
+    if (h > .86 && x > .7) y += .035 * (1 - (z / w) ** 2) * clampN((h - .86) * 8, 0, 1) * clampN((x - .7) * 3, 0, 1);
+    P.push(x, y, z); } }
+  const g0 = new THREE.BufferGeometry(), I = []; for (let i = 0; i < NS; i++) for (let j = 0; j < NA; j++) { const a = i * (NA + 1) + j, b = a + 1, c = a + NA + 1, d = c + 1; I.push(a, c, b, b, c, d); }
+  g0.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g0.setIndex(I); g0.computeVertexNormals(); { const N = g0.attributes.normal; for (let i = 0; i <= NS; i++) { const a = i * (NA + 1), b = a + NA, v = new THREE.Vector3(N.getX(a) + N.getX(b), N.getY(a) + N.getY(b), N.getZ(a) + N.getZ(b)).normalize(); N.setXYZ(a, v.x, v.y, v.z); N.setXYZ(b, v.x, v.y, v.z); } }
+  // 面の向きで、横・前・後ろの絵に分ける
+  const parts = [[], [], []], q = g0.attributes.position, nn = g0.attributes.normal; for (let t = 0; t < I.length; t += 3) { const [a, b, c] = I.slice(t, t + 3), nz = Math.abs(nn.getZ(a) + nn.getZ(b) + nn.getZ(c)) / 3, x = (q.getX(a) + q.getX(b) + q.getX(c)) / 3; parts[nz > .62 ? 0 : x > -.6 ? 1 : 2].push(a, b, c); }
+  const PAINT = '#d3d5d6', BLK = '#0b0d10', GLS = '#11171c', CLD = '#17191b';
+  function sheetTex(w, h, uw, draw) {   // 色と、粗さ・金属の絵を同時に描く（幅 uw m・高さ 1.64 m）
+    const mk = () => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c.getContext('2d'); }, A = mk(), B = mk(), k = w / uw, ky = h / 1.64; for (const c of [A, B]) c.setTransform(k, 0, 0, -ky, w / 2, h);
+    const orm = { paint: '#004830', glass: '#000d18', black: '#003000', clad: '#00c800', chrome: '#0028ff', lamp: '#001000' }, poly = (c, l) => { c.beginPath(); l.forEach((p, i) => (p.length === 2 ? (i ? c.lineTo(...p) : c.moveTo(...p)) : c.quadraticCurveTo(...p))); c.closePath(); };
+    const fill = (l, col, m) => { for (const [c, s] of [[A, col], [B, orm[m]]]) { c.fillStyle = s; poly(c, l); c.fill(); } }, line = (l, col, m, t, close) => { for (const [c, s] of [[A, col], [B, orm[m]]]) { c.strokeStyle = s; c.lineWidth = t; c.lineJoin = c.lineCap = 'round'; c.beginPath(); l.forEach((p, i) => (p.length === 2 ? (i ? c.lineTo(...p) : c.moveTo(...p)) : c.quadraticCurveTo(...p))); if (close) c.closePath(); c.stroke(); } }, disc = (x, y, r, col, m) => { for (const [c, s] of [[A, col], [B, orm[m]]]) { c.fillStyle = s; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); } };
+    fill([[-9, -1], [9, -1], [9, 9], [-9, 9]], PAINT, 'paint'); draw({ fill, line, disc, A });
+    const T = (c, srgb) => { const t = new THREE.CanvasTexture(c.canvas); t.anisotropy = 8; if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t; }; return { map: T(A, 1), orm: T(B) };
+  }
+  const mir = (l) => l.map((p) => p.map((v, i) => (i % 2 ? v : -v)));
+  const side = sheetTex(PHONE ? 1024 : 2048, PHONE ? 512 : 1024, 4.3, ({ fill, line, disc, A }) => {
+    fill([[-3, 1.47], [-1.5, 1.5], [.1, 1.47], [.42, 1.31], [.9, 1.03], [3, 1.03], [3, 2], [-3, 2]], BLK, 'black');   // 黒い屋根と柱
+    fill([[-3, -.1], [3, -.1], [3, .3], [1.6, .3], [.8, .345], [-.8, .345], [-1.7, .3], [-3, .3]], CLD, 'clad');
+    fill([[.86, 1.02], [.3, 1.36], [.08, 1.45, -.12, 1.462], [-.62, 1.47], [-1.0, 1.455, -1.2, 1.4], [-1.5, 1.24], [-1.62, 1.17], [-1.36, 1.075], [-.5, 1.035]], BLK, 'black');
+    fill([[.76, 1.045], [.27, 1.335], [.06, 1.425, -.12, 1.435], [-.28, 1.438], [-.28, 1.045]], GLS, 'glass'); fill([[-.35, 1.045], [-.35, 1.438], [-.62, 1.442], [-.95, 1.432, -1.12, 1.38], [-1.15, 1.09]], GLS, 'glass'); fill([[-1.2, 1.1], [-1.18, 1.355], [-1.44, 1.225], [-1.5, 1.18], [-1.36, 1.115]], GLS, 'glass');
+    line([[.9, 1.022], [-.5, 1.028], [-1.36, 1.066], [-1.64, 1.175]], '#aeb4b8', 'chrome', .012);
+    for (const l of [[[.78, 1.02], [.8, .75], [.74, .36]], [[-.315, 1.02], [-.315, .37]], [[-1.17, 1.05], [-1.2, .86], [-.93, .55, -.9, .37]], [[.74, .365], [-.9, .365]]]) line(l, '#0a0c0e', 'black', .008);
+    line([[1.95, .82], [.9, .86], [-.2, .84], [-1.1, .9], [-2, .93]], '#e6e8e9', 'paint', .012);
+    for (const x of [-.12, -.98]) { line([[x - .075, .925], [x + .075, .93]], '#10151a', 'black', .036); line([[x - .085, .938], [x + .085, .943]], '#c3c6c8', 'paint', .02); }
+    fill([[1.5, .86], [1.72, .84], [2.2, .79], [2.2, .74], [1.85, .765]], '#0d1013', 'glass'); line([[1.6, .835], [2.2, .762]], '#eef3f6', 'lamp', .014);
+    fill([[-1.62, .965], [-2.2, .975], [-2.2, .9], [-1.75, .905]], '#5c0b10', 'glass'); fill([[2.2, .58], [1.98, .52], [1.96, .36], [2.2, .3]], BLK, 'clad');
+    for (const x of [XF, XR]) { disc(x, RW, .447, CLD, 'clad'); A.save(); A.globalCompositeOperation = 'destination-out'; A.beginPath(); A.arc(x, RW, .392, 0, 7); A.fill(); A.fillRect(x - .392, -.2, .784, .55); A.restore(); }
+  });
+  const front = sheetTex(1024, 1024, 1.94, ({ fill, line }) => {
+    fill([[-3, 1.49], [3, 1.49], [3, 2], [-3, 2]], BLK, 'black'); fill([[-.88, 1.0], [.88, 1.0], [.66, 1.52], [-.66, 1.52]], BLK, 'black'); fill([[-.76, 1.045], [0, 1.02, .76, 1.045], [.595, 1.455], [0, 1.49, -.595, 1.455]], GLS, 'glass'); line([[-.66, 1.05], [-.02, 1.07]], '#050607', 'clad', .016); line([[.05, 1.05], [.66, 1.075]], '#050607', 'clad', .016);
+    fill([[-3, -.1], [3, -.1], [3, .27], [-3, .27]], CLD, 'clad');
+    const G = [[-.4, .7], [0, .72, .4, .7], [.56, .46], [.68, .3], [.5, .245], [-.5, .245], [-.68, .3], [-.56, .46]]; fill(G, '#090a0c', 'black'); for (let y = .29; y < .69; y += .036) line([[-.62 + Math.max(0, y - .3) * .5, y], [.62 - Math.max(0, y - .3) * .5, y]], '#22272b', 'black', .012); line(G, PAINT, 'paint', .014, 1);
+    fill([[-.24, .4], [.24, .4], [.24, .52], [-.24, .52]], '#e9ebec', 'clad');
+    fill([[-.52, .745], [0, .762, .52, .745], [.5, .715], [0, .728, -.5, .715]], BLK, 'glass');
+    for (const m of [(l) => l, mir]) { fill(m([[.42, .775], [.72, .815], [.98, .85], [.98, .765], [.72, .715], [.46, .705]]), '#0d1013', 'glass'); line(m([[.5, .728], [.74, .738], [.98, .785]]), '#f3f7fa', 'lamp', .013); line(m([[.74, .738], [.82, .775]]), '#f3f7fa', 'lamp', .012); for (const x of [.55, .64, .73]) line(m([[x, .77 + (x - .55) * .1], [x + .045, .774 + (x - .55) * .1]]), '#c9d6de', 'chrome', .026); fill(m([[.72, .52], [.9, .58], [.92, .34], [.74, .31]]), BLK, 'clad'); }
+    line([[-.7, .905], [-.5, .955], [-.42, 1.0]], '#e6e8e9', 'paint', .012); line([[.7, .905], [.5, .955], [.42, 1.0]], '#e6e8e9', 'paint', .012);
+  });
+  const rear = sheetTex(1024, 1024, 1.94, ({ fill, line }) => {
+    fill([[-3, 1.36], [3, 1.36], [3, 2], [-3, 2]], BLK, 'black'); fill([[-.8, 1.08], [.8, 1.08], [.68, 1.46], [-.68, 1.46]], BLK, 'black'); fill([[-.69, 1.12], [0, 1.1, .69, 1.12], [.6, 1.39], [0, 1.42, -.6, 1.39]], GLS, 'glass');
+    fill([[-3, .985], [3, .985], [3, .9], [.6, .912], [-.6, .912], [-3, .9]], '#1a0507', 'glass'); line([[-.95, .95], [.95, .95]], '#e02a2e', 'lamp', .016);
+    fill([[-3, -.1], [3, -.1], [3, .4], [.66, .4], [.56, .5], [-.56, .5], [-.66, .4], [-3, .4]], CLD, 'clad'); fill([[-.24, .62], [.24, .62], [.24, .74], [-.24, .74]], '#e9ebec', 'clad'); line([[-.72, .88], [-.68, .55], [.68, .55], [.72, .88]], '#0a0c0e', 'black', .008); for (const x of [-.78, .78]) line([[x - .07, .47], [x + .07, .47]], '#7a1115', 'glass', .03);
+  });
+  const mat = (t, cut) => new THREE.MeshPhysicalMaterial({ map: t.map, roughnessMap: t.orm, metalnessMap: t.orm, roughness: 1, metalness: 1, clearcoat: .7, clearcoatRoughness: .08, ...(cut ? { alphaTest: .5, side: THREE.DoubleSide } : {}) });
+  const add = (geo, m, x = 0, y = 0, z = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; g.add(o); return o; };
+  [[side, 4.3, 0], [front, 1.94, 2], [rear, 1.94, 2]].forEach(([t, w, ax], k) => { const e = g0.clone(), uv = []; for (let i = 0; i < q.count; i++) uv.push((ax ? q.getZ(i) : q.getX(i)) / w + .5, q.getY(i) / 1.64); e.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); e.setIndex(parts[k]); add(e, mat(t, !k)); });
+  const std = (c, r, m = 0) => new THREE.MeshStandardMaterial({ color: c, roughness: r, metalness: m }), rub = std(0x141416, .85), rim = std(0x9aa0a5, .3, .85), dk = std(0x0c0d0e, .8), blk = std(0x0b0d10, .25, .2);
+  add(new THREE.BoxGeometry(1.7, .5, 1.5), dk, -.05, .46, 0); add(new THREE.BoxGeometry(3.7, .3, 1.0), dk, 0, .5, 0); add(new THREE.BoxGeometry(3.5, .06, 1.6), dk, 0, .22, 0);
+  // 車輪：直径0.70m、10本の細いスポーク
+  const tyre = new THREE.LatheGeometry([[.232, -.1], [.25, -.112], [.31, -.113], [.337, -.1], [.35, -.075], [.35, .075], [.337, .1], [.31, .113], [.25, .112], [.232, .1]].map((p) => new THREE.Vector2(...p)), 56).rotateX(Math.PI / 2), hoop = new THREE.LatheGeometry([[.215, -.09], [.222, .06], [.236, .098], [.226, .104], [.212, .085]].map((p) => new THREE.Vector2(...p)), 56).rotateX(Math.PI / 2), sp = []; for (let i = 0; i < 5; i++) for (const d of [-.13, .13]) { const b = new THREE.BoxGeometry(.19, .026, .022); b.translate(.125, 0, .07); b.rotateZ(i * Math.PI * .4 + d + Math.PI / 2); sp.push(b); } sp.push(new THREE.CylinderGeometry(.05, .058, .03, 24).rotateX(Math.PI / 2).translate(0, 0, .076)); const spoke = mergeGeometries(sp.map((b) => b.toNonIndexed()));
+  for (const x of [XF, XR]) for (const s of [1, -1]) { const w = new THREE.Group(); w.position.set(x, RW, s * .775); if (s < 0) w.rotation.y = Math.PI; for (const [e, m] of [[tyre, rub], [hoop, rim], [spoke, rim], [new THREE.CylinderGeometry(.215, .215, .02, 40).rotateX(Math.PI / 2), dk], [new THREE.CylinderGeometry(.15, .15, .03, 40).rotateX(Math.PI / 2).translate(0, 0, .02), std(0x55595c, .4, .8)]]) { const o = new THREE.Mesh(e, m); o.castShadow = true; w.add(o); } g.add(w); const l = new THREE.Mesh(new THREE.CylinderGeometry(.41, .41, .5, 40, 1, true, Math.PI / 2, Math.PI).rotateX(Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x08090a, roughness: 1, side: THREE.BackSide })); l.position.set(x, RW, s * .6); g.add(l); }
+  for (const s of [1, -1]) { const e = new THREE.SphereGeometry(1, 24, 16); e.scale(.06, .062, .105); const m = add(e, mirrorMat(), .62, 1.1, s * .945); m.rotation.y = s * .15; add(new THREE.BoxGeometry(.05, .03, .14), blk,   .62, 1.055, s * .86); }
+  function mirrorMat() { return new THREE.MeshPhysicalMaterial({ color: 0xd3d5d6, roughness: .44, metalness: .25, clearcoat: .7, clearcoatRoughness: .08 }); }
+  { const w = new THREE.BoxGeometry(.2, .025, 1.12); w.rotateZ(.12); w.translate(-1.6, 1.462, 0); add(w, blk); const f = new THREE.BoxGeometry(.13, .045, .035); add(f, blk, -1.22, 1.565, 0); }
+  void HM; void L;
+})();
 
 // ---- spec.js ----
 // 仕様を選ぶ
@@ -1645,7 +1770,7 @@ async function openAR(scale) {
 
 // ---- ui.js ----
 // 画面の操作
-const MENU = [['ext', '外から見る', '外観', '指で回す。2本の指で近づく。', 'ドラッグで回す。ホイールで近づく。'], ['drone', 'ドローン', 'ドローン', '左の丸で進む。右の丸で向きと高さ。', 'W A S D で進む。矢印で向きと高さ。ドラッグで見回す。'], ['sheet', '図面と重ねる', '図面', 'つまみを動かすと、図面と3Dが入れ替わる。'], ['om', 'OMソーラー', 'OM', ''], ['sun', '日当たり', '日当たり', '時刻を動かすと、日差しと影が変わる。'], ['spec', '仕様を選ぶ', '仕様', '選ぶと、その場で家が変わる。'], ['ar', 'ARで置く', 'AR', SET.AR.文]];
+const MENU = [['ext', '外から見る', '外観', '指で回す。2本の指で近づく。', 'ドラッグで回す。ホイールで近づく。'], ['drone', 'ドローン', 'ドローン', '左の丸で進む。右の丸で向きと高さ。', 'W A S D で進む。矢印で向きと高さ。ドラッグで見回す。'], ['sheet', '図面と重ねる', '図面', ''], ['om', 'OMソーラー', 'OM', ''], ['sun', '日当たり', '日当たり', '時刻を動かすと、日差しと影が変わる。'], ['spec', '仕様を選ぶ', '仕様', '選ぶと、その場で家が変わる。'], ['ar', 'ARで置く', 'AR', SET.AR.文]];
 const ON_BAR = ['ext', 'drone', 'sheet', 'om', 'ar'];
 const btns = (el, l, now, fn) => { el.innerHTML = l.map((t) => `<button type="button" aria-pressed="${t === now}">${t}</button>`).join(''); [...el.children].forEach((b, i) => b.addEventListener('click', () => { [...el.children].forEach((x) => x.setAttribute('aria-pressed', x === b)); fn(l[i]); })); };
 function dialog(t, h) { $('dlgIn').innerHTML = `<h2>${t}</h2>${h}`; $('dlg').showModal(); } $('dlgX').onclick = () => $('dlg').close(); $('dlg').addEventListener('click', (e) => { if (e.target === $('dlg')) $('dlg').close(); });
@@ -1663,7 +1788,7 @@ function ext(name) {
   S.sub.ext = name; const v = SET.見る[name], c = $('ctl'); c.innerHTML = ''; const f1 = name === '1階だけ';
   layers(name === '屋根を外す' ? { roof: 0, ceil: 0 } : f1 ? { roof: 0, ceil: 0, f2: 0 } : {});
   if (v.動く) { const x = name === '断面'; c.innerHTML = slider('cut', ...v.動く, .05, v.はじめ, x ? '切る位置' : '切る高さ'); const s = $('cut'), f = () => { setCut(x ? { x: +s.value } : { h: +s.value }); $('cutO').textContent = `${(+s.value).toFixed(1)}m`; }; s.oninput = f; f(); } else setCut(f1 ? { h: v.切る高さ } : null);
-  light(); goView(v);
+  light(); if (ext.go) goView(v); ext.go = 0;   // 切り替えでは視点を動かさず、その場で外れる
 }
 let playing = false;
 function sunMode() {
@@ -1682,17 +1807,18 @@ function specMode() {
   btns($('opt'), keys3, S.sub.spec, open); open(S.sub.spec);
 }
 function arMode() {
-  const L = { 家まるごと: 'all', 屋根を外す: 'noroof', '1階だけ': 'f1' }, show = (n) => { AR.view = L[n]; layers({ gaikou: 0, ground: 0, car: 0, ...(n !== '家まるごと' ? { roof: 0, ceil: 0 } : {}), ...(n === '1階だけ' ? { f2: 0 } : {}) }); setCut(n === '1階だけ' ? { h: SET.見る['1階だけ'].切る高さ } : null); light(); goView({ ...SET.見る[n === '家まるごと' ? 'そのまま' : n], 幅: 27, 高: n === '家まるごと' ? 12 : 14 }); };
+  const L = { 家まるごと: 'all', 屋根を外す: 'noroof', '1階だけ': 'f1' }, show = (n) => { AR.view = L[n]; layers({ gaikou: 0, ground: 0, car: 0, ...(n !== '家まるごと' ? { roof: 0, ceil: 0 } : {}), ...(n === '1階だけ' ? { f2: 0 } : {}) }); setCut(n === '1階だけ' ? { h: SET.見る['1階だけ'].切る高さ } : null); light(); if (first) goView({ ...SET.見る.そのまま, 幅: 27, 高: 12 }); first = 0; }; let first = 1;
   btns($('opt'), Object.keys(L), Object.keys(L).find((k) => L[k] === AR.view), show); show(Object.keys(L).find((k) => L[k] === AR.view));
   $('ctl').innerHTML = `<div class="big"><button type="button" id="arM">模型で置く</button><button type="button" id="arR">実物大で置く</button></div><p class="armsg">${PHONE ? '「仕様を選ぶ」で選んだ外壁・床・キッチンのまま置けます。' : 'パソコンでは、スマホ用のQRコードが出ます。'}</p>`; if (isIOS) makeUSDZ('m').catch(() => { }); $('arM').onclick = () => openAR('m'); $('arR').onclick = () => openAR('r'); AR.mod?.then((m) => m.setupAndroidAR((b) => $('ctl').append(b)));
 }
 function setMode(k) {
-  const was = S.mode; S.mode = k; document.body.dataset.mode = k; $('more').hidden = true; $('opt').innerHTML = $('ctl').innerHTML = ''; playing = false; OM.group.visible = false; tags([]); text(k); nav(); controls.enabled = k !== 'drone' && k !== 'sheet'; flatCtl.enabled = k === 'sheet'; renderer.domElement.style.clipPath = ''; anim = null;
+  const was = S.mode; S.mode = k; document.body.dataset.mode = k; $('more').hidden = true; $('opt').innerHTML = $('ctl').innerHTML = ''; playing = false; OM.group.visible = false; OMK.show(false); tags([]); text(k); nav(); controls.enabled = k !== 'drone' && k !== 'sheet'; flatCtl.enabled = k === 'sheet'; renderer.domElement.style.clipPath = ''; renderer.domElement.style.opacity = 1; anim = null;
   if (was === 'drone' && k !== 'drone') { const f = new THREE.Vector3(); camera.getWorldDirection(f); controls.target.copy(camera.position).addScaledVector(f, 6); camera.up.set(0, 1, 0); }
-  if (k === 'ext') { S.sub.ext ||= 'そのまま'; btns($('opt'), Object.keys(SET.見る), S.sub.ext, ext); ext(S.sub.ext); }
+  if (k === 'ext') { ext.go = 1; S.sub.ext ||= 'そのまま'; btns($('opt'), Object.keys(SET.見る), S.sub.ext, ext); ext(S.sub.ext); }
   if (k === 'drone') { layers(); setCut(null); light(); shift(null); camera.fov = narrow() ? 72 : 58; camera.updateProjectionMatrix(); FLY.room ||= '外'; btns($('opt'), SET.部屋.map((r) => r.名), FLY.room, flyTo); flyTo(FLY.room); $('ctl').innerHTML = '<div class="seg" id="spd"></div>'; btns($('spd'), FSP.map((q) => q[0]), FSP[FLY.speed][0], (n) => { FLY.speed = FSP.findIndex((q) => q[0] === n); }); }
-  if (k === 'sheet') { btns($('opt'), Object.keys(SET.図面), SH.now, sheet); sheet(SH.now); $('ctl').innerHTML = '<div class="row"><button type="button" id="tbl">寸法の照合を見る</button></div>'; $('tbl').onclick = showTable; }
-  if (k === 'om') { S.sub.om ||= '冬の昼'; const go = (n) => { S.sub.om = n; text('om', SET.OM.場面[n].文); OM.set(n); OM.warm(30); tags(SET.OM.場面[n].札); }; btns($('opt'), Object.keys(SET.OM.場面), S.sub.om, go); layers({ gaikou: 0, ground: 0, car: 0 }); setCut({ x: SET.OM.切るX }); light(); OM.group.visible = true; go(S.sub.om); goView(SET.OM.見る); }
+  if (k === 'sheet') { btns($('opt'), Object.keys(SET.図面), SH.now, sheet); sheet(SH.now); $('ctl').innerHTML = `<div class="seg" id="shm"></div>${slider('dk', .1, 1, .05, SH.dark, '3Dの濃さ')}<div class="row"><button type="button" id="tbl">寸法の照合を見る</button></div>`; $('tbl').onclick = showTable;
+    const how = (n) => { SH.over = n === 'ぴったり重ねる'; document.body.dataset.over = SH.over ? 1 : 0; text('sheet', SH.over ? '赤い線が図面。3Dとのズレがそのまま見える。' : 'つまみを動かすと、図面と3Dが入れ替わる。'); redraw(3); }, H = ['ぴったり重ねる', 'つまみで比べる']; btns($('shm'), H, H[SH.over ? 0 : 1], how); how(H[SH.over ? 0 : 1]); const dk = () => { SH.dark = +$('dk').value; $('dkO').textContent = `${Math.round(SH.dark * 100)}%`; redraw(); }; $('dk').oninput = dk; dk(); }
+  if (k === 'om') omMode();
   if (k === 'sun') sunMode(); if (k === 'spec') specMode(); if (k === 'ar') arMode(); redraw(6);
 }
 function theme(t) { S.theme = t; document.body.dataset.theme = t; try { localStorage.setItem('hanareTheme', t); } catch { } $('theme').textContent = t === 'B' ? '昼の画面にする' : '夕暮れの画面にする'; setMode(S.mode); }
@@ -1708,7 +1834,7 @@ function loop(now = 0) {
   requestAnimationFrame(loop); watchSpeed(now); const dt = Math.min(.05, clock.getDelta()); stepAnim(dt);
   if (S.mode === 'drone') fly(dt); else if (S.mode === 'sheet') flatCtl.update(); else if (!anim) controls.update();
   if (stepDoors(camera.position, dt, S.mode === 'drone')) { if (doorN++ % 3 === 0) shadowsDirty(); redraw(); } else if (doorN) { doorN = 0; shadowsDirty(); }
-  if (S.mode === 'om') OM.step(dt); if (playing) { S.time += dt * 1.1; if (S.time > 19) S.time = 5; $('tm').value = S.time; sunMode.show(); }
+  if (S.mode === 'om') OM.step(dt); if (playing && S.mode === 'om') omMode.tick(dt); else if (playing) { S.time += dt * 1.1; if (S.time > 19) S.time = 5; $('tm').value = S.time; sunMode.show(); }
   if (dirty > 0) { dirty--; draw(); if (S.mode === 'sheet') placeSheet(); if (tagList.length) placeTags(); }
 }
 let t0 = 'B'; try { t0 = localStorage.getItem('hanareTheme') || 'B'; } catch { } const Q = new URLSearchParams(location.search); if (/^[BC]$/.test(Q.get('t'))) t0 = Q.get('t'); if (MENU.some((m) => m[0] === Q.get('m'))) S.mode = Q.get('m');
